@@ -31,7 +31,7 @@ void Result::evaluateForLeaderboard(int score)
     ui->score_label->setText(QString::number(score));
     loadLeaderboardMembers();
     auto minElement = std::min_element(m_leaderboardMembers.begin(), m_leaderboardMembers.end());
-    if(score<=(minElement->first)){   
+    if(score<=(minElement->first)){
         ui->congrats_label->hide();
         ui->label_2->hide();
         ui->enter_result_button->hide();

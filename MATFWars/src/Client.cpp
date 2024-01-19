@@ -29,7 +29,7 @@ Client::~Client()
 }
 
 
-bool Client::getStatus()
+auto Client::getStatus() -> bool
 {
 
     return m_status;
@@ -182,7 +182,7 @@ void Client::connectionTimeout()
     }
 }
 
-QString Client::name() const
+auto Client::name() const -> QString
 {
     return m_name;
 }
@@ -192,7 +192,7 @@ void Client::setName(const QString &newName)
     m_name = newName;
 }
 
-QString Client::host() const
+auto Client::host() const -> QString
 {
     return m_host;
 }
@@ -202,7 +202,7 @@ void Client::setHost(const QString &newHost)
     m_host = newHost;
 }
 
-quint16 Client::port() const
+auto Client::port() const -> quint16
 {
     return m_port;
 }

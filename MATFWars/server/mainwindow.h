@@ -1,23 +1,23 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
-#include <QMainWindow>
 #include <QDebug>
+#include <QMainWindow>
+
 #include "Server.h"
 
 namespace Ui {
 class MainWindow;
 }
 
-class MainWindow : public QMainWindow
-{
+class MainWindow : public QMainWindow {
     Q_OBJECT
 
-public:
+   public:
     explicit MainWindow(QWidget *parent = 0);
     ~MainWindow();
 
-private slots:
+   private slots:
     void on_pushButton_stopServer_clicked();
     void on_pushButton_startServer_clicked();
     void on_pushButton_testConn_clicked();
@@ -25,10 +25,9 @@ private slots:
     void gotNewMesssage(QString msg);
     void disconnection();
 
-
-private:
+   private:
     Ui::MainWindow *ui;
     Server *server;
 };
 
-#endif // MAINWINDOW_H
+#endif  // MAINWINDOW_H
