@@ -14,8 +14,6 @@ Check::Check(QWidget *parent) :
 
     yesStyle=ui->yes_check_button->styleSheet();
 
-
-   ///////////
     noStyle=ui->no_check_button->styleSheet();
 }
 
