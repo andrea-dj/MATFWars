@@ -13,6 +13,9 @@ Check::Check(QWidget *parent) :
     ui->no_check_button->installEventFilter(this);
 
     yesStyle=ui->yes_check_button->styleSheet();
+
+
+   ///////////
     noStyle=ui->no_check_button->styleSheet();
 }
 
