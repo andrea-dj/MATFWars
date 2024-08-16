@@ -19,4 +19,3 @@ RUN mkdir -p build && \
     cmake --build build
 
 CMD ["./build/MATFWars"]
-
