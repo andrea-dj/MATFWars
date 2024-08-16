@@ -20,3 +20,4 @@ RUN mkdir -p build && \
 
 CMD ["./build/MATFWars"]
 
+
