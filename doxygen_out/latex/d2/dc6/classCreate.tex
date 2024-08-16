@@ -1,0 +1,389 @@
+\hypertarget{classCreate}{}\doxysection{Create Class Reference}
+\label{classCreate}\index{Create@{Create}}
+
+
+{\ttfamily \#include $<$create.\+h$>$}
+
+
+
+Inheritance diagram for Create\+:
+% FIG 0
+
+
+Collaboration diagram for Create\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classCreate_a4c5d6f96b7449edff777c65315313114}{back\+Create\+Pop1\+Clicked}} ()
+\item 
+void \mbox{\hyperlink{classCreate_a5d4b46f1e052fd1a11180dc5954e9ad0}{client\+Created}} (\mbox{\hyperlink{classClient}{Client}} $\ast$client)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCreate_a226608bc17e0a2077f88cb72f7f2b6d6}{Create}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classCreate_a6060fda2b105228446ddddb09f63d127}{$\sim$\+Create}} ()
+\item 
+QString \mbox{\hyperlink{classCreate_a06aea76f8c160d4821ec7ce904df1045}{last\+User\+Name}} () const
+\item 
+void \mbox{\hyperlink{classCreate_a9cc91b1f18334dbc05795078fdb66089}{set\+Last\+User\+Name}} (const QString \&new\+Last\+User\+Name)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classCreate_ac23d1332251822cbc9e26099bd41e55f}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classClient}{Client}} $\ast$ \mbox{\hyperlink{classCreate_a506e84a974bbe580d86119b3462d5f1f}{m\+\_\+client}}
+\item 
+QString \mbox{\hyperlink{classCreate_a5b09dcfbb782045d7a86a4f76d87215b}{m\+\_\+last\+User\+Name}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classCreate_a91e0ea254c072da9e0c2217339fbf839}{on\+\_\+back\+\_\+pop1\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classCreate_a5c05d9109ec1d30d52721dabd86dd834}{on\+\_\+create\+\_\+pop1\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classCreate_a50aaaf49c319ea9e4d6e2e331c63e085}{got\+Error}} (QAbstract\+Socket\+::\+Socket\+Error err)
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUi_1_1Create}{Ui\+::\+Create}} $\ast$ \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}
+\item 
+\mbox{\hyperlink{classWarGame}{War\+Game}} $\ast$ \mbox{\hyperlink{classCreate_a5739dc8bdb3c80749a04dae715cc6e72}{ptr\+War\+Game}} = nullptr
+\item 
+QString \mbox{\hyperlink{classCreate_ad41605890afd25bb380a60bce6f3f811}{back\+Style}}
+\item 
+QString \mbox{\hyperlink{classCreate_a2dd4f1b65d4905e0bb4bc9738ea9b15e}{create\+Style}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 14 of file create.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCreate_a226608bc17e0a2077f88cb72f7f2b6d6}\label{classCreate_a226608bc17e0a2077f88cb72f7f2b6d6}} 
+\index{Create@{Create}!Create@{Create}}
+\index{Create@{Create}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{Create()}{Create()}}
+{\footnotesize\ttfamily Create\+::\+Create (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 4 of file create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4                               :}
+\DoxyCodeLine{5     QDialog(parent),}
+\DoxyCodeLine{6     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1Create}{Ui::Create}})}
+\DoxyCodeLine{7 \{}
+\DoxyCodeLine{8     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a4fb12e49f5d21f1674d76dd4e1f17f80}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{9     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a8dcd2e9fac70dc09ab8b60310b7676c9}{port\_lineEdit}}-\/>setText(\textcolor{stringliteral}{"{}5555"{}});}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{11     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{12     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{13     \mbox{\hyperlink{classCreate_a2dd4f1b65d4905e0bb4bc9738ea9b15e}{createStyle}}=\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>styleSheet();}
+\DoxyCodeLine{14     \mbox{\hyperlink{classCreate_ad41605890afd25bb380a60bce6f3f811}{backStyle}}=\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>styleSheet();}
+\DoxyCodeLine{15 }
+\DoxyCodeLine{16     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{17     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{18     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{19     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{20     \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_aa6cd6c3cd2359868f93143537db79c15}{name\_lineEdit}}-\/>setFocusPolicy(Qt::StrongFocus);}
+\DoxyCodeLine{21 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classCreate_a6060fda2b105228446ddddb09f63d127}\label{classCreate_a6060fda2b105228446ddddb09f63d127}} 
+\index{Create@{Create}!````~Create@{$\sim$Create}}
+\index{````~Create@{$\sim$Create}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{$\sim$Create()}{~Create()}}
+{\footnotesize\ttfamily Create\+::$\sim$\+Create (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 25 of file create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{26 \{}
+\DoxyCodeLine{27     \textcolor{keyword}{delete} \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}};}
+\DoxyCodeLine{28     \textcolor{keywordflow}{if}(\mbox{\hyperlink{classCreate_a5739dc8bdb3c80749a04dae715cc6e72}{ptrWarGame}} != \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{29         \textcolor{keyword}{delete} \mbox{\hyperlink{classCreate_a5739dc8bdb3c80749a04dae715cc6e72}{ptrWarGame}};}
+\DoxyCodeLine{30 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCreate_a4c5d6f96b7449edff777c65315313114}\label{classCreate_a4c5d6f96b7449edff777c65315313114}} 
+\index{Create@{Create}!backCreatePop1Clicked@{backCreatePop1Clicked}}
+\index{backCreatePop1Clicked@{backCreatePop1Clicked}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{backCreatePop1Clicked}{backCreatePop1Clicked}}
+{\footnotesize\ttfamily void Create\+::back\+Create\+Pop1\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 241 of file moc\+\_\+create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{242 \{}
+\DoxyCodeLine{243     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{244 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classCreate_a5d4b46f1e052fd1a11180dc5954e9ad0}\label{classCreate_a5d4b46f1e052fd1a11180dc5954e9ad0}} 
+\index{Create@{Create}!clientCreated@{clientCreated}}
+\index{clientCreated@{clientCreated}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{clientCreated}{clientCreated}}
+{\footnotesize\ttfamily void Create\+::client\+Created (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classClient}{Client}} $\ast$}]{client }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 247 of file moc\+\_\+create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{248 \{}
+\DoxyCodeLine{249     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{250     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 1, \_a);}
+\DoxyCodeLine{251 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCreate_ac23d1332251822cbc9e26099bd41e55f}\label{classCreate_ac23d1332251822cbc9e26099bd41e55f}} 
+\index{Create@{Create}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool Create\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 77 of file create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{77                                                    \{}
+\DoxyCodeLine{78     \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{79         \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{80         \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classCreate_a2dd4f1b65d4905e0bb4bc9738ea9b15e}{createStyle}}+\textcolor{stringliteral}{"{}border:4px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{81     \}}
+\DoxyCodeLine{82     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{83         \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{84         \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classCreate_ad41605890afd25bb380a60bce6f3f811}{backStyle}}+\textcolor{stringliteral}{"{}border:4px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{85 }
+\DoxyCodeLine{86     \}}
+\DoxyCodeLine{87     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{88         \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a50015759f50507d6669c8855ec5368ec}{create\_pop1\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classCreate_a2dd4f1b65d4905e0bb4bc9738ea9b15e}{createStyle}});}
+\DoxyCodeLine{89     \}}
+\DoxyCodeLine{90     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{91         \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_acc33aa6282a4caad4fd882f11d8b40f3}{back\_pop1\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classCreate_ad41605890afd25bb380a60bce6f3f811}{backStyle}});}
+\DoxyCodeLine{92     \}}
+\DoxyCodeLine{93 }
+\DoxyCodeLine{94     \textcolor{keywordflow}{return} QDialog::eventFilter(obj, event);}
+\DoxyCodeLine{95 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCreate_a50aaaf49c319ea9e4d6e2e331c63e085}\label{classCreate_a50aaaf49c319ea9e4d6e2e331c63e085}} 
+\index{Create@{Create}!gotError@{gotError}}
+\index{gotError@{gotError}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{gotError}{gotError}}
+{\footnotesize\ttfamily void Create\+::got\+Error (\begin{DoxyParamCaption}\item[{QAbstract\+Socket\+::\+Socket\+Error}]{err }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 97 of file create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{98 \{}
+\DoxyCodeLine{99     \textcolor{comment}{//qDebug() << "{}got error"{};}}
+\DoxyCodeLine{100     QString strError = \textcolor{stringliteral}{"{}unknown"{}};}
+\DoxyCodeLine{101     \textcolor{keywordflow}{switch} (err)}
+\DoxyCodeLine{102     \{}
+\DoxyCodeLine{103     \textcolor{keywordflow}{case} 0:}
+\DoxyCodeLine{104         strError = \textcolor{stringliteral}{"{}Connection was refused"{}};}
+\DoxyCodeLine{105         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{106     \textcolor{keywordflow}{case} 1:}
+\DoxyCodeLine{107         strError = \textcolor{stringliteral}{"{}Remote host closed the connection"{}};}
+\DoxyCodeLine{108         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{109     \textcolor{keywordflow}{case} 2:}
+\DoxyCodeLine{110         strError = \textcolor{stringliteral}{"{}Host address was not found"{}};}
+\DoxyCodeLine{111         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{112     \textcolor{keywordflow}{case} 5:}
+\DoxyCodeLine{113         strError = \textcolor{stringliteral}{"{}Connection timed out"{}};}
+\DoxyCodeLine{114         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{115     \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{116         strError = \textcolor{stringliteral}{"{}Unknown error"{}};}
+\DoxyCodeLine{117     \}}
+\DoxyCodeLine{118 }
+\DoxyCodeLine{119    \textcolor{comment}{// ui-\/>textEdit\_log-\/>append(strError);}}
+\DoxyCodeLine{120 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCreate_a06aea76f8c160d4821ec7ce904df1045}\label{classCreate_a06aea76f8c160d4821ec7ce904df1045}} 
+\index{Create@{Create}!lastUserName@{lastUserName}}
+\index{lastUserName@{lastUserName}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{lastUserName()}{lastUserName()}}
+{\footnotesize\ttfamily QString Create\+::last\+User\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{classCreate_a91e0ea254c072da9e0c2217339fbf839}\label{classCreate_a91e0ea254c072da9e0c2217339fbf839}} 
+\index{Create@{Create}!on\_back\_pop1\_button\_clicked@{on\_back\_pop1\_button\_clicked}}
+\index{on\_back\_pop1\_button\_clicked@{on\_back\_pop1\_button\_clicked}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{on\_back\_pop1\_button\_clicked}{on\_back\_pop1\_button\_clicked}}
+{\footnotesize\ttfamily void Create\+::on\+\_\+back\+\_\+pop1\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 32 of file create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{33 \{}
+\DoxyCodeLine{34     \textcolor{comment}{//menjam}}
+\DoxyCodeLine{35     emit \mbox{\hyperlink{classCreate_a4c5d6f96b7449edff777c65315313114}{backCreatePop1Clicked}}();}
+\DoxyCodeLine{36     this-\/>hide();}
+\DoxyCodeLine{37 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCreate_a5c05d9109ec1d30d52721dabd86dd834}\label{classCreate_a5c05d9109ec1d30d52721dabd86dd834}} 
+\index{Create@{Create}!on\_create\_pop1\_button\_clicked@{on\_create\_pop1\_button\_clicked}}
+\index{on\_create\_pop1\_button\_clicked@{on\_create\_pop1\_button\_clicked}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{on\_create\_pop1\_button\_clicked}{on\_create\_pop1\_button\_clicked}}
+{\footnotesize\ttfamily void Create\+::on\+\_\+create\+\_\+pop1\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 40 of file create.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{41 \{}
+\DoxyCodeLine{42     \mbox{\hyperlink{classCreate_a506e84a974bbe580d86119b3462d5f1f}{m\_client}} = \textcolor{keyword}{new} \mbox{\hyperlink{classClient}{Client}}(\textcolor{keyword}{nullptr}, \textcolor{stringliteral}{"{}localhost"{}}, \mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_a8dcd2e9fac70dc09ab8b60310b7676c9}{port\_lineEdit}}-\/>text().toUShort());}
+\DoxyCodeLine{43     \mbox{\hyperlink{classCreate_a506e84a974bbe580d86119b3462d5f1f}{m\_client}}-\/>\mbox{\hyperlink{classClient_a95afc80712f3f691bedc7516ed88112e}{setName}}(\mbox{\hyperlink{classCreate_af060a5d8ce5030d23ba6a2666c70e762}{ui}}-\/>\mbox{\hyperlink{classUi__Create_aa6cd6c3cd2359868f93143537db79c15}{name\_lineEdit}}-\/>text());}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{45     \textcolor{comment}{//emit(clientCreated(m\_client));}}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{47     \mbox{\hyperlink{classCreate_a506e84a974bbe580d86119b3462d5f1f}{m\_client}}-\/>\mbox{\hyperlink{classClient_acf26113c633bc1c15bd4f3448fb266d9}{connect2host}}();}
+\DoxyCodeLine{48 }
+\DoxyCodeLine{49     QTimer::singleShot(50, [\textcolor{keyword}{this}]() \{}
+\DoxyCodeLine{50         \textcolor{keywordflow}{if}(\mbox{\hyperlink{classCreate_a506e84a974bbe580d86119b3462d5f1f}{m\_client}}-\/>\mbox{\hyperlink{classClient_ac410f604f9e88b031c390ff782b7eb2c}{inGame}}) \{}
+\DoxyCodeLine{51             this-\/>hide();}
+\DoxyCodeLine{52 }
+\DoxyCodeLine{53             ptrWarGame= new WarGame(m\_client);}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{55             QJsonObject gameCreated;}
+\DoxyCodeLine{56             gameCreated[\textcolor{stringliteral}{"{}type"{}}] = \textcolor{stringliteral}{"{}gameCreated"{}};}
+\DoxyCodeLine{57             QJsonDocument jsonDocument(gameCreated);}
+\DoxyCodeLine{58             QString createString = jsonDocument.toJson();}
+\DoxyCodeLine{59             m\_client-\/>sendData(createString);}
+\DoxyCodeLine{60 }
+\DoxyCodeLine{61             ptrWarGame-\/>setFromCreate(true);}
+\DoxyCodeLine{62             ptrWarGame-\/>show();}
+\DoxyCodeLine{63         \}}
+\DoxyCodeLine{64         \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{65             QMessageBox dialog;}
+\DoxyCodeLine{66             m\_client-\/>closeConnection();}
+\DoxyCodeLine{67             dialog.setText(\textcolor{stringliteral}{"{}A server is not listening at this port. \(\backslash\)nPlease go back and start a server."{}});}
+\DoxyCodeLine{68             dialog.setWindowTitle(\textcolor{stringliteral}{"{}Error"{}});}
+\DoxyCodeLine{69             dialog.exec();}
+\DoxyCodeLine{70         \}}
+\DoxyCodeLine{71     \});}
+\DoxyCodeLine{72 }
+\DoxyCodeLine{73 }
+\DoxyCodeLine{74 }
+\DoxyCodeLine{75 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classCreate_a9cc91b1f18334dbc05795078fdb66089}\label{classCreate_a9cc91b1f18334dbc05795078fdb66089}} 
+\index{Create@{Create}!setLastUserName@{setLastUserName}}
+\index{setLastUserName@{setLastUserName}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{setLastUserName()}{setLastUserName()}}
+{\footnotesize\ttfamily void Create\+::set\+Last\+User\+Name (\begin{DoxyParamCaption}\item[{const QString \&}]{new\+Last\+User\+Name }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classCreate_ad41605890afd25bb380a60bce6f3f811}\label{classCreate_ad41605890afd25bb380a60bce6f3f811}} 
+\index{Create@{Create}!backStyle@{backStyle}}
+\index{backStyle@{backStyle}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{backStyle}{backStyle}}
+{\footnotesize\ttfamily QString Create\+::back\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 38 of file create.\+h.
+
+\mbox{\Hypertarget{classCreate_a2dd4f1b65d4905e0bb4bc9738ea9b15e}\label{classCreate_a2dd4f1b65d4905e0bb4bc9738ea9b15e}} 
+\index{Create@{Create}!createStyle@{createStyle}}
+\index{createStyle@{createStyle}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{createStyle}{createStyle}}
+{\footnotesize\ttfamily QString Create\+::create\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 39 of file create.\+h.
+
+\mbox{\Hypertarget{classCreate_a506e84a974bbe580d86119b3462d5f1f}\label{classCreate_a506e84a974bbe580d86119b3462d5f1f}} 
+\index{Create@{Create}!m\_client@{m\_client}}
+\index{m\_client@{m\_client}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{m\_client}{m\_client}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classClient}{Client}}$\ast$ Create\+::m\+\_\+client\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Definition at line 45 of file create.\+h.
+
+\mbox{\Hypertarget{classCreate_a5b09dcfbb782045d7a86a4f76d87215b}\label{classCreate_a5b09dcfbb782045d7a86a4f76d87215b}} 
+\index{Create@{Create}!m\_lastUserName@{m\_lastUserName}}
+\index{m\_lastUserName@{m\_lastUserName}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{m\_lastUserName}{m\_lastUserName}}
+{\footnotesize\ttfamily QString Create\+::m\+\_\+last\+User\+Name\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Definition at line 46 of file create.\+h.
+
+\mbox{\Hypertarget{classCreate_a5739dc8bdb3c80749a04dae715cc6e72}\label{classCreate_a5739dc8bdb3c80749a04dae715cc6e72}} 
+\index{Create@{Create}!ptrWarGame@{ptrWarGame}}
+\index{ptrWarGame@{ptrWarGame}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{ptrWarGame}{ptrWarGame}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classWarGame}{War\+Game}}$\ast$ Create\+::ptr\+War\+Game = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 37 of file create.\+h.
+
+\mbox{\Hypertarget{classCreate_af060a5d8ce5030d23ba6a2666c70e762}\label{classCreate_af060a5d8ce5030d23ba6a2666c70e762}} 
+\index{Create@{Create}!ui@{ui}}
+\index{ui@{ui}!Create@{Create}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUi_1_1Create}{Ui\+::\+Create}}$\ast$ Create\+::ui\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 36 of file create.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{create_8h}{create.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__create_8cpp}{moc\+\_\+create.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{create_8cpp}{create.\+cpp}}\end{DoxyCompactItemize}

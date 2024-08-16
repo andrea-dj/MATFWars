@@ -1,0 +1,10 @@
+digraph "Catch::IMutableEnumValuesRegistry::registerEnum"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Catch::IMutableEnumValues\lRegistry::registerEnum",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="Catch::IMutableEnumValues\lRegistry::registerEnum",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$structCatch_1_1IMutableEnumValuesRegistry.html#a60e4546c6fd45f9be68e43410403b562",tooltip=" "];
+}

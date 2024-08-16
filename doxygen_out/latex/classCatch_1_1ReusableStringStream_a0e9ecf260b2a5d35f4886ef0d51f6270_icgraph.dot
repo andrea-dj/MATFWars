@@ -1,0 +1,20 @@
+digraph "Catch::ReusableStringStream::str"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Catch::ReusableStringStream::str",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="Catch::StringMaker\l::convert",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$structCatch_1_1StringMaker.html#ab2c357e22b754802c4b1351257103eb6",tooltip=" "];
+  Node1 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="Catch::Detail::rangeToString",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespaceCatch_1_1Detail.html#ac954cf158347a76a5b0c3f4fa9a9fa52",tooltip=" "];
+  Node1 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="Catch::rangeToString",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespaceCatch.html#ae162dc66b7767a52e7e4283915fd3d9f",tooltip=" "];
+  Node4 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node5 [label="Catch::rangeToString",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespaceCatch.html#af13494e925a793e3e7143c6ce6f442c2",tooltip=" "];
+  Node5 -> Node6 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node6 [label="Catch::StringMaker\l\< R, typename std::enable\l_if\< is_range\< R \>::value\l &&!::Catch::Detail::IsStreamInsertable\l\< R \>::value \>::type \>::convert",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$structCatch_1_1StringMaker_3_01R_00_01typename_01std_1_1enable__if_3_01is__range_3_01R_01_4_1_1ve8233c20b54b69b4771fbd413409d181.html#ac6088db00103a7482fb9bc04b1603362",tooltip=" "];
+  Node5 -> Node7 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node7 [label="Catch::StringMaker\l\< T[SZ]\>::convert",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$structCatch_1_1StringMaker_3_01T_0fSZ_0e_4.html#a3698cea2c24d8649ec9ecb5fa679eeb7",tooltip=" "];
+}

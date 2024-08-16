@@ -1,0 +1,67 @@
+\hypertarget{player__tests_8cpp}{}\doxysection{MATFWars/tests/player\+\_\+tests.cpp File Reference}
+\label{player__tests_8cpp}\index{MATFWars/tests/player\_tests.cpp@{MATFWars/tests/player\_tests.cpp}}
+{\ttfamily \#include \char`\"{}catch.\+hpp\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}../src/\+Player.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$QString$>$}\newline
+{\ttfamily \#include $<$QPointF$>$}\newline
+Include dependency graph for player\+\_\+tests.\+cpp\+:
+% FIG 0
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{player__tests_8cpp_ac47be90b0b8c4651f54d4abe7c3affc8}{TEST\+\_\+\+CASE}} (\char`\"{}Functions in \mbox{\hyperlink{classPlayer}{Player}} class\char`\"{}, \char`\"{}\mbox{[}\mbox{\hyperlink{classPlayer}{Player}}\mbox{]}\char`\"{})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{player__tests_8cpp_ac47be90b0b8c4651f54d4abe7c3affc8}\label{player__tests_8cpp_ac47be90b0b8c4651f54d4abe7c3affc8}} 
+\index{player\_tests.cpp@{player\_tests.cpp}!TEST\_CASE@{TEST\_CASE}}
+\index{TEST\_CASE@{TEST\_CASE}!player\_tests.cpp@{player\_tests.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_CASE()}{TEST\_CASE()}}
+{\footnotesize\ttfamily TEST\+\_\+\+CASE (\begin{DoxyParamCaption}\item[{\char`\"{}Functions in \mbox{\hyperlink{classPlayer}{Player}} class\char`\"{}}]{,  }\item[{\char`\"{}\char`\"{}}]{\mbox{[}\+Player\mbox{]} }\end{DoxyParamCaption})}
+
+
+
+Definition at line 6 of file player\+\_\+tests.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{6                                                    \{}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8     \mbox{\hyperlink{catch_8hpp_ad512fd95a78b95770b9759823f8fbc21}{SECTION}}(\textcolor{stringliteral}{"{}Functions in Player class"{}}, \textcolor{stringliteral}{"{}[Player]"{}}) \{}
+\DoxyCodeLine{9         QString expectedName = \textcolor{stringliteral}{"{}John Doe"{}};}
+\DoxyCodeLine{10         \mbox{\hyperlink{classPlayer}{Player}} player(expectedName); \textcolor{comment}{// Assume a constructor that sets the player's name}}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12         QString name = player.name();}
+\DoxyCodeLine{13         \mbox{\hyperlink{catch_8hpp_ad57835ba8f1bb419a865ada6bd011a85}{REQUIRE}}(name == expectedName);}
+\DoxyCodeLine{14     \}}
+\DoxyCodeLine{15 }
+\DoxyCodeLine{16     \mbox{\hyperlink{catch_8hpp_ad512fd95a78b95770b9759823f8fbc21}{SECTION}}(\textcolor{stringliteral}{"{}setName updates the player's name"{}}, \textcolor{stringliteral}{"{}[Player]"{}}) \{}
+\DoxyCodeLine{17         \mbox{\hyperlink{classPlayer}{Player}} player;}
+\DoxyCodeLine{18         QString newName = \textcolor{stringliteral}{"{}Alice Smith"{}};}
+\DoxyCodeLine{19 }
+\DoxyCodeLine{20         player.\mbox{\hyperlink{classPlayer_a034bd926ef00c0ac46b792defa9ab604}{setName}}(newName);}
+\DoxyCodeLine{21         \mbox{\hyperlink{catch_8hpp_ad57835ba8f1bb419a865ada6bd011a85}{REQUIRE}}(player.\mbox{\hyperlink{classPlayer_abd45f38fd06d7062843b8ddee97c0770}{name}}() == newName); \textcolor{comment}{// Assuming that name() is a getter for m\_name}}
+\DoxyCodeLine{22     \}}
+\DoxyCodeLine{23 }
+\DoxyCodeLine{24     \mbox{\hyperlink{catch_8hpp_ad512fd95a78b95770b9759823f8fbc21}{SECTION}}(\textcolor{stringliteral}{"{}coordinate returns the correct player coordinates"{}}, \textcolor{stringliteral}{"{}[Player]"{}}) \{}
+\DoxyCodeLine{25         QPointF expectedCoordinate(10.0, 20.0);}
+\DoxyCodeLine{26         \mbox{\hyperlink{classPlayer}{Player}} player;}
+\DoxyCodeLine{27         player.\mbox{\hyperlink{classPlayer_a0fc9cdbf042c075b93a817f0c366fc2f}{setCoordinates}}(expectedCoordinate); \textcolor{comment}{// Set the initial coordinate}}
+\DoxyCodeLine{28 }
+\DoxyCodeLine{29         QPointF coordinate = player.\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}();}
+\DoxyCodeLine{30         \mbox{\hyperlink{catch_8hpp_ad57835ba8f1bb419a865ada6bd011a85}{REQUIRE}}(coordinate == expectedCoordinate);}
+\DoxyCodeLine{31     \}}
+\DoxyCodeLine{32 }
+\DoxyCodeLine{33     \mbox{\hyperlink{catch_8hpp_ad512fd95a78b95770b9759823f8fbc21}{SECTION}}(\textcolor{stringliteral}{"{}setCoordinates updates the player's coordinates"{}}, \textcolor{stringliteral}{"{}[Player]"{}}) \{}
+\DoxyCodeLine{34         \mbox{\hyperlink{classPlayer}{Player}} player;}
+\DoxyCodeLine{35         QPointF newCoordinates(30.0, 40.0);}
+\DoxyCodeLine{36 }
+\DoxyCodeLine{37         player.\mbox{\hyperlink{classPlayer_a0fc9cdbf042c075b93a817f0c366fc2f}{setCoordinates}}(newCoordinates);}
+\DoxyCodeLine{38         \mbox{\hyperlink{catch_8hpp_ad57835ba8f1bb419a865ada6bd011a85}{REQUIRE}}(player.\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}() == newCoordinates); \textcolor{comment}{// Assuming that coordinate() is a getter for m\_coordinate}}
+\DoxyCodeLine{39     \}}
+\DoxyCodeLine{40 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 1

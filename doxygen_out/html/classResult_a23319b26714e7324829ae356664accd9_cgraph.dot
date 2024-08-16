@@ -1,0 +1,12 @@
+digraph "Result::evaluateForLeaderboard"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="Result::evaluateForLeaderboard",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="Result::loadLeaderboardMembers",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classResult.html#a7c034ea64d8a2bf3000ff61ce2dcaa72",tooltip=" "];
+  Node2 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="Catch::cerr",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespaceCatch.html#a4e5b5dc07abdfa30de33593dfab71f43",tooltip=" "];
+}

@@ -1,0 +1,191 @@
+\hypertarget{classmu_1_1ParserErrorMsg}{}\doxysection{mu\+::Parser\+Error\+Msg Class Reference}
+\label{classmu_1_1ParserErrorMsg}\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+
+
+A class that handles the error messages.  
+
+
+
+
+{\ttfamily \#include $<$mu\+Parser\+Error.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a3c79f515c2b9731e32638543f0cce6e7}{operator\mbox{[}$\,$\mbox{]}}} (unsigned a\+\_\+i\+Idx) const
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \& \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a3ffa52ec8676870b4af280ccd62ec329}{Instance}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \& \mbox{\hyperlink{classmu_1_1ParserErrorMsg_aff098e2467b6d6c2cc163bd83ffba367}{operator=}} (const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \&)=delete
+\item 
+\mbox{\hyperlink{classmu_1_1ParserErrorMsg_a7e74dcc869029e46eccb39045e2d06b4}{Parser\+Error\+Msg}} (const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \&)=delete
+\item 
+\mbox{\hyperlink{classmu_1_1ParserErrorMsg_aac3208ea3586efee10cd75ee6f42ee25}{Parser\+Error\+Msg}} ()
+\item 
+\mbox{\hyperlink{classmu_1_1ParserErrorMsg_a1a8400ebfa528d8694122866693d815e}{$\sim$\+Parser\+Error\+Msg}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} $>$ \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\+\_\+v\+Err\+Msg}}
+\begin{DoxyCompactList}\small\item\em A vector with the predefined error messages. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A class that handles the error messages. 
+
+Definition at line 53 of file mu\+Parser\+Error.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a7e74dcc869029e46eccb39045e2d06b4}\label{classmu_1_1ParserErrorMsg_a7e74dcc869029e46eccb39045e2d06b4}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!ParserErrorMsg@{ParserErrorMsg}}
+\index{ParserErrorMsg@{ParserErrorMsg}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{ParserErrorMsg()}{ParserErrorMsg()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily mu\+::\+Parser\+Error\+Msg\+::\+Parser\+Error\+Msg (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [delete]}}
+
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_aac3208ea3586efee10cd75ee6f42ee25}\label{classmu_1_1ParserErrorMsg_aac3208ea3586efee10cd75ee6f42ee25}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!ParserErrorMsg@{ParserErrorMsg}}
+\index{ParserErrorMsg@{ParserErrorMsg}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{ParserErrorMsg()}{ParserErrorMsg()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily mu\+::\+Parser\+Error\+Msg\+::\+Parser\+Error\+Msg (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 53 of file mu\+Parser\+Error.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{54         :\mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}(0)}
+\DoxyCodeLine{55     \{}
+\DoxyCodeLine{56         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}.resize(\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad0077acc7594040e4dd7fe5de229b455}{ecCOUNT}});}
+\DoxyCodeLine{57 }
+\DoxyCodeLine{58         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa2c29f854b65e380ae4fcb4d4e00aaa22}{ecUNASSIGNABLE\_TOKEN}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected token \(\backslash\)"{}\$TOK\$\(\backslash\)"{} found at position \$POS\$."{}});}
+\DoxyCodeLine{59         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa91b338cf5e35059bb452f783aeb88a5f}{ecINTERNAL\_ERROR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Internal error"{}});}
+\DoxyCodeLine{60         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa125e953e3a9ab50e564cde8e981f56e9}{ecINVALID\_NAME}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid function-\/, variable-\/ or constant name: \(\backslash\)"{}\$TOK\$\(\backslash\)"{}."{}});}
+\DoxyCodeLine{61         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa1fd2c3dfe53727a267d386f57ea37af1}{ecINVALID\_BINOP\_IDENT}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid binary operator identifier: \(\backslash\)"{}\$TOK\$\(\backslash\)"{}."{}});}
+\DoxyCodeLine{62         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa723bd3d892e5fe4817f8acd71636a59f}{ecINVALID\_INFIX\_IDENT}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid infix operator identifier: \(\backslash\)"{}\$TOK\$\(\backslash\)"{}."{}});}
+\DoxyCodeLine{63         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad05cd43211abc3b9972ac2c9ffab2eed}{ecINVALID\_POSTFIX\_IDENT}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid postfix operator identifier: \(\backslash\)"{}\$TOK\$\(\backslash\)"{}."{}});}
+\DoxyCodeLine{64         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aab3f728ed3fbe1e49ff37fc78bff68355}{ecINVALID\_FUN\_PTR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid pointer to callback function."{}});}
+\DoxyCodeLine{65         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad4ce9d26ad46c057b12100b16d6d26ae}{ecEMPTY\_EXPRESSION}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Expression is empty."{}});}
+\DoxyCodeLine{66         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa9d815bf7cb3eafa3887e0ed7c2eaf85f}{ecINVALID\_VAR\_PTR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid pointer to variable."{}});}
+\DoxyCodeLine{67         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa7154513fd624589812610c190497bb0a}{ecUNEXPECTED\_OPERATOR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected operator \(\backslash\)"{}\$TOK\$\(\backslash\)"{} found at position \$POS\$"{}});}
+\DoxyCodeLine{68         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa3995c6500fc04f8b203817a5d3443219}{ecUNEXPECTED\_EOF}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected end of expression at position \$POS\$"{}});}
+\DoxyCodeLine{69         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaa010c6130e7cf45723740cff95757737}{ecUNEXPECTED\_ARG\_SEP}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected argument separator at position \$POS\$"{}});}
+\DoxyCodeLine{70         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa8c823a3bef7facd0d99cbfb4d2cd06e1}{ecUNEXPECTED\_PARENS}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected parenthesis \(\backslash\)"{}\$TOK\$\(\backslash\)"{} at position \$POS\$"{}});}
+\DoxyCodeLine{71         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa5132a541c023ecefe71e17fce886860e}{ecUNEXPECTED\_FUN}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected function \(\backslash\)"{}\$TOK\$\(\backslash\)"{} at position \$POS\$"{}});}
+\DoxyCodeLine{72         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaf832f767e3f1c50a024da57221a2416f}{ecUNEXPECTED\_VAL}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected value \(\backslash\)"{}\$TOK\$\(\backslash\)"{} found at position \$POS\$"{}});}
+\DoxyCodeLine{73         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa3de33dffb8946c3c4373aa3de3627759}{ecUNEXPECTED\_VAR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected variable \(\backslash\)"{}\$TOK\$\(\backslash\)"{} found at position \$POS\$"{}});}
+\DoxyCodeLine{74         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa64b2880f566f8b44050142c94a0207fb}{ecUNEXPECTED\_ARG}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Function arguments used without a function (position: \$POS\$)"{}});}
+\DoxyCodeLine{75         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa34679c30e955b4c9c04ed36db8a288d0}{ecMISSING\_PARENS}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Missing parenthesis"{}});}
+\DoxyCodeLine{76         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa4560405f6d8f871084a57e8e4633d496}{ecTOO\_MANY\_PARAMS}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Too many parameters for function \(\backslash\)"{}\$TOK\$\(\backslash\)"{} at expression position \$POS\$"{}});}
+\DoxyCodeLine{77         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aac7b48aee91620edca3bb0ccbaaf31772}{ecTOO\_FEW\_PARAMS}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Too few parameters for function \(\backslash\)"{}\$TOK\$\(\backslash\)"{} at expression position \$POS\$"{}});}
+\DoxyCodeLine{78         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaff779580d171527466424d4ecf75a1a8}{ecDIV\_BY\_ZERO}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Divide by zero"{}});}
+\DoxyCodeLine{79         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa971535886e930176428166ab78778619}{ecDOMAIN\_ERROR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Domain error"{}});}
+\DoxyCodeLine{80         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa40ffbd6629bb0ab70bbcbc5b15384274}{ecNAME\_CONFLICT}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Name conflict"{}});}
+\DoxyCodeLine{81         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaad1847fc9b493d4cda79ea26ad09eb5a}{ecOPT\_PRI}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid value for operator priority (must be greater or equal to zero)."{}});}
+\DoxyCodeLine{82         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa34807cf30e3bb8ca4b348bd7742fa0a7}{ecBUILTIN\_OVERLOAD}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}user defined binary operator \(\backslash\)"{}\$TOK\$\(\backslash\)"{} conflicts with a built in operator."{}});}
+\DoxyCodeLine{83         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa8a98a29c35c9b7744f4987476b0c3ca9}{ecUNEXPECTED\_STR}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unexpected string token found at position \$POS\$."{}});}
+\DoxyCodeLine{84         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaaf787ce3edd65d5f086ad298e158a4bf}{ecUNTERMINATED\_STRING}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Unterminated string starting at position \$POS\$."{}});}
+\DoxyCodeLine{85         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa4446abbd60038e6a7f1d4aced202ad05}{ecSTRING\_EXPECTED}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}String function called with a non string type of argument."{}});}
+\DoxyCodeLine{86         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa4e872315cffbc12a39947b60f9367088}{ecVAL\_EXPECTED}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}String value used where a numerical argument is expected."{}});}
+\DoxyCodeLine{87         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa73e9671ee2b553affeb628a40ae745d1}{ecOPRT\_TYPE\_CONFLICT}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}No suitable overload for operator \(\backslash\)"{}\$TOK\$\(\backslash\)"{} at position \$POS\$."{}});}
+\DoxyCodeLine{88         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa62f472030efcf7fda692e12a2da90338}{ecSTR\_RESULT}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Strings must only be used as function arguments!"{}});}
+\DoxyCodeLine{89         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaece22de75a7be641a196123e7e9c322f}{ecGENERIC}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Parser error."{}});}
+\DoxyCodeLine{90         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa7f2b93cc8c3de8e45b1d7489f2693804}{ecLOCALE}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Decimal separator is identic to function argument separator."{}});}
+\DoxyCodeLine{91         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aab38d12e1a8995c136661f18b0e259df3}{ecUNEXPECTED\_CONDITIONAL}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}The \(\backslash\)"{}\$TOK\$\(\backslash\)"{} operator must be preceded by a closing bracket."{}});}
+\DoxyCodeLine{92         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaa95a743178c27386926fdcb435ffab90}{ecMISSING\_ELSE\_CLAUSE}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}If-\/then-\/else operator is missing an else clause"{}});}
+\DoxyCodeLine{93         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa282864ddfeeb0846e6b79523dbbc3c38}{ecMISPLACED\_COLON}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Misplaced colon at position \$POS\$"{}});}
+\DoxyCodeLine{94         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa482dd716c466b0cd1fda24d628c5c85b}{ecUNREASONABLE\_NUMBER\_OF\_COMPUTATIONS}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Number of computations to small for bulk mode. (Vectorisation overhead too costly)"{}});}
+\DoxyCodeLine{95         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aafdc978c611fe7d021c98340c49f539f1}{ecIDENTIFIER\_TOO\_LONG}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Identifier too long."{}});}
+\DoxyCodeLine{96         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa6126d4a307b37cd2edd48df748093212}{ecEXPRESSION\_TOO\_LONG}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Expression too long."{}});}
+\DoxyCodeLine{97         \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa00be8a34282a3e124bb2f4f5dfe45aea}{ecINVALID\_CHARACTERS\_FOUND}}] = \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Invalid non printable characters found in expression/identifer!"{}});}
+\DoxyCodeLine{98 }
+\DoxyCodeLine{99         \textcolor{keywordflow}{for} (\textcolor{keywordtype}{int} i = 0; i < \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad0077acc7594040e4dd7fe5de229b455}{ecCOUNT}}; ++i)}
+\DoxyCodeLine{100         \{}
+\DoxyCodeLine{101             \textcolor{keywordflow}{if} (!\mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[i].length())}
+\DoxyCodeLine{102                 \textcolor{keywordflow}{throw} std::runtime\_error(\textcolor{stringliteral}{"{}Error definitions are incomplete!"{}});}
+\DoxyCodeLine{103         \}}
+\DoxyCodeLine{104     \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a1a8400ebfa528d8694122866693d815e}\label{classmu_1_1ParserErrorMsg_a1a8400ebfa528d8694122866693d815e}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!````~ParserErrorMsg@{$\sim$ParserErrorMsg}}
+\index{````~ParserErrorMsg@{$\sim$ParserErrorMsg}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{$\sim$ParserErrorMsg()}{~ParserErrorMsg()}}
+{\footnotesize\ttfamily mu\+::\+Parser\+Error\+Msg\+::$\sim$\+Parser\+Error\+Msg (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a3ffa52ec8676870b4af280ccd62ec329}\label{classmu_1_1ParserErrorMsg_a3ffa52ec8676870b4af280ccd62ec329}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!Instance@{Instance}}
+\index{Instance@{Instance}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{Instance()}{Instance()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \& mu\+::\+Parser\+Error\+Msg\+::\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line 40 of file mu\+Parser\+Error.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{41     \{}
+\DoxyCodeLine{42         \textcolor{keyword}{static} \textcolor{keyword}{const} \mbox{\hyperlink{classmu_1_1ParserErrorMsg_aac3208ea3586efee10cd75ee6f42ee25}{ParserErrorMsg}} instance;}
+\DoxyCodeLine{43         \textcolor{keywordflow}{return} instance;}
+\DoxyCodeLine{44     \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_aff098e2467b6d6c2cc163bd83ffba367}\label{classmu_1_1ParserErrorMsg_aff098e2467b6d6c2cc163bd83ffba367}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!operator=@{operator=}}
+\index{operator=@{operator=}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}}\& mu\+::\+Parser\+Error\+Msg\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [delete]}}
+
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a3c79f515c2b9731e32638543f0cce6e7}\label{classmu_1_1ParserErrorMsg_a3c79f515c2b9731e32638543f0cce6e7}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!operator\mbox{[}\mbox{]}@{operator[]}}
+\index{operator\mbox{[}\mbox{]}@{operator[]}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{operator[]()}{operator[]()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} mu\+::\+Parser\+Error\+Msg\+::operator\mbox{[}$\,$\mbox{]} (\begin{DoxyParamCaption}\item[{unsigned}]{a\+\_\+i\+Idx }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 47 of file mu\+Parser\+Error.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{48     \{}
+\DoxyCodeLine{49         \textcolor{keywordflow}{return} (a\_iIdx < \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}.size()) ? \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}{m\_vErrMsg}}[a\_iIdx] : \mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\_type}}();}
+\DoxyCodeLine{50     \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}\label{classmu_1_1ParserErrorMsg_a60f098f7a8777c2815ccbaad69c891b4}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!m\_vErrMsg@{m\_vErrMsg}}
+\index{m\_vErrMsg@{m\_vErrMsg}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{m\_vErrMsg}{m\_vErrMsg}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}}$>$ mu\+::\+Parser\+Error\+Msg\+::m\+\_\+v\+Err\+Msg\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+A vector with the predefined error messages. 
+
+
+
+Definition at line 66 of file mu\+Parser\+Error.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParserError_8h}{mu\+Parser\+Error.\+h}}\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParserError_8cpp}{mu\+Parser\+Error.\+cpp}}\end{DoxyCompactItemize}

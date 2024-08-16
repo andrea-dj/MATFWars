@@ -1,0 +1,395 @@
+\hypertarget{classmu_1_1Parser}{}\doxysection{mu\+::Parser Class Reference}
+\label{classmu_1_1Parser}\index{mu::Parser@{mu::Parser}}
+
+
+Mathematical expressions parser.  
+
+
+
+
+{\ttfamily \#include $<$mu\+Parser.\+h$>$}
+
+
+
+Inheritance diagram for mu\+::Parser\+:
+% FIG 0
+
+
+Collaboration diagram for mu\+::Parser\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classmu_1_1Parser_a76747bbf8c232e488e15f846e1b4ed34}{Parser}} ()
+\begin{DoxyCompactList}\small\item\em Constructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classmu_1_1Parser_adf55a87f7516fba48d66c73f8862b143}{Init\+Char\+Sets}} () override
+\begin{DoxyCompactList}\small\item\em Define the character sets. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classmu_1_1Parser_a03f590f6ae5af65ddc9135c515321e37}{Init\+Fun}} () override
+\begin{DoxyCompactList}\small\item\em Initialize the default functions. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classmu_1_1Parser_ab78e00caa76fb069be65a19414e74603}{Init\+Const}} () override
+\begin{DoxyCompactList}\small\item\em Initialize constants. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classmu_1_1Parser_a4bd6855409b412e8512826331685c5eb}{Init\+Oprt}} () override
+\begin{DoxyCompactList}\small\item\em Initialize operators. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classmu_1_1Parser_a992ff99cf75af516179444b0dd933c01}{On\+Detect\+Var}} (\mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} $\ast$p\+Expr, int \&n\+Start, int \&n\+End) override
+\item 
+\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} \mbox{\hyperlink{classmu_1_1Parser_ab90f05b78c64f939efe58fccc6173d31}{Diff}} (\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} $\ast$a\+\_\+\+Var, \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} a\+\_\+f\+Pos, \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} a\+\_\+f\+Epsilon=0) const
+\begin{DoxyCompactList}\small\item\em Numerically differentiate with regard to a variable. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{classmu_1_1Parser_aabcffb1cb1555f250e122ddaad2e458f}{Is\+Val}} (const \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} $\ast$\mbox{\hyperlink{muParserDLL_8h_a70627044ecb2b675fbd242e8bf1747b3}{a\+\_\+sz\+Expr}}, int $\ast$a\+\_\+i\+Pos, \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} $\ast$\mbox{\hyperlink{muParserDLL_8h_a8ed6c2f8e84831a06620ad0546609ae6}{a\+\_\+f\+Val}})
+\begin{DoxyCompactList}\small\item\em Default value recognition callback. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Mathematical expressions parser. 
+
+Standard implementation of the mathematical expressions parser. Can be used as a reference implementation for subclassing the parser. 
+
+Definition at line 50 of file mu\+Parser.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classmu_1_1Parser_a76747bbf8c232e488e15f846e1b4ed34}\label{classmu_1_1Parser_a76747bbf8c232e488e15f846e1b4ed34}} 
+\index{mu::Parser@{mu::Parser}!Parser@{Parser}}
+\index{Parser@{Parser}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{Parser()}{Parser()}}
+{\footnotesize\ttfamily mu\+::\+Parser\+::\+Parser (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Constructor. 
+
+Call \mbox{\hyperlink{classmu_1_1ParserBase}{Parser\+Base}} class constructor and trigger \mbox{\hyperlink{classFunction}{Function}}, Operator and Constant initialization. 
+
+Definition at line 79 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{80         :\mbox{\hyperlink{classmu_1_1ParserBase_a41d13be909945b892777ee6773fa1f69}{ParserBase}}()}
+\DoxyCodeLine{81     \{}
+\DoxyCodeLine{82         \mbox{\hyperlink{classmu_1_1ParserBase_a0b49dbe051415f9d2a9d5564c38609e3}{AddValIdent}}(\mbox{\hyperlink{classmu_1_1Parser_aabcffb1cb1555f250e122ddaad2e458f}{IsVal}});}
+\DoxyCodeLine{83 }
+\DoxyCodeLine{84         \mbox{\hyperlink{classmu_1_1Parser_adf55a87f7516fba48d66c73f8862b143}{InitCharSets}}();}
+\DoxyCodeLine{85         \mbox{\hyperlink{classmu_1_1Parser_a03f590f6ae5af65ddc9135c515321e37}{InitFun}}();}
+\DoxyCodeLine{86         \mbox{\hyperlink{classmu_1_1Parser_ab78e00caa76fb069be65a19414e74603}{InitConst}}();}
+\DoxyCodeLine{87         \mbox{\hyperlink{classmu_1_1Parser_a4bd6855409b412e8512826331685c5eb}{InitOprt}}();}
+\DoxyCodeLine{88     \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classmu_1_1Parser_ab90f05b78c64f939efe58fccc6173d31}\label{classmu_1_1Parser_ab90f05b78c64f939efe58fccc6173d31}} 
+\index{mu::Parser@{mu::Parser}!Diff@{Diff}}
+\index{Diff@{Diff}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{Diff()}{Diff()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} mu\+::\+Parser\+::\+Diff (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} $\ast$}]{a\+\_\+\+Var,  }\item[{\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}}}]{a\+\_\+f\+Pos,  }\item[{\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}}}]{a\+\_\+f\+Epsilon = {\ttfamily 0} }\end{DoxyParamCaption}) const}
+
+
+
+Numerically differentiate with regard to a variable. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em a\+\_\+\+Var} & Pointer to the differentiation variable. \\
+\hline
+\mbox{\texttt{ in}}  & {\em a\+\_\+f\+Pos} & Position at which the differentiation should take place. \\
+\hline
+\mbox{\texttt{ in}}  & {\em a\+\_\+f\+Epsilon} & Epsilon used for the numerical differentiation.\\
+\hline
+\end{DoxyParams}
+Numerical differentiation uses a 5 point operator yielding a 4th order formula. The default value for epsilon is 0.\+00074 which is numeric\+\_\+limits$<$double$>$\+::epsilon() $^\wedge$ (1/5). 
+
+Definition at line 212 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{213     \{}
+\DoxyCodeLine{214         \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}} fRes(0);}
+\DoxyCodeLine{215         \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}} fBuf(*a\_Var);}
+\DoxyCodeLine{216         \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}} f[4] = \{ 0,0,0,0 \};}
+\DoxyCodeLine{217         \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}} fEpsilon(a\_fEpsilon);}
+\DoxyCodeLine{218 }
+\DoxyCodeLine{219         \textcolor{comment}{// Backwards compatible calculation of epsilon inc case the user doesn't provide}}
+\DoxyCodeLine{220         \textcolor{comment}{// his own epsilon}}
+\DoxyCodeLine{221         \textcolor{keywordflow}{if} (fEpsilon == 0)}
+\DoxyCodeLine{222             fEpsilon = (a\_fPos == 0) ? (\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}})1e-\/10 : (\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}})1e-\/7 * a\_fPos;}
+\DoxyCodeLine{223 }
+\DoxyCodeLine{224         *a\_Var = a\_fPos + 2 * fEpsilon;  f[0] = \mbox{\hyperlink{classmu_1_1ParserBase_a7160b70c1a04fa79f216e5dcb8d1b9d3}{Eval}}();}
+\DoxyCodeLine{225         *a\_Var = a\_fPos + 1 * fEpsilon;  f[1] = \mbox{\hyperlink{classmu_1_1ParserBase_a7160b70c1a04fa79f216e5dcb8d1b9d3}{Eval}}();}
+\DoxyCodeLine{226         *a\_Var = a\_fPos -\/ 1 * fEpsilon;  f[2] = \mbox{\hyperlink{classmu_1_1ParserBase_a7160b70c1a04fa79f216e5dcb8d1b9d3}{Eval}}();}
+\DoxyCodeLine{227         *a\_Var = a\_fPos -\/ 2 * fEpsilon;  f[3] = \mbox{\hyperlink{classmu_1_1ParserBase_a7160b70c1a04fa79f216e5dcb8d1b9d3}{Eval}}();}
+\DoxyCodeLine{228         *a\_Var = fBuf; \textcolor{comment}{// restore variable}}
+\DoxyCodeLine{229 }
+\DoxyCodeLine{230         fRes = (-\/f[0] + 8 * f[1] -\/ 8 * f[2] + f[3]) / (12 * fEpsilon);}
+\DoxyCodeLine{231         \textcolor{keywordflow}{return} fRes;}
+\DoxyCodeLine{232     \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classmu_1_1Parser_adf55a87f7516fba48d66c73f8862b143}\label{classmu_1_1Parser_adf55a87f7516fba48d66c73f8862b143}} 
+\index{mu::Parser@{mu::Parser}!InitCharSets@{InitCharSets}}
+\index{InitCharSets@{InitCharSets}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{InitCharSets()}{InitCharSets()}}
+{\footnotesize\ttfamily void mu\+::\+Parser\+::\+Init\+Char\+Sets (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Define the character sets. 
+
+\begin{DoxySeeAlso}{See also}
+\mbox{\hyperlink{classmu_1_1ParserBase_adf259477bbaa85e8dd7cb69ef4aa0a7a}{Define\+Name\+Chars}}, \mbox{\hyperlink{classmu_1_1ParserBase_aafd21c418397d5412a75e5b2c1d6db58}{Define\+Oprt\+Chars}}, \mbox{\hyperlink{classmu_1_1ParserBase_ac76d0ceb4ee58babc4f1d0a9ca1e4240}{Define\+Infix\+Oprt\+Chars}}
+\end{DoxySeeAlso}
+This function is used for initializing the default character sets that define the characters to be useable in function and variable names and operators. 
+
+Implements \mbox{\hyperlink{classmu_1_1ParserBase_a3f5c53ef3cba6ab939261677dc2d9709}{mu\+::\+Parser\+Base}}.
+
+
+
+Definition at line 97 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{98     \{}
+\DoxyCodeLine{99         \mbox{\hyperlink{classmu_1_1ParserBase_adf259477bbaa85e8dd7cb69ef4aa0a7a}{DefineNameChars}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}0123456789\_abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"{}}));}
+\DoxyCodeLine{100         \mbox{\hyperlink{classmu_1_1ParserBase_aafd21c418397d5412a75e5b2c1d6db58}{DefineOprtChars}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ+-\/*\string^/?<>=\#!\$\%\&|\string~'\_\{\}"{}}));}
+\DoxyCodeLine{101         \mbox{\hyperlink{classmu_1_1ParserBase_ac76d0ceb4ee58babc4f1d0a9ca1e4240}{DefineInfixOprtChars}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}/+-\/*\string^?<>=\#!\$\%\&|\string~'\_"{}}));}
+\DoxyCodeLine{102     \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 4
+Here is the caller graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classmu_1_1Parser_ab78e00caa76fb069be65a19414e74603}\label{classmu_1_1Parser_ab78e00caa76fb069be65a19414e74603}} 
+\index{mu::Parser@{mu::Parser}!InitConst@{InitConst}}
+\index{InitConst@{InitConst}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{InitConst()}{InitConst()}}
+{\footnotesize\ttfamily void mu\+::\+Parser\+::\+Init\+Const (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Initialize constants. 
+
+By default the parser recognizes two constants. Pi (\char`\"{}pi\char`\"{}) and the Eulerian number (\char`\"{}\+\_\+e\char`\"{}). 
+
+Implements \mbox{\hyperlink{classmu_1_1ParserBase_aad904fb3df8f28659f36d7ce7db4a28c}{mu\+::\+Parser\+Base}}.
+
+
+
+Definition at line 160 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{161     \{}
+\DoxyCodeLine{162         \mbox{\hyperlink{classmu_1_1ParserBase_a8cbb0a5e193daeea647d80dc89f34c65}{DefineConst}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}\_pi"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a4aafa09a2e19ef405336c1f965f5c56e}{MathImpl<value\_type>::CONST\_PI}});}
+\DoxyCodeLine{163         \mbox{\hyperlink{classmu_1_1ParserBase_a8cbb0a5e193daeea647d80dc89f34c65}{DefineConst}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}\_e"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a22ab25bfc87332ce6a20ec769875d3c3}{MathImpl<value\_type>::CONST\_E}});}
+\DoxyCodeLine{164     \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 6
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classmu_1_1Parser_a03f590f6ae5af65ddc9135c515321e37}\label{classmu_1_1Parser_a03f590f6ae5af65ddc9135c515321e37}} 
+\index{mu::Parser@{mu::Parser}!InitFun@{InitFun}}
+\index{InitFun@{InitFun}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{InitFun()}{InitFun()}}
+{\footnotesize\ttfamily void mu\+::\+Parser\+::\+Init\+Fun (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Initialize the default functions. 
+
+
+
+Implements \mbox{\hyperlink{classmu_1_1ParserBase_a1f94305e7b7e9abff6d41242dcf188ed}{mu\+::\+Parser\+Base}}.
+
+
+
+Definition at line 106 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{107     \{}
+\DoxyCodeLine{108         \textcolor{keywordflow}{if} (\mbox{\hyperlink{structmu_1_1TypeInfo}{mu::TypeInfo<mu::value\_type>::IsInteger}}())}
+\DoxyCodeLine{109         \{}
+\DoxyCodeLine{110             \textcolor{comment}{// When setting MUP\_BASETYPE to an integer type}}
+\DoxyCodeLine{111             \textcolor{comment}{// Place functions for dealing with integer values here}}
+\DoxyCodeLine{112             \textcolor{comment}{// ...}}
+\DoxyCodeLine{113             \textcolor{comment}{// ...}}
+\DoxyCodeLine{114             \textcolor{comment}{// ...}}
+\DoxyCodeLine{115         \}}
+\DoxyCodeLine{116         \textcolor{keywordflow}{else}}
+\DoxyCodeLine{117         \{}
+\DoxyCodeLine{118             \textcolor{comment}{// trigonometric functions}}
+\DoxyCodeLine{119             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}sin"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a99e3fc1b9619b53c3c544d430c5eaf57}{MathImpl<value\_type>::Sin}});}
+\DoxyCodeLine{120             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}cos"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a8bb2e5d6cc53bf29dff76539db2689ec}{MathImpl<value\_type>::Cos}});}
+\DoxyCodeLine{121             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}tan"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a1178975495a4ea5ce610f7f2db9d2c15}{MathImpl<value\_type>::Tan}});}
+\DoxyCodeLine{122             \textcolor{comment}{// arcus functions}}
+\DoxyCodeLine{123             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}asin"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a661805db02d0613b6b9a41c9fe4e864f}{MathImpl<value\_type>::ASin}});}
+\DoxyCodeLine{124             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}acos"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_abc33fc3bf395acbf8dad36cd96b2e55a}{MathImpl<value\_type>::ACos}});}
+\DoxyCodeLine{125             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}atan"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a41b701834e2e4fbee78739e0d27e786d}{MathImpl<value\_type>::ATan}});}
+\DoxyCodeLine{126             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}atan2"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aebc8ca92f9ecff0504ae2feb81aa7c52}{MathImpl<value\_type>::ATan2}});}
+\DoxyCodeLine{127             \textcolor{comment}{// hyperbolic functions}}
+\DoxyCodeLine{128             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}sinh"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aae5ae2f9fb6c7c5eec87f06cb7d8e77f}{MathImpl<value\_type>::Sinh}});}
+\DoxyCodeLine{129             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}cosh"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a8e7d4d97eb32cd68247a8edbe8859873}{MathImpl<value\_type>::Cosh}});}
+\DoxyCodeLine{130             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}tanh"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aaad1a25bf8f1b6c4aac5685b04e9afb3}{MathImpl<value\_type>::Tanh}});}
+\DoxyCodeLine{131             \textcolor{comment}{// arcus hyperbolic functions}}
+\DoxyCodeLine{132             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}asinh"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a0bc5346ae5066e6cddca5deee1033595}{MathImpl<value\_type>::ASinh}});}
+\DoxyCodeLine{133             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}acosh"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a3e8b1907f6126ab31f0d0b72b84fc747}{MathImpl<value\_type>::ACosh}});}
+\DoxyCodeLine{134             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}atanh"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a3c07bdfdcb31027b4bee750504be94b7}{MathImpl<value\_type>::ATanh}});}
+\DoxyCodeLine{135             \textcolor{comment}{// Logarithm functions}}
+\DoxyCodeLine{136             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}log2"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a51fae1af1e5ddcb9662fa1679bd200a2}{MathImpl<value\_type>::Log2}});}
+\DoxyCodeLine{137             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}log10"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aa90a67a91bde6f61905914db7c0c5f5b}{MathImpl<value\_type>::Log10}});}
+\DoxyCodeLine{138             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}log"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aa5017afe7626eed91a04dd2ef8c352dd}{MathImpl<value\_type>::Log}});}
+\DoxyCodeLine{139             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}ln"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aa5017afe7626eed91a04dd2ef8c352dd}{MathImpl<value\_type>::Log}});}
+\DoxyCodeLine{140             \textcolor{comment}{// misc}}
+\DoxyCodeLine{141             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}exp"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a0ea44e0086e10c103c8ea29444f79ba7}{MathImpl<value\_type>::Exp}});}
+\DoxyCodeLine{142             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}sqrt"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aa352cccdfd42b462928dda69d1b0bd83}{MathImpl<value\_type>::Sqrt}});}
+\DoxyCodeLine{143             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}sign"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a11aeb28ee6b9bd7c617da3fd4cdd25e7}{MathImpl<value\_type>::Sign}});}
+\DoxyCodeLine{144             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}rint"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a0fe3c35ade419db4cc7a3dc02b7d2a89}{MathImpl<value\_type>::Rint}});}
+\DoxyCodeLine{145             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}abs"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a9c353404e8e47a546307397eca4555ab}{MathImpl<value\_type>::Abs}});}
+\DoxyCodeLine{146             \textcolor{comment}{// Functions with variable number of arguments}}
+\DoxyCodeLine{147             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}sum"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a8f8a8d88fdd328349184b7ff4efcbfcd}{MathImpl<value\_type>::Sum}});}
+\DoxyCodeLine{148             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}avg"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_abfb8b87fc675b7f7ac50870f8bfa2fe9}{MathImpl<value\_type>::Avg}});}
+\DoxyCodeLine{149             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}min"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_afbaefca15a8ebb0e714aa09df04e9542}{MathImpl<value\_type>::Min}});}
+\DoxyCodeLine{150             \mbox{\hyperlink{classmu_1_1ParserBase_a19bff73a29e12bb1af90793ceb258059}{DefineFun}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}max"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_aa423dda58e795dab7c0b03e28364ce08}{MathImpl<value\_type>::Max}});}
+\DoxyCodeLine{151         \}}
+\DoxyCodeLine{152     \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 8
+Here is the caller graph for this function\+:
+% FIG 9
+\mbox{\Hypertarget{classmu_1_1Parser_a4bd6855409b412e8512826331685c5eb}\label{classmu_1_1Parser_a4bd6855409b412e8512826331685c5eb}} 
+\index{mu::Parser@{mu::Parser}!InitOprt@{InitOprt}}
+\index{InitOprt@{InitOprt}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{InitOprt()}{InitOprt()}}
+{\footnotesize\ttfamily void mu\+::\+Parser\+::\+Init\+Oprt (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Initialize operators. 
+
+By default only the unary minus operator is added. 
+
+Implements \mbox{\hyperlink{classmu_1_1ParserBase_a4df16813c9002ff08c96929ba8f0d32b}{mu\+::\+Parser\+Base}}.
+
+
+
+Definition at line 171 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{172     \{}
+\DoxyCodeLine{173         \mbox{\hyperlink{classmu_1_1ParserBase_a5e26f06efc7564a85a5f5ab682ba5a23}{DefineInfixOprt}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}-\/"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_a6afb4450e1dc9ee696dca6e8707bf3ef}{MathImpl<value\_type>::UnaryMinus}});}
+\DoxyCodeLine{174         \mbox{\hyperlink{classmu_1_1ParserBase_a5e26f06efc7564a85a5f5ab682ba5a23}{DefineInfixOprt}}(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}+"{}}), \mbox{\hyperlink{structmu_1_1MathImpl_acccc849fb3d8b3c76499c17cd04ea0f5}{MathImpl<value\_type>::UnaryPlus}});}
+\DoxyCodeLine{175     \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 10
+Here is the caller graph for this function\+:
+% FIG 11
+\mbox{\Hypertarget{classmu_1_1Parser_aabcffb1cb1555f250e122ddaad2e458f}\label{classmu_1_1Parser_aabcffb1cb1555f250e122ddaad2e458f}} 
+\index{mu::Parser@{mu::Parser}!IsVal@{IsVal}}
+\index{IsVal@{IsVal}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{IsVal()}{IsVal()}}
+{\footnotesize\ttfamily int mu\+::\+Parser\+::\+Is\+Val (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} $\ast$}]{a\+\_\+sz\+Expr,  }\item[{int $\ast$}]{a\+\_\+i\+Pos,  }\item[{\mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\+\_\+type}} $\ast$}]{a\+\_\+f\+Val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [protected]}}
+
+
+
+Default value recognition callback. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em a\+\_\+sz\+Expr} & Pointer to the expression \\
+\hline
+\mbox{\texttt{ in,out}}  & {\em a\+\_\+i\+Pos} & Pointer to an index storing the current position within the expression \\
+\hline
+\mbox{\texttt{ out}}  & {\em a\+\_\+f\+Val} & Pointer where the value should be stored in case one is found. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 if a value was found 0 otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line 55 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{56     \{}
+\DoxyCodeLine{57         \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{value\_type}} fVal(0);}
+\DoxyCodeLine{58 }
+\DoxyCodeLine{59         \mbox{\hyperlink{namespacemu_ab3b60f8311eb24cf437182a8d5125774}{stringstream\_type}} stream(\mbox{\hyperlink{muParserDLL_8h_a70627044ecb2b675fbd242e8bf1747b3}{a\_szExpr}});}
+\DoxyCodeLine{60         stream.seekg(0);        \textcolor{comment}{// todo:  check if this really is necessary}}
+\DoxyCodeLine{61         stream.imbue(\mbox{\hyperlink{classmu_1_1ParserBase_ad594b199c33edf6962ba0e21010bc86e}{Parser::s\_locale}});}
+\DoxyCodeLine{62         stream >> fVal;}
+\DoxyCodeLine{63         stringstream\_type::pos\_type iEnd = stream.tellg(); \textcolor{comment}{// Position after reading}}
+\DoxyCodeLine{64 }
+\DoxyCodeLine{65         \textcolor{keywordflow}{if} (iEnd == (stringstream\_type::pos\_type) -\/ 1)}
+\DoxyCodeLine{66             \textcolor{keywordflow}{return} 0;}
+\DoxyCodeLine{67 }
+\DoxyCodeLine{68         *a\_iPos += (int)iEnd;}
+\DoxyCodeLine{69         *\mbox{\hyperlink{muParserDLL_8h_a8ed6c2f8e84831a06620ad0546609ae6}{a\_fVal}} = fVal;}
+\DoxyCodeLine{70         \textcolor{keywordflow}{return} 1;}
+\DoxyCodeLine{71     \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 12
+\mbox{\Hypertarget{classmu_1_1Parser_a992ff99cf75af516179444b0dd933c01}\label{classmu_1_1Parser_a992ff99cf75af516179444b0dd933c01}} 
+\index{mu::Parser@{mu::Parser}!OnDetectVar@{OnDetectVar}}
+\index{OnDetectVar@{OnDetectVar}!mu::Parser@{mu::Parser}}
+\doxysubsubsection{\texorpdfstring{OnDetectVar()}{OnDetectVar()}}
+{\footnotesize\ttfamily void mu\+::\+Parser\+::\+On\+Detect\+Var (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} $\ast$}]{p\+Expr,  }\item[{int \&}]{n\+Start,  }\item[{int \&}]{n\+End }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Reimplemented from \mbox{\hyperlink{classmu_1_1ParserBase_aa8ec96622bf6777c1f20aecb16a84528}{mu\+::\+Parser\+Base}}.
+
+
+
+Definition at line 178 of file mu\+Parser.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{179     \{}
+\DoxyCodeLine{180         \textcolor{comment}{// this is just sample code to illustrate modifying variable names on the fly.}}
+\DoxyCodeLine{181         \textcolor{comment}{// I'm not sure anyone really needs such a feature...}}
+\DoxyCodeLine{182         \textcolor{comment}{/*}}
+\DoxyCodeLine{183 \textcolor{comment}{}}
+\DoxyCodeLine{184 \textcolor{comment}{}}
+\DoxyCodeLine{185 \textcolor{comment}{        string sVar(pExpr-\/>begin()+nStart, pExpr-\/>begin()+nEnd);}}
+\DoxyCodeLine{186 \textcolor{comment}{        string sRepl = std::string("{}\_"{}) + sVar + "{}\_"{};}}
+\DoxyCodeLine{187 \textcolor{comment}{}}
+\DoxyCodeLine{188 \textcolor{comment}{        int nOrigVarEnd = nEnd;}}
+\DoxyCodeLine{189 \textcolor{comment}{        cout << "{}variable detected!\(\backslash\)n"{};}}
+\DoxyCodeLine{190 \textcolor{comment}{        cout << "{}  Expr: "{} << *pExpr << "{}\(\backslash\)n"{};}}
+\DoxyCodeLine{191 \textcolor{comment}{        cout << "{}  Start: "{} << nStart << "{}\(\backslash\)n"{};}}
+\DoxyCodeLine{192 \textcolor{comment}{        cout << "{}  End: "{} << nEnd << "{}\(\backslash\)n"{};}}
+\DoxyCodeLine{193 \textcolor{comment}{        cout << "{}  Var: \(\backslash\)"{}"{} << sVar << "{}\(\backslash\)"{}\(\backslash\)n"{};}}
+\DoxyCodeLine{194 \textcolor{comment}{        cout << "{}  Repl: \(\backslash\)"{}"{} << sRepl << "{}\(\backslash\)"{}\(\backslash\)n"{};}}
+\DoxyCodeLine{195 \textcolor{comment}{        nEnd = nStart + sRepl.length();}}
+\DoxyCodeLine{196 \textcolor{comment}{        cout << "{}  End: "{} << nEnd << "{}\(\backslash\)n"{};}}
+\DoxyCodeLine{197 \textcolor{comment}{        pExpr-\/>replace(pExpr-\/>begin()+nStart, pExpr-\/>begin()+nOrigVarEnd, sRepl);}}
+\DoxyCodeLine{198 \textcolor{comment}{        cout << "{}  New expr: "{} << *pExpr << "{}\(\backslash\)n"{};}}
+\DoxyCodeLine{199 \textcolor{comment}{        */}}
+\DoxyCodeLine{200     \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParser_8h}{mu\+Parser.\+h}}\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParser_8cpp}{mu\+Parser.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,745 @@
+\hypertarget{classGuessGame}{}\doxysection{Guess\+Game Class Reference}
+\label{classGuessGame}\index{GuessGame@{GuessGame}}
+
+
+{\ttfamily \#include $<$guessgame.\+h$>$}
+
+
+
+Inheritance diagram for Guess\+Game\+:
+% FIG 0
+
+
+Collaboration diagram for Guess\+Game\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classGuessGame_a64710e8fe66fea98df3de87c7b0e4ada}{back\+Guess\+Clicked}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_ab6940fcc8f6d58708ed1625567354d93}{menu\+Guess\+From\+Result}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_adc2e98946f244304dd4c51178accec0d}{new\+Function\+Is\+Set}} (\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGuessGame_a0f66230bc4f76543465b6f89940adf2e}{Guess\+Game}} (QWidget $\ast$parent=nullptr)
+\item 
+void \mbox{\hyperlink{classGuessGame_a17749d2f6b23bd82da114de1a77f6fab}{start\+Guess\+Game}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_aeca7405a05c9cdd2234b954f65064e5a}{set\+Difficulty}} (\mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} mode)
+\item 
+\mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} \mbox{\hyperlink{classGuessGame_ae625d9d77a536e040657c0736563cd06}{get\+Difficulty}} () const
+\item 
+\mbox{\hyperlink{classGuessGame_a7707f394633c10e9b66af53f3728ce36}{$\sim$\+Guess\+Game}} ()
+\item 
+\mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} \mbox{\hyperlink{classGuessGame_a1d236bbc7d69c309bbb8b00163f7f1aa}{diff}} () const
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classGuessGame_a4840c0fe2744fe5bdee4c2b1add20b2e}{resize\+Event}} (QResize\+Event $\ast$event) override
+\item 
+bool \mbox{\hyperlink{classGuessGame_a84efd8c37220304b9a1d7cdafd675cd8}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classGuessGame_aa148a38d51592c2240b5f1b513e2ce2c}{on\+\_\+back\+\_\+guess\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_a2c62b84e9baeecb8a561755ac4be5ec5}{draw\+Current\+Function}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_a60673c8f9cf52b75ff02f26f6ddcec63}{choose\+Function\+Index}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_a95b0704bfd31324f0c2281d8ab9c288b}{show\+Time}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_aeba39f95e857889f300915ad3af1a143}{check\+Answer\+And\+Set\+New\+Function}} ()
+\item 
+void \mbox{\hyperlink{classGuessGame_a8eb8bd358b900105e5e42ddab0116512}{result\+Window}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classGuessGame_aade0645155f4fe2da684275d1920969c}{read\+Functions\+From\+File}} (std\+::string file\+Name)
+\item 
+void \mbox{\hyperlink{classGuessGame_a291fde751793bbddedd0b80b161041e8}{reset\+Score}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUi_1_1GuessGame}{Ui\+::\+Guess\+Game}} $\ast$ \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}
+\item 
+\mbox{\hyperlink{classTimer}{Timer}} $\ast$ \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\+\_\+timer}}
+\item 
+QGraphics\+Scene $\ast$ \mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\+\_\+canvas}}
+\item 
+std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{classGuessGame_a7c414083e37bf356d0033ed48f34686b}{m\+\_\+functions}}
+\item 
+std\+::unordered\+\_\+set$<$ int $>$ \mbox{\hyperlink{classGuessGame_a05b44292c746377309b3b3eeff71bada}{m\+\_\+used\+Functions}}
+\item 
+int \mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\+\_\+current\+Function\+Index}} = -\/1
+\item 
+int \mbox{\hyperlink{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}{m\+\_\+score}} = 0
+\item 
+\mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} \mbox{\hyperlink{classGuessGame_a64be0c1ef3e5b4a1a954f75d89648d58}{m\+\_\+diff}} = \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897a253b7db28b1cf4b5951e6d2435ee6514}{easy}}
+\item 
+int \mbox{\hyperlink{classGuessGame_a9e737880bbc0b62d5a5affc2d1e64d78}{m\+\_\+point\+Diff}} = 1
+\item 
+QString \mbox{\hyperlink{classGuessGame_ad8de1a4c80744b0017769a01058c17df}{back\+Style}}
+\item 
+QString \mbox{\hyperlink{classGuessGame_a8d6c0ae4c25cfa7d0fbd514187215987}{enter\+Style}}
+\item 
+\mbox{\hyperlink{classResult}{Result}} $\ast$ \mbox{\hyperlink{classGuessGame_a58343698222fbaff04c145fa773d2a0f}{ptr\+Result}} = nullptr
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 28 of file guessgame.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classGuessGame_a0f66230bc4f76543465b6f89940adf2e}\label{classGuessGame_a0f66230bc4f76543465b6f89940adf2e}} 
+\index{GuessGame@{GuessGame}!GuessGame@{GuessGame}}
+\index{GuessGame@{GuessGame}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{GuessGame()}{GuessGame()}}
+{\footnotesize\ttfamily Guess\+Game\+::\+Guess\+Game (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 5 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{5                                     :}
+\DoxyCodeLine{6     QDialog(parent),}
+\DoxyCodeLine{7     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1GuessGame}{Ui::GuessGame}}),}
+\DoxyCodeLine{8     \mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}(\textcolor{keyword}{new} \mbox{\hyperlink{classCanvas}{Canvas}}(\textcolor{keyword}{this}))}
+\DoxyCodeLine{9 \{}
+\DoxyCodeLine{10     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a3ec3f30df154dc1711ff7a0e64b45a9b}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{11     \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}} = \textcolor{keyword}{new} \mbox{\hyperlink{classTimer}{Timer}}(45);}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{13     \mbox{\hyperlink{classGuessGame_a58343698222fbaff04c145fa773d2a0f}{ptrResult}}=\textcolor{keyword}{new} \mbox{\hyperlink{classResult}{Result}}();}
+\DoxyCodeLine{14 }
+\DoxyCodeLine{15     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setRenderHints(QPainter::Antialiasing);}
+\DoxyCodeLine{16     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setAlignment(Qt::AlignTop | Qt::AlignLeft);}
+\DoxyCodeLine{17 }
+\DoxyCodeLine{18     \textcolor{comment}{// signali i slotovi}}
+\DoxyCodeLine{19     \textcolor{comment}{// FIX: pravi problem ako se oba prikljuce, salju se dupli signali}}
+\DoxyCodeLine{20     connect(\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}, \&QPushButton::clicked, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classGuessGame_aeba39f95e857889f300915ad3af1a143}{GuessGame::checkAnswerAndSetNewFunction}});}
+\DoxyCodeLine{21     connect(\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a7b5dfe5da206778f3ebcdd2639ecf685}{leFunctionInput}}, \&QLineEdit::returnPressed, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classGuessGame_aeba39f95e857889f300915ad3af1a143}{GuessGame::checkAnswerAndSetNewFunction}});    }
+\DoxyCodeLine{22     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classGuessGame_adc2e98946f244304dd4c51178accec0d}{GuessGame::newFunctionIsSet}}, \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}), \&\mbox{\hyperlink{classCanvas_adef0aad7391201fb8a05e3ea4def0a3f}{Canvas::setFunction}});}
+\DoxyCodeLine{23 }
+\DoxyCodeLine{24     connect(\mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}, SIGNAL(secPassed()), \textcolor{keyword}{this}, SLOT(\mbox{\hyperlink{classGuessGame_a95b0704bfd31324f0c2281d8ab9c288b}{showTime}}()));}
+\DoxyCodeLine{25     connect(\mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}, SIGNAL(timerExpired()), \textcolor{keyword}{this}, SLOT(\mbox{\hyperlink{classGuessGame_a8eb8bd358b900105e5e42ddab0116512}{resultWindow}}()));}
+\DoxyCodeLine{26 }
+\DoxyCodeLine{27     connect(\mbox{\hyperlink{classGuessGame_a58343698222fbaff04c145fa773d2a0f}{ptrResult}}, \&\mbox{\hyperlink{classResult_a6ad88e438239a1aece3bc4e4a907d4b1}{Result::menuResultClicked}}, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classGuessGame_ab6940fcc8f6d58708ed1625567354d93}{GuessGame::menuGuessFromResult}});}
+\DoxyCodeLine{28 }
+\DoxyCodeLine{29 }
+\DoxyCodeLine{30     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{31     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{32     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{33     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{34 }
+\DoxyCodeLine{35     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{36     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{37     \mbox{\hyperlink{classGuessGame_a8d6c0ae4c25cfa7d0fbd514187215987}{enterStyle}}=\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>styleSheet();}
+\DoxyCodeLine{38     \mbox{\hyperlink{classGuessGame_ad8de1a4c80744b0017769a01058c17df}{backStyle}}=\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>styleSheet();}
+\DoxyCodeLine{39 }
+\DoxyCodeLine{40     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a7b5dfe5da206778f3ebcdd2639ecf685}{leFunctionInput}}-\/>setFocusPolicy(Qt::StrongFocus);}
+\DoxyCodeLine{41 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classGuessGame_a7707f394633c10e9b66af53f3728ce36}\label{classGuessGame_a7707f394633c10e9b66af53f3728ce36}} 
+\index{GuessGame@{GuessGame}!````~GuessGame@{$\sim$GuessGame}}
+\index{````~GuessGame@{$\sim$GuessGame}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{$\sim$GuessGame()}{~GuessGame()}}
+{\footnotesize\ttfamily Guess\+Game\+::$\sim$\+Guess\+Game (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 84 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{85 \{}
+\DoxyCodeLine{86     \textcolor{keyword}{delete} \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}};}
+\DoxyCodeLine{87     \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>deleteLater();}
+\DoxyCodeLine{88 }
+\DoxyCodeLine{89 }
+\DoxyCodeLine{90 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classGuessGame_a64710e8fe66fea98df3de87c7b0e4ada}\label{classGuessGame_a64710e8fe66fea98df3de87c7b0e4ada}} 
+\index{GuessGame@{GuessGame}!backGuessClicked@{backGuessClicked}}
+\index{backGuessClicked@{backGuessClicked}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{backGuessClicked}{backGuessClicked}}
+{\footnotesize\ttfamily void Guess\+Game\+::back\+Guess\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 253 of file moc\+\_\+guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{254 \{}
+\DoxyCodeLine{255     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{256 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classGuessGame_aeba39f95e857889f300915ad3af1a143}\label{classGuessGame_aeba39f95e857889f300915ad3af1a143}} 
+\index{GuessGame@{GuessGame}!checkAnswerAndSetNewFunction@{checkAnswerAndSetNewFunction}}
+\index{checkAnswerAndSetNewFunction@{checkAnswerAndSetNewFunction}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{checkAnswerAndSetNewFunction}{checkAnswerAndSetNewFunction}}
+{\footnotesize\ttfamily void Guess\+Game\+::check\+Answer\+And\+Set\+New\+Function (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 107 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{108 \{}
+\DoxyCodeLine{109     std::string answer = \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a7b5dfe5da206778f3ebcdd2639ecf685}{leFunctionInput}}-\/>text().toStdString();}
+\DoxyCodeLine{110 }
+\DoxyCodeLine{111     \mbox{\hyperlink{classFunction}{Function}}* currentFunction = \textcolor{keyword}{new} \mbox{\hyperlink{classFunction}{Function}}(\mbox{\hyperlink{classGuessGame_a7c414083e37bf356d0033ed48f34686b}{m\_functions}}[\mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}}]);}
+\DoxyCodeLine{112     \mbox{\hyperlink{classFunction}{Function}}* answerFunction = \textcolor{keyword}{new} \mbox{\hyperlink{classFunction}{Function}}(answer);}
+\DoxyCodeLine{113 }
+\DoxyCodeLine{114     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a7b5dfe5da206778f3ebcdd2639ecf685}{leFunctionInput}}-\/>setText(\textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{115 }
+\DoxyCodeLine{116     \textcolor{keywordflow}{if} (currentFunction-\/>\mbox{\hyperlink{classFunction_a3dc11e30f3e1b6a0beaa94247c363cac}{equals}}(answerFunction)) \{}
+\DoxyCodeLine{117 }
+\DoxyCodeLine{118         \mbox{\hyperlink{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}{m\_score}} += \mbox{\hyperlink{classGuessGame_a9e737880bbc0b62d5a5affc2d1e64d78}{m\_pointDiff}};}
+\DoxyCodeLine{119 }
+\DoxyCodeLine{120         \textcolor{keywordtype}{int} extraTime = 2;}
+\DoxyCodeLine{121         \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>\mbox{\hyperlink{classTimer_a92e86142730e2275789f9b36e239e33f}{addSec}}(extraTime);}
+\DoxyCodeLine{122 }
+\DoxyCodeLine{123         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a8c92dfb73df33c7693083e8f7c09856a}{score\_label}}-\/>setText(QString::number(\mbox{\hyperlink{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}{m\_score}}));}
+\DoxyCodeLine{124         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setBackgroundBrush(QBrush(Qt::green));}
+\DoxyCodeLine{125     \}}
+\DoxyCodeLine{126     \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{127         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setBackgroundBrush(QBrush(Qt::red));}
+\DoxyCodeLine{128     \}}
+\DoxyCodeLine{129 }
+\DoxyCodeLine{130     QTimer::singleShot(500, [\textcolor{keyword}{this}]() \{}
+\DoxyCodeLine{131         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setBackgroundBrush(QBrush(Qt::white));}
+\DoxyCodeLine{132     \});}
+\DoxyCodeLine{133 }
+\DoxyCodeLine{134 }
+\DoxyCodeLine{135     \textcolor{keyword}{delete} currentFunction;}
+\DoxyCodeLine{136     \textcolor{keyword}{delete} answerFunction;}
+\DoxyCodeLine{137 }
+\DoxyCodeLine{138     \mbox{\hyperlink{classGuessGame_a60673c8f9cf52b75ff02f26f6ddcec63}{chooseFunctionIndex}}();}
+\DoxyCodeLine{139 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 4
+Here is the caller graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classGuessGame_a60673c8f9cf52b75ff02f26f6ddcec63}\label{classGuessGame_a60673c8f9cf52b75ff02f26f6ddcec63}} 
+\index{GuessGame@{GuessGame}!chooseFunctionIndex@{chooseFunctionIndex}}
+\index{chooseFunctionIndex@{chooseFunctionIndex}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{chooseFunctionIndex}{chooseFunctionIndex}}
+{\footnotesize\ttfamily void Guess\+Game\+::choose\+Function\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 142 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{143 \{}
+\DoxyCodeLine{144     \textcolor{keywordtype}{int} size = \mbox{\hyperlink{classGuessGame_a7c414083e37bf356d0033ed48f34686b}{m\_functions}}.size();}
+\DoxyCodeLine{145 }
+\DoxyCodeLine{146     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classGuessGame_a05b44292c746377309b3b3eeff71bada}{m\_usedFunctions}}.size() == size) \mbox{\hyperlink{classGuessGame_a05b44292c746377309b3b3eeff71bada}{m\_usedFunctions}}.clear();}
+\DoxyCodeLine{147 }
+\DoxyCodeLine{148     \textcolor{keywordflow}{while}(\mbox{\hyperlink{classGuessGame_a05b44292c746377309b3b3eeff71bada}{m\_usedFunctions}}.count(\mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}}) > 0  || \mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}} == -\/1)}
+\DoxyCodeLine{149         \mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}} =  QRandomGenerator::global()-\/>bounded(size);}
+\DoxyCodeLine{150 }
+\DoxyCodeLine{151     \mbox{\hyperlink{classGuessGame_a05b44292c746377309b3b3eeff71bada}{m\_usedFunctions}}.insert(\mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}});}
+\DoxyCodeLine{152 }
+\DoxyCodeLine{153     \mbox{\hyperlink{classGuessGame_a2c62b84e9baeecb8a561755ac4be5ec5}{drawCurrentFunction}}();}
+\DoxyCodeLine{154 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 6
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classGuessGame_a1d236bbc7d69c309bbb8b00163f7f1aa}\label{classGuessGame_a1d236bbc7d69c309bbb8b00163f7f1aa}} 
+\index{GuessGame@{GuessGame}!diff@{diff}}
+\index{diff@{diff}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{diff()}{diff()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} Guess\+Game\+::diff (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{classGuessGame_a2c62b84e9baeecb8a561755ac4be5ec5}\label{classGuessGame_a2c62b84e9baeecb8a561755ac4be5ec5}} 
+\index{GuessGame@{GuessGame}!drawCurrentFunction@{drawCurrentFunction}}
+\index{drawCurrentFunction@{drawCurrentFunction}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{drawCurrentFunction}{drawCurrentFunction}}
+{\footnotesize\ttfamily void Guess\+Game\+::draw\+Current\+Function (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 156 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{157 \{}
+\DoxyCodeLine{158     \textcolor{keyword}{const} \textcolor{keyword}{auto} functionString = \mbox{\hyperlink{classGuessGame_a7c414083e37bf356d0033ed48f34686b}{m\_functions}}[\mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}}];}
+\DoxyCodeLine{159 }
+\DoxyCodeLine{160     \mbox{\hyperlink{classFunction}{Function}}* newFunction = \textcolor{keyword}{new} \mbox{\hyperlink{classFunction}{Function}}(functionString);}
+\DoxyCodeLine{161     newFunction-\/>\mbox{\hyperlink{classFunction_a5ace6faa4ef8e33cfb9acf2611ea375a}{cutOffNan}}();}
+\DoxyCodeLine{162 \textcolor{comment}{//    qDebug() << QString::fromStdString(functionString);}}
+\DoxyCodeLine{163 \textcolor{comment}{//    qDebug() << newFunction-\/>points();}}
+\DoxyCodeLine{164     newFunction-\/>\mbox{\hyperlink{classFunction_a012069702c5205fb71746de064982c65}{scaleToCanvas}}(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}-\/>width(), \mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}-\/>height(), \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}})-\/>\mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}());}
+\DoxyCodeLine{165     newFunction-\/>\mbox{\hyperlink{classFunction_acc51f2a318d49571a4dfd7ae038f4b72}{translatePointsObserverView}}(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}-\/>width()/2, \mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}-\/>height()/2);}
+\DoxyCodeLine{166 }
+\DoxyCodeLine{167     QRectF sceneRect = QRectF(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}-\/>sceneRect());}
+\DoxyCodeLine{168 }
+\DoxyCodeLine{169     \mbox{\hyperlink{classFunctionNode}{FunctionNode}}* node = \textcolor{keyword}{new} \mbox{\hyperlink{classFunctionNode}{FunctionNode}}(newFunction, sceneRect.width(), sceneRect.height());}
+\DoxyCodeLine{170 }
+\DoxyCodeLine{171     emit \mbox{\hyperlink{classGuessGame_adc2e98946f244304dd4c51178accec0d}{newFunctionIsSet}}(node);}
+\DoxyCodeLine{172 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 8
+Here is the caller graph for this function\+:
+% FIG 9
+\mbox{\Hypertarget{classGuessGame_a84efd8c37220304b9a1d7cdafd675cd8}\label{classGuessGame_a84efd8c37220304b9a1d7cdafd675cd8}} 
+\index{GuessGame@{GuessGame}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool Guess\+Game\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 191 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{191                                                       \{}
+\DoxyCodeLine{192     \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{193         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{194         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classGuessGame_a8d6c0ae4c25cfa7d0fbd514187215987}{enterStyle}}+\textcolor{stringliteral}{"{}border:7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{195     \}}
+\DoxyCodeLine{196     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{197         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{198         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classGuessGame_ad8de1a4c80744b0017769a01058c17df}{backStyle}}+\textcolor{stringliteral}{"{}border:7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{199     \}}
+\DoxyCodeLine{200     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{201         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ae595b078f80ce613eb32ac9308cbc86a}{enter\_guess\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classGuessGame_a8d6c0ae4c25cfa7d0fbd514187215987}{enterStyle}});}
+\DoxyCodeLine{202     \}}
+\DoxyCodeLine{203     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{204         \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_ac120bc43f4c8528b766d9723b5c1d3de}{back\_guess\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classGuessGame_ad8de1a4c80744b0017769a01058c17df}{backStyle}});}
+\DoxyCodeLine{205     \}}
+\DoxyCodeLine{206 }
+\DoxyCodeLine{207     \textcolor{keywordflow}{return} QDialog::eventFilter(obj,event);}
+\DoxyCodeLine{208 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classGuessGame_ae625d9d77a536e040657c0736563cd06}\label{classGuessGame_ae625d9d77a536e040657c0736563cd06}} 
+\index{GuessGame@{GuessGame}!getDifficulty@{getDifficulty}}
+\index{getDifficulty@{getDifficulty}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{getDifficulty()}{getDifficulty()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} Guess\+Game\+::get\+Difficulty (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 216 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{217 \{}
+\DoxyCodeLine{218     \textcolor{keywordflow}{return} \mbox{\hyperlink{classGuessGame_a64be0c1ef3e5b4a1a954f75d89648d58}{m\_diff}};}
+\DoxyCodeLine{219 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classGuessGame_ab6940fcc8f6d58708ed1625567354d93}\label{classGuessGame_ab6940fcc8f6d58708ed1625567354d93}} 
+\index{GuessGame@{GuessGame}!menuGuessFromResult@{menuGuessFromResult}}
+\index{menuGuessFromResult@{menuGuessFromResult}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{menuGuessFromResult}{menuGuessFromResult}}
+{\footnotesize\ttfamily void Guess\+Game\+::menu\+Guess\+From\+Result (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 259 of file moc\+\_\+guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{260 \{}
+\DoxyCodeLine{261     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 1, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{262 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 10
+\mbox{\Hypertarget{classGuessGame_adc2e98946f244304dd4c51178accec0d}\label{classGuessGame_adc2e98946f244304dd4c51178accec0d}} 
+\index{GuessGame@{GuessGame}!newFunctionIsSet@{newFunctionIsSet}}
+\index{newFunctionIsSet@{newFunctionIsSet}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{newFunctionIsSet}{newFunctionIsSet}}
+{\footnotesize\ttfamily void Guess\+Game\+::new\+Function\+Is\+Set (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$}]{\+\_\+t1 }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 265 of file moc\+\_\+guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{266 \{}
+\DoxyCodeLine{267     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{268     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 2, \_a);}
+\DoxyCodeLine{269 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 11
+\mbox{\Hypertarget{classGuessGame_aa148a38d51592c2240b5f1b513e2ce2c}\label{classGuessGame_aa148a38d51592c2240b5f1b513e2ce2c}} 
+\index{GuessGame@{GuessGame}!on\_back\_guess\_button\_clicked@{on\_back\_guess\_button\_clicked}}
+\index{on\_back\_guess\_button\_clicked@{on\_back\_guess\_button\_clicked}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{on\_back\_guess\_button\_clicked}{on\_back\_guess\_button\_clicked}}
+{\footnotesize\ttfamily void Guess\+Game\+::on\+\_\+back\+\_\+guess\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 92 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{93 \{}
+\DoxyCodeLine{94     \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>\mbox{\hyperlink{classTimer_ae3c80a301051cec0622cf0d29b083f6b}{stopCount}}();}
+\DoxyCodeLine{95 }
+\DoxyCodeLine{96     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a1aa6aa5b68e70c230aef6cef86f2c44e}{timer\_label}}-\/>setText(\textcolor{stringliteral}{"{} "{}});}
+\DoxyCodeLine{97     this-\/>hide();}
+\DoxyCodeLine{98     \mbox{\hyperlink{classGuessGame_a291fde751793bbddedd0b80b161041e8}{resetScore}}();}
+\DoxyCodeLine{99     emit \mbox{\hyperlink{classGuessGame_a64710e8fe66fea98df3de87c7b0e4ada}{backGuessClicked}}();}
+\DoxyCodeLine{100 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 12
+\mbox{\Hypertarget{classGuessGame_aade0645155f4fe2da684275d1920969c}\label{classGuessGame_aade0645155f4fe2da684275d1920969c}} 
+\index{GuessGame@{GuessGame}!readFunctionsFromFile@{readFunctionsFromFile}}
+\index{readFunctionsFromFile@{readFunctionsFromFile}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{readFunctionsFromFile()}{readFunctionsFromFile()}}
+{\footnotesize\ttfamily void Guess\+Game\+::read\+Functions\+From\+File (\begin{DoxyParamCaption}\item[{std\+::string}]{file\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 174 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{175 \{}
+\DoxyCodeLine{176     QFile file(QString::fromStdString(fileName));}
+\DoxyCodeLine{177     \textcolor{keywordflow}{if} (file.open(QIODevice::ReadOnly | QIODevice::Text)) \{}
+\DoxyCodeLine{178         QTextStream stream(\&file);}
+\DoxyCodeLine{179         \textcolor{keywordflow}{while} (!stream.atEnd()) \{}
+\DoxyCodeLine{180             QString qLine = stream.readLine();}
+\DoxyCodeLine{181             std::string line = qLine.toStdString();}
+\DoxyCodeLine{182             \mbox{\hyperlink{classGuessGame_a7c414083e37bf356d0033ed48f34686b}{m\_functions}}.push\_back(line);}
+\DoxyCodeLine{183         \}}
+\DoxyCodeLine{184         file.close();}
+\DoxyCodeLine{185     \} \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{186         \mbox{\hyperlink{namespaceCatch_a4e5b5dc07abdfa30de33593dfab71f43}{std::cerr}} << \textcolor{stringliteral}{"{}Unable to open file"{}} << std::endl;}
+\DoxyCodeLine{187     \}}
+\DoxyCodeLine{188 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 13
+Here is the caller graph for this function\+:
+% FIG 14
+\mbox{\Hypertarget{classGuessGame_a291fde751793bbddedd0b80b161041e8}\label{classGuessGame_a291fde751793bbddedd0b80b161041e8}} 
+\index{GuessGame@{GuessGame}!resetScore@{resetScore}}
+\index{resetScore@{resetScore}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{resetScore()}{resetScore()}}
+{\footnotesize\ttfamily void Guess\+Game\+::reset\+Score (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 210 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{211 \{}
+\DoxyCodeLine{212     \mbox{\hyperlink{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}{m\_score}} = 0;}
+\DoxyCodeLine{213     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a8c92dfb73df33c7693083e8f7c09856a}{score\_label}}-\/>setText(QString::number(\mbox{\hyperlink{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}{m\_score}}));}
+\DoxyCodeLine{214 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 15
+\mbox{\Hypertarget{classGuessGame_a4840c0fe2744fe5bdee4c2b1add20b2e}\label{classGuessGame_a4840c0fe2744fe5bdee4c2b1add20b2e}} 
+\index{GuessGame@{GuessGame}!resizeEvent@{resizeEvent}}
+\index{resizeEvent@{resizeEvent}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{resizeEvent()}{resizeEvent()}}
+{\footnotesize\ttfamily void Guess\+Game\+::resize\+Event (\begin{DoxyParamCaption}\item[{QResize\+Event $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 43 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{44 \{}
+\DoxyCodeLine{45     QWidget::resizeEvent(event);}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{47     \mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}}-\/>setSceneRect(\mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>rect());}
+\DoxyCodeLine{48     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setBackgroundBrush(QBrush(Qt::white));}
+\DoxyCodeLine{49     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_aae84dd94d2f5bf2b434f451cdcf97ce6}{gvCanvas}}-\/>setScene(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}});}
+\DoxyCodeLine{50 }
+\DoxyCodeLine{51     \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}{m\_canvas}})-\/>addCoordinateSystem();}
+\DoxyCodeLine{52     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}{m\_currentFunctionIndex}} != -\/1) \mbox{\hyperlink{classGuessGame_a2c62b84e9baeecb8a561755ac4be5ec5}{drawCurrentFunction}}();}
+\DoxyCodeLine{53 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 16
+\mbox{\Hypertarget{classGuessGame_a8eb8bd358b900105e5e42ddab0116512}\label{classGuessGame_a8eb8bd358b900105e5e42ddab0116512}} 
+\index{GuessGame@{GuessGame}!resultWindow@{resultWindow}}
+\index{resultWindow@{resultWindow}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{resultWindow}{resultWindow}}
+{\footnotesize\ttfamily void Guess\+Game\+::result\+Window (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 222 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{223 \{}
+\DoxyCodeLine{224     \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>\mbox{\hyperlink{classTimer_ae3c80a301051cec0622cf0d29b083f6b}{stopCount}}();}
+\DoxyCodeLine{225     \textcolor{comment}{//m\_functions.clear();}}
+\DoxyCodeLine{226     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a1aa6aa5b68e70c230aef6cef86f2c44e}{timer\_label}}-\/>setText(\textcolor{stringliteral}{"{} "{}});}
+\DoxyCodeLine{227     \mbox{\hyperlink{classGuessGame_a58343698222fbaff04c145fa773d2a0f}{ptrResult}}-\/>\mbox{\hyperlink{classResult_a23319b26714e7324829ae356664accd9}{evaluateForLeaderboard}}(\mbox{\hyperlink{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}{m\_score}});}
+\DoxyCodeLine{228     \mbox{\hyperlink{classGuessGame_a58343698222fbaff04c145fa773d2a0f}{ptrResult}}-\/>show();}
+\DoxyCodeLine{229     this-\/>hide();}
+\DoxyCodeLine{230 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 17
+Here is the caller graph for this function\+:
+% FIG 18
+\mbox{\Hypertarget{classGuessGame_aeca7405a05c9cdd2234b954f65064e5a}\label{classGuessGame_aeca7405a05c9cdd2234b954f65064e5a}} 
+\index{GuessGame@{GuessGame}!setDifficulty@{setDifficulty}}
+\index{setDifficulty@{setDifficulty}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{setDifficulty()}{setDifficulty()}}
+{\footnotesize\ttfamily void Guess\+Game\+::set\+Difficulty (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}}}]{mode }\end{DoxyParamCaption})}
+
+
+
+Definition at line 79 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{80 \{}
+\DoxyCodeLine{81     \mbox{\hyperlink{classGuessGame_a64be0c1ef3e5b4a1a954f75d89648d58}{m\_diff}} = mode;}
+\DoxyCodeLine{82 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 19
+\mbox{\Hypertarget{classGuessGame_a95b0704bfd31324f0c2281d8ab9c288b}\label{classGuessGame_a95b0704bfd31324f0c2281d8ab9c288b}} 
+\index{GuessGame@{GuessGame}!showTime@{showTime}}
+\index{showTime@{showTime}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{showTime}{showTime}}
+{\footnotesize\ttfamily void Guess\+Game\+::show\+Time (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 102 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{103 \{}
+\DoxyCodeLine{104     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a1aa6aa5b68e70c230aef6cef86f2c44e}{timer\_label}}-\/>setText(QString::number((\mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>\mbox{\hyperlink{classTimer_a67a4e0545ccb3cdf1778b85615f80abf}{getSec}}()) >= 0 ? (\mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>\mbox{\hyperlink{classTimer_a67a4e0545ccb3cdf1778b85615f80abf}{getSec}}()) : 0));}
+\DoxyCodeLine{105 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 20
+Here is the caller graph for this function\+:
+% FIG 21
+\mbox{\Hypertarget{classGuessGame_a17749d2f6b23bd82da114de1a77f6fab}\label{classGuessGame_a17749d2f6b23bd82da114de1a77f6fab}} 
+\index{GuessGame@{GuessGame}!startGuessGame@{startGuessGame}}
+\index{startGuessGame@{startGuessGame}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{startGuessGame()}{startGuessGame()}}
+{\footnotesize\ttfamily void Guess\+Game\+::start\+Guess\+Game (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 55 of file guessgame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{56 \{}
+\DoxyCodeLine{57     \mbox{\hyperlink{classGuessGame_a291fde751793bbddedd0b80b161041e8}{resetScore}}();}
+\DoxyCodeLine{58     \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>start();}
+\DoxyCodeLine{59     \mbox{\hyperlink{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}{m\_timer}}-\/>\mbox{\hyperlink{classTimer_a06318b9af67090ee96472e034914e0b5}{resetSec}}();}
+\DoxyCodeLine{60 }
+\DoxyCodeLine{61     \mbox{\hyperlink{classGuessGame_a7c414083e37bf356d0033ed48f34686b}{m\_functions}}.clear();}
+\DoxyCodeLine{62     \mbox{\hyperlink{classGuessGame_a05b44292c746377309b3b3eeff71bada}{m\_usedFunctions}}.clear();}
+\DoxyCodeLine{63 }
+\DoxyCodeLine{64     \mbox{\hyperlink{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}{ui}}-\/>\mbox{\hyperlink{classUi__GuessGame_a7b5dfe5da206778f3ebcdd2639ecf685}{leFunctionInput}}-\/>setText(\textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{65 }
+\DoxyCodeLine{66     \textcolor{keywordflow}{switch} (\mbox{\hyperlink{classGuessGame_a64be0c1ef3e5b4a1a954f75d89648d58}{m\_diff}}) \{}
+\DoxyCodeLine{67     \textcolor{keywordflow}{case} \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897a253b7db28b1cf4b5951e6d2435ee6514}{easy}}:}
+\DoxyCodeLine{68         \mbox{\hyperlink{classGuessGame_aade0645155f4fe2da684275d1920969c}{readFunctionsFromFile}}(\textcolor{stringliteral}{"{}:/functionSets/easyFunctionSet.txt"{}});}
+\DoxyCodeLine{69         \mbox{\hyperlink{classGuessGame_a9e737880bbc0b62d5a5affc2d1e64d78}{m\_pointDiff}} = 1;}
+\DoxyCodeLine{70         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{71     \textcolor{keywordflow}{case} \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897a1b7b3ad9bc6a00a1b9112c356d0fa4b1}{hard}}:}
+\DoxyCodeLine{72         \mbox{\hyperlink{classGuessGame_aade0645155f4fe2da684275d1920969c}{readFunctionsFromFile}}(\textcolor{stringliteral}{"{}:/functionSets/hardFunctionSet.txt"{}});}
+\DoxyCodeLine{73         \mbox{\hyperlink{classGuessGame_a9e737880bbc0b62d5a5affc2d1e64d78}{m\_pointDiff}} = 2;}
+\DoxyCodeLine{74         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{75     \}}
+\DoxyCodeLine{76     \mbox{\hyperlink{classGuessGame_a60673c8f9cf52b75ff02f26f6ddcec63}{chooseFunctionIndex}}();}
+\DoxyCodeLine{77 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 22
+Here is the caller graph for this function\+:
+% FIG 23
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classGuessGame_ad8de1a4c80744b0017769a01058c17df}\label{classGuessGame_ad8de1a4c80744b0017769a01058c17df}} 
+\index{GuessGame@{GuessGame}!backStyle@{backStyle}}
+\index{backStyle@{backStyle}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{backStyle}{backStyle}}
+{\footnotesize\ttfamily QString Guess\+Game\+::back\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 74 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a8d6c0ae4c25cfa7d0fbd514187215987}\label{classGuessGame_a8d6c0ae4c25cfa7d0fbd514187215987}} 
+\index{GuessGame@{GuessGame}!enterStyle@{enterStyle}}
+\index{enterStyle@{enterStyle}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{enterStyle}{enterStyle}}
+{\footnotesize\ttfamily QString Guess\+Game\+::enter\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 75 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}\label{classGuessGame_a126f2b4bce4d2b963708231ce17aa8ba}} 
+\index{GuessGame@{GuessGame}!m\_canvas@{m\_canvas}}
+\index{m\_canvas@{m\_canvas}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_canvas}{m\_canvas}}
+{\footnotesize\ttfamily QGraphics\+Scene$\ast$ Guess\+Game\+::m\+\_\+canvas\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 66 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}\label{classGuessGame_afda48c38dca5c1a6d0fbba8e07f1c288}} 
+\index{GuessGame@{GuessGame}!m\_currentFunctionIndex@{m\_currentFunctionIndex}}
+\index{m\_currentFunctionIndex@{m\_currentFunctionIndex}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_currentFunctionIndex}{m\_currentFunctionIndex}}
+{\footnotesize\ttfamily int Guess\+Game\+::m\+\_\+current\+Function\+Index = -\/1\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 69 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a64be0c1ef3e5b4a1a954f75d89648d58}\label{classGuessGame_a64be0c1ef3e5b4a1a954f75d89648d58}} 
+\index{GuessGame@{GuessGame}!m\_diff@{m\_diff}}
+\index{m\_diff@{m\_diff}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_diff}{m\_diff}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897}{difficulty}} Guess\+Game\+::m\+\_\+diff = \mbox{\hyperlink{Difficulty_8h_a6bdf1adf0ba98c2dad6d1e5b19e5a897a253b7db28b1cf4b5951e6d2435ee6514}{easy}}\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 71 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a7c414083e37bf356d0033ed48f34686b}\label{classGuessGame_a7c414083e37bf356d0033ed48f34686b}} 
+\index{GuessGame@{GuessGame}!m\_functions@{m\_functions}}
+\index{m\_functions@{m\_functions}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_functions}{m\_functions}}
+{\footnotesize\ttfamily std\+::vector$<$std\+::string$>$ Guess\+Game\+::m\+\_\+functions\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 67 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a9e737880bbc0b62d5a5affc2d1e64d78}\label{classGuessGame_a9e737880bbc0b62d5a5affc2d1e64d78}} 
+\index{GuessGame@{GuessGame}!m\_pointDiff@{m\_pointDiff}}
+\index{m\_pointDiff@{m\_pointDiff}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_pointDiff}{m\_pointDiff}}
+{\footnotesize\ttfamily int Guess\+Game\+::m\+\_\+point\+Diff = 1\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 72 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}\label{classGuessGame_a327ba66b27f2362bad8b49cc31fcd5c4}} 
+\index{GuessGame@{GuessGame}!m\_score@{m\_score}}
+\index{m\_score@{m\_score}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_score}{m\_score}}
+{\footnotesize\ttfamily int Guess\+Game\+::m\+\_\+score = 0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 70 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}\label{classGuessGame_acc91202e8598cb7d65015fd2c3c26e26}} 
+\index{GuessGame@{GuessGame}!m\_timer@{m\_timer}}
+\index{m\_timer@{m\_timer}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_timer}{m\_timer}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classTimer}{Timer}}$\ast$ Guess\+Game\+::m\+\_\+timer\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 65 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a05b44292c746377309b3b3eeff71bada}\label{classGuessGame_a05b44292c746377309b3b3eeff71bada}} 
+\index{GuessGame@{GuessGame}!m\_usedFunctions@{m\_usedFunctions}}
+\index{m\_usedFunctions@{m\_usedFunctions}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{m\_usedFunctions}{m\_usedFunctions}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+set$<$int$>$ Guess\+Game\+::m\+\_\+used\+Functions\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 68 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a58343698222fbaff04c145fa773d2a0f}\label{classGuessGame_a58343698222fbaff04c145fa773d2a0f}} 
+\index{GuessGame@{GuessGame}!ptrResult@{ptrResult}}
+\index{ptrResult@{ptrResult}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{ptrResult}{ptrResult}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classResult}{Result}}$\ast$ Guess\+Game\+::ptr\+Result = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 76 of file guessgame.\+h.
+
+\mbox{\Hypertarget{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}\label{classGuessGame_a61b3814a66ee307664b6c23f48e38ed9}} 
+\index{GuessGame@{GuessGame}!ui@{ui}}
+\index{ui@{ui}!GuessGame@{GuessGame}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUi_1_1GuessGame}{Ui\+::\+Guess\+Game}}$\ast$ Guess\+Game\+::ui\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 64 of file guessgame.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{guessgame_8h}{guessgame.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__guessgame_8cpp}{moc\+\_\+guessgame.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{guessgame_8cpp}{guessgame.\+cpp}}\end{DoxyCompactItemize}

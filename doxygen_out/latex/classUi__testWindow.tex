@@ -1,0 +1,128 @@
+\hypertarget{classUi__testWindow}{}\doxysection{Ui\+\_\+test\+Window Class Reference}
+\label{classUi__testWindow}\index{Ui\_testWindow@{Ui\_testWindow}}
+
+
+{\ttfamily \#include $<$ui\+\_\+testwindow.\+h$>$}
+
+
+
+Inheritance diagram for Ui\+\_\+test\+Window\+:
+% FIG 0
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classUi__testWindow_ad87324717ee4bbfb7c442ee4092810b2}{setup\+Ui}} (QWidget $\ast$test\+Window)
+\item 
+void \mbox{\hyperlink{classUi__testWindow_a102fe237448e447c5e68a5eb340d2ddb}{retranslate\+Ui}} (QWidget $\ast$test\+Window)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+QGraphics\+View $\ast$ \mbox{\hyperlink{classUi__testWindow_a1cce29e38728cc09096515489b3baf4a}{gv\+Canvas}}
+\item 
+QLine\+Edit $\ast$ \mbox{\hyperlink{classUi__testWindow_a647942d5c840c7cf5eea9bb6ceb9fb32}{le\+Function\+Input}}
+\item 
+QPush\+Button $\ast$ \mbox{\hyperlink{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}{pb\+Input}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 21 of file ui\+\_\+testwindow.\+h.
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classUi__testWindow_a102fe237448e447c5e68a5eb340d2ddb}\label{classUi__testWindow_a102fe237448e447c5e68a5eb340d2ddb}} 
+\index{Ui\_testWindow@{Ui\_testWindow}!retranslateUi@{retranslateUi}}
+\index{retranslateUi@{retranslateUi}!Ui\_testWindow@{Ui\_testWindow}}
+\doxysubsubsection{\texorpdfstring{retranslateUi()}{retranslateUi()}}
+{\footnotesize\ttfamily void Ui\+\_\+test\+Window\+::retranslate\+Ui (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{test\+Window }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 48 of file ui\+\_\+testwindow.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{49     \{}
+\DoxyCodeLine{50         testWindow-\/>setWindowTitle(QCoreApplication::translate(\textcolor{stringliteral}{"{}testWindow"{}}, \textcolor{stringliteral}{"{}Form"{}}, \textcolor{keyword}{nullptr}));}
+\DoxyCodeLine{51         \mbox{\hyperlink{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}{pbInput}}-\/>setText(QCoreApplication::translate(\textcolor{stringliteral}{"{}testWindow"{}}, \textcolor{stringliteral}{"{}PushButton"{}}, \textcolor{keyword}{nullptr}));}
+\DoxyCodeLine{52     \} \textcolor{comment}{// retranslateUi}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 1
+\mbox{\Hypertarget{classUi__testWindow_ad87324717ee4bbfb7c442ee4092810b2}\label{classUi__testWindow_ad87324717ee4bbfb7c442ee4092810b2}} 
+\index{Ui\_testWindow@{Ui\_testWindow}!setupUi@{setupUi}}
+\index{setupUi@{setupUi}!Ui\_testWindow@{Ui\_testWindow}}
+\doxysubsubsection{\texorpdfstring{setupUi()}{setupUi()}}
+{\footnotesize\ttfamily void Ui\+\_\+test\+Window\+::setup\+Ui (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{test\+Window }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 28 of file ui\+\_\+testwindow.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{29     \{}
+\DoxyCodeLine{30         \textcolor{keywordflow}{if} (testWindow-\/>objectName().isEmpty())}
+\DoxyCodeLine{31             testWindow-\/>setObjectName(\textcolor{stringliteral}{"{}testWindow"{}});}
+\DoxyCodeLine{32         testWindow-\/>resize(759, 480);}
+\DoxyCodeLine{33         \mbox{\hyperlink{classUi__testWindow_a1cce29e38728cc09096515489b3baf4a}{gvCanvas}} = \textcolor{keyword}{new} QGraphicsView(testWindow);}
+\DoxyCodeLine{34         \mbox{\hyperlink{classUi__testWindow_a1cce29e38728cc09096515489b3baf4a}{gvCanvas}}-\/>setObjectName(\textcolor{stringliteral}{"{}gvCanvas"{}});}
+\DoxyCodeLine{35         \mbox{\hyperlink{classUi__testWindow_a1cce29e38728cc09096515489b3baf4a}{gvCanvas}}-\/>setGeometry(QRect(20, 20, 721, 331));}
+\DoxyCodeLine{36         \mbox{\hyperlink{classUi__testWindow_a647942d5c840c7cf5eea9bb6ceb9fb32}{leFunctionInput}} = \textcolor{keyword}{new} QLineEdit(testWindow);}
+\DoxyCodeLine{37         \mbox{\hyperlink{classUi__testWindow_a647942d5c840c7cf5eea9bb6ceb9fb32}{leFunctionInput}}-\/>setObjectName(\textcolor{stringliteral}{"{}leFunctionInput"{}});}
+\DoxyCodeLine{38         \mbox{\hyperlink{classUi__testWindow_a647942d5c840c7cf5eea9bb6ceb9fb32}{leFunctionInput}}-\/>setGeometry(QRect(32, 400, 341, 25));}
+\DoxyCodeLine{39         \mbox{\hyperlink{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}{pbInput}} = \textcolor{keyword}{new} QPushButton(testWindow);}
+\DoxyCodeLine{40         \mbox{\hyperlink{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}{pbInput}}-\/>setObjectName(\textcolor{stringliteral}{"{}pbInput"{}});}
+\DoxyCodeLine{41         \mbox{\hyperlink{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}{pbInput}}-\/>setGeometry(QRect(470, 400, 89, 25));}
+\DoxyCodeLine{42 }
+\DoxyCodeLine{43         \mbox{\hyperlink{classUi__testWindow_a102fe237448e447c5e68a5eb340d2ddb}{retranslateUi}}(testWindow);}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{45         QMetaObject::connectSlotsByName(testWindow);}
+\DoxyCodeLine{46     \} \textcolor{comment}{// setupUi}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classUi__testWindow_a1cce29e38728cc09096515489b3baf4a}\label{classUi__testWindow_a1cce29e38728cc09096515489b3baf4a}} 
+\index{Ui\_testWindow@{Ui\_testWindow}!gvCanvas@{gvCanvas}}
+\index{gvCanvas@{gvCanvas}!Ui\_testWindow@{Ui\_testWindow}}
+\doxysubsubsection{\texorpdfstring{gvCanvas}{gvCanvas}}
+{\footnotesize\ttfamily QGraphics\+View$\ast$ Ui\+\_\+test\+Window\+::gv\+Canvas}
+
+
+
+Definition at line 24 of file ui\+\_\+testwindow.\+h.
+
+\mbox{\Hypertarget{classUi__testWindow_a647942d5c840c7cf5eea9bb6ceb9fb32}\label{classUi__testWindow_a647942d5c840c7cf5eea9bb6ceb9fb32}} 
+\index{Ui\_testWindow@{Ui\_testWindow}!leFunctionInput@{leFunctionInput}}
+\index{leFunctionInput@{leFunctionInput}!Ui\_testWindow@{Ui\_testWindow}}
+\doxysubsubsection{\texorpdfstring{leFunctionInput}{leFunctionInput}}
+{\footnotesize\ttfamily QLine\+Edit$\ast$ Ui\+\_\+test\+Window\+::le\+Function\+Input}
+
+
+
+Definition at line 25 of file ui\+\_\+testwindow.\+h.
+
+\mbox{\Hypertarget{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}\label{classUi__testWindow_a86bccbf486a3542889d0fa91a4063e9c}} 
+\index{Ui\_testWindow@{Ui\_testWindow}!pbInput@{pbInput}}
+\index{pbInput@{pbInput}!Ui\_testWindow@{Ui\_testWindow}}
+\doxysubsubsection{\texorpdfstring{pbInput}{pbInput}}
+{\footnotesize\ttfamily QPush\+Button$\ast$ Ui\+\_\+test\+Window\+::pb\+Input}
+
+
+
+Definition at line 26 of file ui\+\_\+testwindow.\+h.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/include/\mbox{\hyperlink{ui__testwindow_8h}{ui\+\_\+testwindow.\+h}}\end{DoxyCompactItemize}

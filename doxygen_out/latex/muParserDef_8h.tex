@@ -1,0 +1,390 @@
+\hypertarget{muParserDef_8h}{}\doxysection{MATFWars/src/lib/muparser/mu\+Parser\+Def.h File Reference}
+\label{muParserDef_8h}\index{MATFWars/src/lib/muparser/muParserDef.h@{MATFWars/src/lib/muparser/muParserDef.h}}
+
+
+This file contains standard definitions used by the parser.  
+
+
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$map$>$}\newline
+{\ttfamily \#include \char`\"{}mu\+Parser\+Fixes.\+h\char`\"{}}\newline
+Include dependency graph for mu\+Parser\+Def.\+h\+:
+% FIG 0
+This graph shows which files directly or indirectly include this file\+:
+% FIG 1
+\doxysubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+ \mbox{\hyperlink{namespacemu}{mu}}
+\begin{DoxyCompactList}\small\item\em Namespace for mathematical applications. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{muParserDef_8h_a5a22a812cf29b119506daad01152f93a}{MUP\+\_\+\+BASETYPE}}~double
+\begin{DoxyCompactList}\small\item\em Define the base datatype for values. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\+\_\+T}}(x)~x
+\begin{DoxyCompactList}\small\item\em Activate this option in order to compile with Open\+MP support. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{muParserDef_8h_a1fc7b0394571c5a372932693798ba658}{MUP\+\_\+\+STRING\+\_\+\+TYPE}}~std\+::string
+\begin{DoxyCompactList}\small\item\em Definition of the basic parser string type. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{muParserDef_8h_a12c08d62c4a278b4e2ca3aad8e7af5e5}{MUP\+\_\+\+ASSERT}}(COND)
+\begin{DoxyCompactList}\small\item\em An assertion that does not kill the program. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef \mbox{\hyperlink{muParserDef_8h_a5a22a812cf29b119506daad01152f93a}{MUP\+\_\+\+BASETYPE}} \mbox{\hyperlink{namespacemu_a17d4f113a4b88b8d971cca8ddbbe8a47}{mu\+::value\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em The numeric datatype used by the parser. \end{DoxyCompactList}\item 
+typedef \mbox{\hyperlink{muParserDef_8h_a1fc7b0394571c5a372932693798ba658}{MUP\+\_\+\+STRING\+\_\+\+TYPE}} \mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{mu\+::string\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em The stringtype used by the parser. \end{DoxyCompactList}\item 
+typedef string\+\_\+type\+::value\+\_\+type \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{mu\+::char\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em The character type used by the parser. \end{DoxyCompactList}\item 
+typedef std\+::basic\+\_\+stringstream$<$ char\+\_\+type, std\+::char\+\_\+traits$<$ char\+\_\+type $>$, std\+::allocator$<$ char\+\_\+type $>$ $>$ \mbox{\hyperlink{namespacemu_ab3b60f8311eb24cf437182a8d5125774}{mu\+::stringstream\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em Typedef for easily using stringstream that respect the parser stringtype. \end{DoxyCompactList}\item 
+typedef std\+::map$<$ string\+\_\+type, value\+\_\+type $\ast$ $>$ \mbox{\hyperlink{namespacemu_ab57755354e948a664ad94d38546dbb10}{mu\+::varmap\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em Type used for storing variables. \end{DoxyCompactList}\item 
+typedef std\+::map$<$ string\+\_\+type, value\+\_\+type $>$ \mbox{\hyperlink{namespacemu_a5940d281286a01342cf773f74481843c}{mu\+::valmap\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em Type used for storing constants. \end{DoxyCompactList}\item 
+typedef std\+::map$<$ string\+\_\+type, std\+::size\+\_\+t $>$ \mbox{\hyperlink{namespacemu_aea1c20093e51d3dc13de10f3c17ae5b1}{mu\+::strmap\+\_\+type}}
+\begin{DoxyCompactList}\small\item\em Type for assigning a string name to an index in the internal string table. \end{DoxyCompactList}\item 
+typedef void($\ast$ \mbox{\hyperlink{namespacemu_af7f4a784819c9b4ab44b51f01205ec8f}{mu\+::erased\+\_\+fun\+\_\+type}}) ()
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classFunction}{Function}} type used to erase type. Voluntarily needs explicit cast with all other {\itshape fun\+\_\+type}. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_af74b1b05cca11b94eb7a478c6c1f8200}{mu\+::fun\+\_\+type0}}) ()
+\begin{DoxyCompactList}\small\item\em Callback type used for functions without arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_affeaec09801b502b9955d7248b7e2706}{mu\+::fun\+\_\+type1}}) (value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with a single arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_abd9aed5816d33116d687f5becd85b38f}{mu\+::fun\+\_\+type2}}) (value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with two arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ac89cbeb049bfe0ac38464d9420bf3201}{mu\+::fun\+\_\+type3}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with three arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ada318070796bde216079092cfdcf6fe1}{mu\+::fun\+\_\+type4}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with four arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a7a01724f9caaf71f99e46b49e75b3bc3}{mu\+::fun\+\_\+type5}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with five arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a575003f957a2a77d757e24fd04139001}{mu\+::fun\+\_\+type6}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with six arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aa03550a6f05b1270e1e27214a63301ee}{mu\+::fun\+\_\+type7}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with seven arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a17cfcdc39e8d1d95c1418e117eb923b8}{mu\+::fun\+\_\+type8}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with eight arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a04c92810aa2e6098af69f47474388d71}{mu\+::fun\+\_\+type9}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with nine arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a9d79a17c5171e8928f8c91964979e56c}{mu\+::fun\+\_\+type10}}) (value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with ten arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a939b6f34173fa1e76f97a1e5d5452a09}{mu\+::fun\+\_\+userdata\+\_\+type0}}) (void $\ast$)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions without arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a0fd5d38f2fb3e6ef9be3472cb7613ff1}{mu\+::fun\+\_\+userdata\+\_\+type1}}) (void $\ast$, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with a single arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a436c46ff8ebfa89c944425470a652ead}{mu\+::fun\+\_\+userdata\+\_\+type2}}) (void $\ast$, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with two arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a07f71c315f4fadf9de650fc4382dd049}{mu\+::fun\+\_\+userdata\+\_\+type3}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with three arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a0f9b17d4b1e59115bba63e6d53765625}{mu\+::fun\+\_\+userdata\+\_\+type4}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with four arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_adcb1055d3531364e916f8bdf682a2b2f}{mu\+::fun\+\_\+userdata\+\_\+type5}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with five arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a971c39af75dc6b5f7f20bbc1d66119dd}{mu\+::fun\+\_\+userdata\+\_\+type6}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with six arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a3b3a81234fe3014679f0f74cdec612f6}{mu\+::fun\+\_\+userdata\+\_\+type7}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with seven arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ae17e82452f755411a245c67ce3268355}{mu\+::fun\+\_\+userdata\+\_\+type8}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with eight arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_af7e4291312d366327078d127860541bf}{mu\+::fun\+\_\+userdata\+\_\+type9}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with nine arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a04ed8cd829b59971c215edecdc9dfdee}{mu\+::fun\+\_\+userdata\+\_\+type10}}) (void $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with ten arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aff9adf757e90a2398326a3cb10585cf1}{mu\+::bulkfun\+\_\+type0}}) (int, int)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions without arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a2bd588710432e6e34eae3e2af4ba3862}{mu\+::bulkfun\+\_\+type1}}) (int, int, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with a single arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a9faa755ea34c6e8de3895013e649a713}{mu\+::bulkfun\+\_\+type2}}) (int, int, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with two arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a441194d09cb0e9331dbfdaf74f59efd3}{mu\+::bulkfun\+\_\+type3}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with three arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a6b7ce6e1f888b02222d2765d1f521507}{mu\+::bulkfun\+\_\+type4}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with four arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a9343ce135e0a53897a67c6098d07a7b3}{mu\+::bulkfun\+\_\+type5}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with five arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a1259e71ee6f8b9e3985ef0cda16dd433}{mu\+::bulkfun\+\_\+type6}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with six arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a9726be97f12bc3b336884d462623ca8c}{mu\+::bulkfun\+\_\+type7}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with seven arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aa4e562060c2c2377266ec1cf274856fe}{mu\+::bulkfun\+\_\+type8}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with eight arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a51c71d5698d29b40688feaa8e968efc9}{mu\+::bulkfun\+\_\+type9}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with nine arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aebd99bafbd17761a9e13b8a7366ae1ce}{mu\+::bulkfun\+\_\+type10}}) (int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with ten arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a687d47059ad215c10bd8e968bd9528fb}{mu\+::bulkfun\+\_\+userdata\+\_\+type0}}) (void $\ast$, int, int)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions without arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a710d699842234a187170220e392ac68d}{mu\+::bulkfun\+\_\+userdata\+\_\+type1}}) (void $\ast$, int, int, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with a single arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aeada4d73454e5aa78efe3629b65a4b87}{mu\+::bulkfun\+\_\+userdata\+\_\+type2}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with two arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a88e1a3aff85016f20bb75468e54fe977}{mu\+::bulkfun\+\_\+userdata\+\_\+type3}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with three arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ae55700d01ee5a6d292e23fbff9b1db0d}{mu\+::bulkfun\+\_\+userdata\+\_\+type4}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with four arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a7a3d722afa477c7af751702d4cc909df}{mu\+::bulkfun\+\_\+userdata\+\_\+type5}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with five arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aa8c7a8cb10eb84e21bae47dae6410a06}{mu\+::bulkfun\+\_\+userdata\+\_\+type6}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with six arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_aaa629b05b06b00be6631ea77f7f30e41}{mu\+::bulkfun\+\_\+userdata\+\_\+type7}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with seven arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ad476874c1e09e5c8f16eaa0c8106b245}{mu\+::bulkfun\+\_\+userdata\+\_\+type8}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with eight arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a98e629b5446c2ecac669b5cb32b502da}{mu\+::bulkfun\+\_\+userdata\+\_\+type9}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with nine arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a2d5f2395090063a6947a85b9b6e8034b}{mu\+::bulkfun\+\_\+userdata\+\_\+type10}}) (void $\ast$, int, int, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions with ten arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a004a9a10d015a8e2e17604cb632cd6c1}{mu\+::multfun\+\_\+type}}) (const value\+\_\+type $\ast$, int)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions with a variable argument list. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a482b9409c3ba2e2dde72f716295a1ba4}{mu\+::multfun\+\_\+userdata\+\_\+type}}) (void $\ast$, const value\+\_\+type $\ast$, int)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions and a variable argument list. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a578b844842f577e78da3f520f9ee2f9a}{mu\+::strfun\+\_\+type1}}) (const char\+\_\+type $\ast$)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions taking a string as an argument. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a14b9af8ec1e328b685221ca23fc9f765}{mu\+::strfun\+\_\+type2}}) (const char\+\_\+type $\ast$, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions taking a string and a value as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a1ce7a16b2a2b87f662819b7ee1d87bc0}{mu\+::strfun\+\_\+type3}}) (const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions taking a string and two values as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a03f5b99ef0a9e5f78ccf4d3e490704dc}{mu\+::strfun\+\_\+type4}}) (const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions taking a string and three values as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a55140d3b293bcb41e96b3f9a9fd2b2d7}{mu\+::strfun\+\_\+type5}}) (const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions taking a string and four values as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a75f3a31f30e949ed0ca25a27ea5288b5}{mu\+::strfun\+\_\+type6}}) (const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type used for functions taking a string and five values as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ab8d93b4c1c711be329af76b9034112d9}{mu\+::strfun\+\_\+userdata\+\_\+type1}}) (void $\ast$, const char\+\_\+type $\ast$)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions taking a string as an argument. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a84d92000f881f4bafe308f1b61c2841d}{mu\+::strfun\+\_\+userdata\+\_\+type2}}) (void $\ast$, const char\+\_\+type $\ast$, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions taking a string and a value as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_abb7b439633898a03668a4634b7a25bb5}{mu\+::strfun\+\_\+userdata\+\_\+type3}}) (void $\ast$, const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions taking a string and two values as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a426aeab3051321184d97abe4f6a59d5b}{mu\+::strfun\+\_\+userdata\+\_\+type4}}) (void $\ast$, const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions taking a string and a value as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_ac5e98a659656388aa301d22a7d66ed47}{mu\+::strfun\+\_\+userdata\+\_\+type5}}) (void $\ast$, const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions taking a string and two values as arguments. \end{DoxyCompactList}\item 
+typedef value\+\_\+type($\ast$ \mbox{\hyperlink{namespacemu_a2e7e564ff77a7582f52855d4f38239db}{mu\+::strfun\+\_\+userdata\+\_\+type6}}) (void $\ast$, const char\+\_\+type $\ast$, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type, value\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Callback type with user data (not null) used for functions taking a string and five values as arguments. \end{DoxyCompactList}\item 
+typedef int($\ast$ \mbox{\hyperlink{namespacemu_a0e40974644c0e6488d76229ca0f4ce23}{mu\+::identfun\+\_\+type}}) (const char\+\_\+type $\ast$s\+Expr, int $\ast$n\+Pos, value\+\_\+type $\ast$f\+Val)
+\begin{DoxyCompactList}\small\item\em Callback used for functions that identify values in a string. \end{DoxyCompactList}\item 
+typedef value\+\_\+type $\ast$($\ast$ \mbox{\hyperlink{namespacemu_a97af5f5c39391d262dda72084788b83e}{mu\+::facfun\+\_\+type}}) (const char\+\_\+type $\ast$, void $\ast$)
+\begin{DoxyCompactList}\small\item\em Callback used for variable creation factory functions. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40e}{mu\+::\+ECmd\+Code}} \{ \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea62da784138e45f161918ddc845ea4420}{mu\+::cm\+LE}} = 0
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea188c6fd8324762d1513f28ef359408d7}{mu\+::cm\+GE}} = 1
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eac34e5f492d8b0f4f2f46d7c261a02e4c}{mu\+::cm\+NEQ}} = 2
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eacedcb20eed5d83ea723cb47bb2c1cc0d}{mu\+::cm\+EQ}} = 3
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea1f455ded43de3f52ce0a39f9dde843e5}{mu\+::cm\+LT}} = 4
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eac9cbc41a04d7b4dece063211d31ec5b3}{mu\+::cm\+GT}} = 5
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea127712855b500aff2b37a35c6767451a}{mu\+::cm\+ADD}} = 6
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eadad0cd5d67567c1ad976e7d332537a9d}{mu\+::cm\+SUB}} = 7
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea703cb484ede1e3e4926c0a1fb3845679}{mu\+::cm\+MUL}} = 8
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea8923e5bebd1eb60c1436fa64a32492a0}{mu\+::cm\+DIV}} = 9
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea3fad2e00b3026f83d90b135fd55ba7e3}{mu\+::cm\+POW}} = 10
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea502db65bd1b664c889bf8223c596cfd6}{mu\+::cm\+LAND}} = 11
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea8a136030771033042e8bdd8273746ae8}{mu\+::cm\+LOR}} = 12
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea471a75e04daaa2a387be5235484a3e01}{mu\+::cm\+ASSIGN}} = 13
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea677298c34553334aa70bfb87a58b7f0a}{mu\+::cm\+BO}} = 14
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eaacee8e4f918f65e180f8734f7e310aa1}{mu\+::cm\+BC}} = 15
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eab9e28b93b1f434a7660559728a749eda}{mu\+::cm\+IF}} = 16
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eaf8f2c4094f7d220bd850f789f6622526}{mu\+::cm\+ELSE}} = 17
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea9115a14061048e465cc8c1b0132d6311}{mu\+::cm\+ENDIF}} = 18
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea554881ce7928a56e6e97f8f1149b9d50}{mu\+::cm\+ARG\+\_\+\+SEP}} = 19
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eafa2a28b5022d2454768c74e15d5ae377}{mu\+::cm\+VAR}} = 20
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eab1cf4ef5d34d815bb016fef14c331622}{mu\+::cm\+VAL}} = 21
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea0484abbbb36506cac6748b6fa42285c9}{mu\+::cm\+VARPOW2}} = 22
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eae5e22685bf485df5b9f3be0e9a658501}{mu\+::cm\+VARPOW3}} = 23
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eaed4b4e62d5decffbac8b811d055c5b97}{mu\+::cm\+VARPOW4}} = 24
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea0383b2c00c33bdae17502b1f2f4a07fc}{mu\+::cm\+VARMUL}} = 25
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eaeacb1b1bb9859e8bc6147887a787feca}{mu\+::cm\+FUNC}} = 26
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eae8ed179475f79bed80d66d389007717a}{mu\+::cm\+FUNC\+\_\+\+STR}}
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea052e0188c92157ef66581a31accfcab1}{mu\+::cm\+FUNC\+\_\+\+BULK}}
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea85db5789f85577dd5bcc21aea5b3244f}{mu\+::cm\+STRING}}
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eaacf35df01fc3b643b134e9d1ce3cc4e2}{mu\+::cm\+OPRT\+\_\+\+BIN}}
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eaf866a95309b7573574b6e656045e4a2f}{mu\+::cm\+OPRT\+\_\+\+POSTFIX}}
+, \newline
+\mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea961fe96555e0f036e52496126f70c404}{mu\+::cm\+OPRT\+\_\+\+INFIX}}
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40ea76086ac235dadbe9ad8a184190b21c8b}{mu\+::cm\+END}}
+, \mbox{\hyperlink{namespacemu_ab77181e591bebd278bf9c7a2e30ad40eabd8cbb2e08ff6806578535408feef0c3}{mu\+::cm\+UNKNOWN}}
+ \}
+\begin{DoxyCompactList}\small\item\em Bytecode values. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{namespacemu_ac3ccf6a749baacffd48fe97b9c2af302}{mu\+::\+EType\+Code}} \{ \mbox{\hyperlink{namespacemu_ac3ccf6a749baacffd48fe97b9c2af302ac02584cb1ca179714a5ac8a951653ad4}{mu\+::tp\+STR}} = 0
+, \mbox{\hyperlink{namespacemu_ac3ccf6a749baacffd48fe97b9c2af302a38692f5e59ea960113e0de77ed9a9428}{mu\+::tp\+DBL}} = 1
+, \mbox{\hyperlink{namespacemu_ac3ccf6a749baacffd48fe97b9c2af302a2a6b3ae75a0e6a44a992a87d222b4481}{mu\+::tp\+VOID}} = 2
+ \}
+\begin{DoxyCompactList}\small\item\em Types internally used by the parser. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{namespacemu_abc734ff078c5336d2a379d87537a5789}{mu\+::\+EParser\+Version\+Info}} \{ \mbox{\hyperlink{namespacemu_abc734ff078c5336d2a379d87537a5789a344ba8a4705909938708d365484ca563}{mu\+::pvi\+BRIEF}}
+, \mbox{\hyperlink{namespacemu_abc734ff078c5336d2a379d87537a5789a15f2fdade93277c8923e2384f184e1af}{mu\+::pvi\+FULL}}
+ \}
+\item 
+enum \mbox{\hyperlink{namespacemu_aff435b0c277f66041374f93a3803e1f1}{mu\+::\+EOprt\+Associativity}} \{ \mbox{\hyperlink{namespacemu_aff435b0c277f66041374f93a3803e1f1a4b1875076b2c85879e9596a7a98af7a6}{mu\+::oa\+LEFT}} = 0
+, \mbox{\hyperlink{namespacemu_aff435b0c277f66041374f93a3803e1f1ae10ad97402ffc0c524f5fd3919e4bbfa}{mu\+::oa\+RIGHT}} = 1
+, \mbox{\hyperlink{namespacemu_aff435b0c277f66041374f93a3803e1f1a91ec8ef41d1b2308e7fcd096bf9a7162}{mu\+::oa\+NONE}} = 2
+ \}
+\begin{DoxyCompactList}\small\item\em Parser operator precedence values. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3d}{mu\+::\+EOprt\+Precedence}} \{ \newline
+\mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3da2ef641de328c60277d2d1cb8e4e542b0}{mu\+::pr\+LOR}} = 1
+, \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3dafc5dd83c0caa263db1637b4b075b1a7d}{mu\+::pr\+LAND}} = 2
+, \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3da5a921789427276e8c641653459da2302}{mu\+::pr\+LOGIC}} = 3
+, \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3da570966afb3a2a2e7c12bf0f0aff47d56}{mu\+::pr\+CMP}} = 4
+, \newline
+\mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3dac287fcda15dc853e73e3000f7da24c2a}{mu\+::pr\+ADD\+\_\+\+SUB}} = 5
+, \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3daf90e37568d297c82df0f908e6b0852e0}{mu\+::pr\+MUL\+\_\+\+DIV}} = 6
+, \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3da706c8deebfec7a93ee879ab575b478c0}{mu\+::pr\+POW}} = 7
+, \mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3da50b576d79c0d155f703d409967ad3727}{mu\+::pr\+INFIX}} = 6
+, \newline
+\mbox{\hyperlink{namespacemu_af05119698ed9c62239c0b31ac9861d3da1df5768036a033427841dfabe126e016}{mu\+::pr\+POSTFIX}} = 6
+ \}
+\begin{DoxyCompactList}\small\item\em Parser operator precedence values. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688a}{mu\+::\+EError\+Codes}} \{ \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa7154513fd624589812610c190497bb0a}{mu\+::ec\+UNEXPECTED\+\_\+\+OPERATOR}} = 0
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa2c29f854b65e380ae4fcb4d4e00aaa22}{mu\+::ec\+UNASSIGNABLE\+\_\+\+TOKEN}} = 1
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa3995c6500fc04f8b203817a5d3443219}{mu\+::ec\+UNEXPECTED\+\_\+\+EOF}} = 2
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaa010c6130e7cf45723740cff95757737}{mu\+::ec\+UNEXPECTED\+\_\+\+ARG\+\_\+\+SEP}} = 3
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa64b2880f566f8b44050142c94a0207fb}{mu\+::ec\+UNEXPECTED\+\_\+\+ARG}} = 4
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaf832f767e3f1c50a024da57221a2416f}{mu\+::ec\+UNEXPECTED\+\_\+\+VAL}} = 5
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa3de33dffb8946c3c4373aa3de3627759}{mu\+::ec\+UNEXPECTED\+\_\+\+VAR}} = 6
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa8c823a3bef7facd0d99cbfb4d2cd06e1}{mu\+::ec\+UNEXPECTED\+\_\+\+PARENS}} = 7
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa8a98a29c35c9b7744f4987476b0c3ca9}{mu\+::ec\+UNEXPECTED\+\_\+\+STR}} = 8
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa4446abbd60038e6a7f1d4aced202ad05}{mu\+::ec\+STRING\+\_\+\+EXPECTED}} = 9
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa4e872315cffbc12a39947b60f9367088}{mu\+::ec\+VAL\+\_\+\+EXPECTED}} = 10
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa34679c30e955b4c9c04ed36db8a288d0}{mu\+::ec\+MISSING\+\_\+\+PARENS}} = 11
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa5132a541c023ecefe71e17fce886860e}{mu\+::ec\+UNEXPECTED\+\_\+\+FUN}} = 12
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaaf787ce3edd65d5f086ad298e158a4bf}{mu\+::ec\+UNTERMINATED\+\_\+\+STRING}} = 13
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa4560405f6d8f871084a57e8e4633d496}{mu\+::ec\+TOO\+\_\+\+MANY\+\_\+\+PARAMS}} = 14
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aac7b48aee91620edca3bb0ccbaaf31772}{mu\+::ec\+TOO\+\_\+\+FEW\+\_\+\+PARAMS}} = 15
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa73e9671ee2b553affeb628a40ae745d1}{mu\+::ec\+OPRT\+\_\+\+TYPE\+\_\+\+CONFLICT}} = 16
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa62f472030efcf7fda692e12a2da90338}{mu\+::ec\+STR\+\_\+\+RESULT}} = 17
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa125e953e3a9ab50e564cde8e981f56e9}{mu\+::ec\+INVALID\+\_\+\+NAME}} = 18
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa1fd2c3dfe53727a267d386f57ea37af1}{mu\+::ec\+INVALID\+\_\+\+BINOP\+\_\+\+IDENT}} = 19
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa723bd3d892e5fe4817f8acd71636a59f}{mu\+::ec\+INVALID\+\_\+\+INFIX\+\_\+\+IDENT}} = 20
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad05cd43211abc3b9972ac2c9ffab2eed}{mu\+::ec\+INVALID\+\_\+\+POSTFIX\+\_\+\+IDENT}} = 21
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa34807cf30e3bb8ca4b348bd7742fa0a7}{mu\+::ec\+BUILTIN\+\_\+\+OVERLOAD}} = 22
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aab3f728ed3fbe1e49ff37fc78bff68355}{mu\+::ec\+INVALID\+\_\+\+FUN\+\_\+\+PTR}} = 23
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa9d815bf7cb3eafa3887e0ed7c2eaf85f}{mu\+::ec\+INVALID\+\_\+\+VAR\+\_\+\+PTR}} = 24
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad4ce9d26ad46c057b12100b16d6d26ae}{mu\+::ec\+EMPTY\+\_\+\+EXPRESSION}} = 25
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa40ffbd6629bb0ab70bbcbc5b15384274}{mu\+::ec\+NAME\+\_\+\+CONFLICT}} = 26
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaad1847fc9b493d4cda79ea26ad09eb5a}{mu\+::ec\+OPT\+\_\+\+PRI}} = 27
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa971535886e930176428166ab78778619}{mu\+::ec\+DOMAIN\+\_\+\+ERROR}} = 28
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaff779580d171527466424d4ecf75a1a8}{mu\+::ec\+DIV\+\_\+\+BY\+\_\+\+ZERO}} = 29
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaece22de75a7be641a196123e7e9c322f}{mu\+::ec\+GENERIC}} = 30
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa7f2b93cc8c3de8e45b1d7489f2693804}{mu\+::ec\+LOCALE}} = 31
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aab38d12e1a8995c136661f18b0e259df3}{mu\+::ec\+UNEXPECTED\+\_\+\+CONDITIONAL}} = 32
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aaa95a743178c27386926fdcb435ffab90}{mu\+::ec\+MISSING\+\_\+\+ELSE\+\_\+\+CLAUSE}} = 33
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa282864ddfeeb0846e6b79523dbbc3c38}{mu\+::ec\+MISPLACED\+\_\+\+COLON}} = 34
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa482dd716c466b0cd1fda24d628c5c85b}{mu\+::ec\+UNREASONABLE\+\_\+\+NUMBER\+\_\+\+OF\+\_\+\+COMPUTATIONS}} = 35
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aafdc978c611fe7d021c98340c49f539f1}{mu\+::ec\+IDENTIFIER\+\_\+\+TOO\+\_\+\+LONG}} = 36
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa6126d4a307b37cd2edd48df748093212}{mu\+::ec\+EXPRESSION\+\_\+\+TOO\+\_\+\+LONG}} = 37
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa00be8a34282a3e124bb2f4f5dfe45aea}{mu\+::ec\+INVALID\+\_\+\+CHARACTERS\+\_\+\+FOUND}} = 38
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa91b338cf5e35059bb452f783aeb88a5f}{mu\+::ec\+INTERNAL\+\_\+\+ERROR}} = 39
+, \newline
+\mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aad0077acc7594040e4dd7fe5de229b455}{mu\+::ec\+COUNT}}
+, \mbox{\hyperlink{namespacemu_acf304a3ef5c4625d0eac5953aa1b688aa49ba8c4fa03b5e822bc4573f84d44062}{mu\+::ec\+UNDEFINED}} = -\/1
+ \}
+\begin{DoxyCompactList}\small\item\em Error codes. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::ostream \& \mbox{\hyperlink{namespacemu_a0346964f0b93f6c904a9964387522d97}{mu\+::console}} ()
+\begin{DoxyCompactList}\small\item\em Encapsulate cout. \end{DoxyCompactList}\item 
+std\+::istream \& \mbox{\hyperlink{namespacemu_a4bcc4027b54951ec8c490fb8d0f68a1d}{mu\+::console\+\_\+in}} ()
+\begin{DoxyCompactList}\small\item\em Encapsulate cin. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+This file contains standard definitions used by the parser. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}\label{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}} 
+\index{muParserDef.h@{muParserDef.h}!\_T@{\_T}}
+\index{\_T@{\_T}!muParserDef.h@{muParserDef.h}}
+\doxysubsubsection{\texorpdfstring{\_T}{\_T}}
+{\footnotesize\ttfamily \#define \+\_\+T(\begin{DoxyParamCaption}\item[{}]{x }\end{DoxyParamCaption})~x}
+
+
+
+Activate this option in order to compile with Open\+MP support. 
+
+Open\+MP is used only in the bulk mode it may increase the performance a bit.
+
+!!! DO NOT ACTIVATE THIS MACRO HERE IF YOU USE CMAKE FOR BUILDING !!!
+
+use the cmake option instead! 
+
+Definition at line 69 of file mu\+Parser\+Def.\+h.
+
+\mbox{\Hypertarget{muParserDef_8h_a12c08d62c4a278b4e2ca3aad8e7af5e5}\label{muParserDef_8h_a12c08d62c4a278b4e2ca3aad8e7af5e5}} 
+\index{muParserDef.h@{muParserDef.h}!MUP\_ASSERT@{MUP\_ASSERT}}
+\index{MUP\_ASSERT@{MUP\_ASSERT}!muParserDef.h@{muParserDef.h}}
+\doxysubsubsection{\texorpdfstring{MUP\_ASSERT}{MUP\_ASSERT}}
+{\footnotesize\ttfamily \#define MUP\+\_\+\+ASSERT(\begin{DoxyParamCaption}\item[{}]{COND }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{            \textcolor{keywordflow}{if} (!(COND))                                            \(\backslash\)}
+\DoxyCodeLine{            \{                                                       \(\backslash\)}
+\DoxyCodeLine{              stringstream\_type ss;                                 \(\backslash\)}
+\DoxyCodeLine{              ss << \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{stringliteral}{"{}Assertion \(\backslash\)"{}"{}}) \mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(\textcolor{preprocessor}{\#COND) \_T("{}\(\backslash\)"{} failed: "{}})  \(\backslash\)}
+\DoxyCodeLine{                 << \_\_FILE\_\_ << \_T("{} line "{})                        \(\backslash\)}
+\DoxyCodeLine{                 << \_\_LINE\_\_ << \_T("{}."{});                            \(\backslash\)}
+\DoxyCodeLine{              throw ParserError( ecINTERNAL\_ERROR, -\/1, ss.str());   \(\backslash\)}
+\DoxyCodeLine{            \}}
+
+\end{DoxyCode}
+
+
+An assertion that does not kill the program. 
+
+
+
+Definition at line 77 of file mu\+Parser\+Def.\+h.
+
+\mbox{\Hypertarget{muParserDef_8h_a5a22a812cf29b119506daad01152f93a}\label{muParserDef_8h_a5a22a812cf29b119506daad01152f93a}} 
+\index{muParserDef.h@{muParserDef.h}!MUP\_BASETYPE@{MUP\_BASETYPE}}
+\index{MUP\_BASETYPE@{MUP\_BASETYPE}!muParserDef.h@{muParserDef.h}}
+\doxysubsubsection{\texorpdfstring{MUP\_BASETYPE}{MUP\_BASETYPE}}
+{\footnotesize\ttfamily \#define MUP\+\_\+\+BASETYPE~double}
+
+
+
+Define the base datatype for values. 
+
+This datatype must be a built in value type. You can not use custom classes. It should be working with all types except \char`\"{}int\char`\"{}! 
+
+Definition at line 48 of file mu\+Parser\+Def.\+h.
+
+\mbox{\Hypertarget{muParserDef_8h_a1fc7b0394571c5a372932693798ba658}\label{muParserDef_8h_a1fc7b0394571c5a372932693798ba658}} 
+\index{muParserDef.h@{muParserDef.h}!MUP\_STRING\_TYPE@{MUP\_STRING\_TYPE}}
+\index{MUP\_STRING\_TYPE@{MUP\_STRING\_TYPE}!muParserDef.h@{muParserDef.h}}
+\doxysubsubsection{\texorpdfstring{MUP\_STRING\_TYPE}{MUP\_STRING\_TYPE}}
+{\footnotesize\ttfamily \#define MUP\+\_\+\+STRING\+\_\+\+TYPE~std\+::string}
+
+
+
+Definition of the basic parser string type. 
+
+
+
+Definition at line 73 of file mu\+Parser\+Def.\+h.
+

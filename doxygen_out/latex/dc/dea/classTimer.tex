@@ -1,0 +1,319 @@
+\hypertarget{classTimer}{}\doxysection{Timer Class Reference}
+\label{classTimer}\index{Timer@{Timer}}
+
+
+{\ttfamily \#include $<$Timer.\+h$>$}
+
+
+
+Inheritance diagram for Timer\+:
+% FIG 0
+
+
+Collaboration diagram for Timer\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classTimer_a7903cd68060866d8ac518f6b3f7b5a47}{timer\+Expired}} ()
+\item 
+void \mbox{\hyperlink{classTimer_ad071903119aa1102f4cbbf2f619e7dd4}{sec\+Passed}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTimer_a5cb81ced81c5e5d8c50d6055dda711cd}{Timer}} (int start\+Sec=30, QObject $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classTimer_a14fa469c4c295c5fa6e66a4ad1092146}{$\sim$\+Timer}} ()
+\item 
+int \mbox{\hyperlink{classTimer_a67a4e0545ccb3cdf1778b85615f80abf}{get\+Sec}} ()
+\item 
+void \mbox{\hyperlink{classTimer_a712c3ca89fd8d48f572b75546b690b33}{show\+Sec}} ()
+\item 
+void \mbox{\hyperlink{classTimer_a06318b9af67090ee96472e034914e0b5}{reset\+Sec}} ()
+\item 
+void \mbox{\hyperlink{classTimer_ae3c80a301051cec0622cf0d29b083f6b}{stop\+Count}} ()
+\item 
+void \mbox{\hyperlink{classTimer_a92e86142730e2275789f9b36e239e33f}{add\+Sec}} (int)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classTimer_a705e9aee174bc1018056b556a56f12b7}{run}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+QElapsed\+Timer $\ast$ \mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\+\_\+clock}}
+\item 
+int \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\+\_\+sec}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classTimer_a572ddeb05b14b488f11858a3650dadba}{m\+\_\+start\+Sec}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 10 of file Timer.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classTimer_a5cb81ced81c5e5d8c50d6055dda711cd}\label{classTimer_a5cb81ced81c5e5d8c50d6055dda711cd}} 
+\index{Timer@{Timer}!Timer@{Timer}}
+\index{Timer@{Timer}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{Timer()}{Timer()}}
+{\footnotesize\ttfamily Timer\+::\+Timer (\begin{DoxyParamCaption}\item[{int}]{start\+Sec = {\ttfamily 30},  }\item[{QObject $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})}
+
+
+
+Definition at line 5 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{6     : QThread(parent),}
+\DoxyCodeLine{7     \mbox{\hyperlink{classTimer_a572ddeb05b14b488f11858a3650dadba}{m\_startSec}}(startSec)}
+\DoxyCodeLine{8 \{}
+\DoxyCodeLine{9 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classTimer_a14fa469c4c295c5fa6e66a4ad1092146}\label{classTimer_a14fa469c4c295c5fa6e66a4ad1092146}} 
+\index{Timer@{Timer}!````~Timer@{$\sim$Timer}}
+\index{````~Timer@{$\sim$Timer}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{$\sim$Timer()}{~Timer()}}
+{\footnotesize\ttfamily Timer\+::$\sim$\+Timer (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 11 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{11               \{}
+\DoxyCodeLine{12     \textcolor{keyword}{delete} \mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\_clock}};}
+\DoxyCodeLine{13 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classTimer_a92e86142730e2275789f9b36e239e33f}\label{classTimer_a92e86142730e2275789f9b36e239e33f}} 
+\index{Timer@{Timer}!addSec@{addSec}}
+\index{addSec@{addSec}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{addSec()}{addSec()}}
+{\footnotesize\ttfamily void Timer\+::add\+Sec (\begin{DoxyParamCaption}\item[{int}]{extra }\end{DoxyParamCaption})}
+
+
+
+Definition at line 58 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{58                            \{}
+\DoxyCodeLine{59     \textcolor{keywordflow}{if}(\mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} + extra > \mbox{\hyperlink{classTimer_a572ddeb05b14b488f11858a3650dadba}{m\_startSec}})\{}
+\DoxyCodeLine{60         \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} = \mbox{\hyperlink{classTimer_a572ddeb05b14b488f11858a3650dadba}{m\_startSec}} + 1;}
+\DoxyCodeLine{61     \}\textcolor{keywordflow}{else}\{}
+\DoxyCodeLine{62         \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} = \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} + extra;}
+\DoxyCodeLine{63     \}}
+\DoxyCodeLine{64 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classTimer_a67a4e0545ccb3cdf1778b85615f80abf}\label{classTimer_a67a4e0545ccb3cdf1778b85615f80abf}} 
+\index{Timer@{Timer}!getSec@{getSec}}
+\index{getSec@{getSec}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{getSec()}{getSec()}}
+{\footnotesize\ttfamily int Timer\+::get\+Sec (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 50 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{50                  \{}
+\DoxyCodeLine{51     \textcolor{keywordflow}{return} \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}};}
+\DoxyCodeLine{52 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classTimer_a06318b9af67090ee96472e034914e0b5}\label{classTimer_a06318b9af67090ee96472e034914e0b5}} 
+\index{Timer@{Timer}!resetSec@{resetSec}}
+\index{resetSec@{resetSec}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{resetSec()}{resetSec()}}
+{\footnotesize\ttfamily void Timer\+::reset\+Sec (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 45 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{45                     \{}
+\DoxyCodeLine{46     \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} = \mbox{\hyperlink{classTimer_a572ddeb05b14b488f11858a3650dadba}{m\_startSec}} + 1;}
+\DoxyCodeLine{47 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classTimer_a705e9aee174bc1018056b556a56f12b7}\label{classTimer_a705e9aee174bc1018056b556a56f12b7}} 
+\index{Timer@{Timer}!run@{run}}
+\index{run@{run}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Timer\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 16 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{16                \{}
+\DoxyCodeLine{17     \mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\_clock}} = \textcolor{keyword}{new} QElapsedTimer();}
+\DoxyCodeLine{18     \mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\_clock}}-\/>start();}
+\DoxyCodeLine{19     \mbox{\hyperlink{classTimer_a712c3ca89fd8d48f572b75546b690b33}{showSec}}();}
+\DoxyCodeLine{20 }
+\DoxyCodeLine{21     \textcolor{keywordflow}{while}(\mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} >= 0)\{}
+\DoxyCodeLine{22         \textcolor{keywordflow}{if}(\mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\_clock}}-\/>elapsed() >= 1000)\{}
+\DoxyCodeLine{23             \mbox{\hyperlink{classTimer_a712c3ca89fd8d48f572b75546b690b33}{showSec}}();}
+\DoxyCodeLine{24             \mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\_clock}}-\/>start();}
+\DoxyCodeLine{25         \}}
+\DoxyCodeLine{26 }
+\DoxyCodeLine{27         \textcolor{keywordflow}{if}(\mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} == 0)\{}
+\DoxyCodeLine{28             emit \mbox{\hyperlink{classTimer_a7903cd68060866d8ac518f6b3f7b5a47}{timerExpired}}();}
+\DoxyCodeLine{29 }
+\DoxyCodeLine{30             \textcolor{keywordflow}{while}(\mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} < \mbox{\hyperlink{classTimer_a572ddeb05b14b488f11858a3650dadba}{m\_startSec}})\{}
+\DoxyCodeLine{31                 \mbox{\hyperlink{classTimer_a340f2c7715e08cd3febb9f846ef175f9}{m\_clock}}-\/>start();}
+\DoxyCodeLine{32             \}}
+\DoxyCodeLine{33         \}}
+\DoxyCodeLine{34     \}}
+\DoxyCodeLine{35 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classTimer_ad071903119aa1102f4cbbf2f619e7dd4}\label{classTimer_ad071903119aa1102f4cbbf2f619e7dd4}} 
+\index{Timer@{Timer}!secPassed@{secPassed}}
+\index{secPassed@{secPassed}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{secPassed}{secPassed}}
+{\footnotesize\ttfamily void Timer\+::sec\+Passed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 181 of file moc\+\_\+\+Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{182 \{}
+\DoxyCodeLine{183     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 1, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{184 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classTimer_a712c3ca89fd8d48f572b75546b690b33}\label{classTimer_a712c3ca89fd8d48f572b75546b690b33}} 
+\index{Timer@{Timer}!showSec@{showSec}}
+\index{showSec@{showSec}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{showSec()}{showSec()}}
+{\footnotesize\ttfamily void Timer\+::show\+Sec (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 38 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{38                    \{}
+\DoxyCodeLine{39     \textcolor{keywordflow}{if}(\mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} > 0)\{}
+\DoxyCodeLine{40         \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}}-\/-\/;}
+\DoxyCodeLine{41     \}}
+\DoxyCodeLine{42     emit \mbox{\hyperlink{classTimer_ad071903119aa1102f4cbbf2f619e7dd4}{secPassed}}();}
+\DoxyCodeLine{43 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classTimer_ae3c80a301051cec0622cf0d29b083f6b}\label{classTimer_ae3c80a301051cec0622cf0d29b083f6b}} 
+\index{Timer@{Timer}!stopCount@{stopCount}}
+\index{stopCount@{stopCount}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{stopCount()}{stopCount()}}
+{\footnotesize\ttfamily void Timer\+::stop\+Count (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 54 of file Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{54                      \{}
+\DoxyCodeLine{55     \mbox{\hyperlink{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}{m\_sec}} = -\/1;}
+\DoxyCodeLine{56 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 8
+\mbox{\Hypertarget{classTimer_a7903cd68060866d8ac518f6b3f7b5a47}\label{classTimer_a7903cd68060866d8ac518f6b3f7b5a47}} 
+\index{Timer@{Timer}!timerExpired@{timerExpired}}
+\index{timerExpired@{timerExpired}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{timerExpired}{timerExpired}}
+{\footnotesize\ttfamily void Timer\+::timer\+Expired (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 175 of file moc\+\_\+\+Timer.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{176 \{}
+\DoxyCodeLine{177     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{178 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 9
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classTimer_a340f2c7715e08cd3febb9f846ef175f9}\label{classTimer_a340f2c7715e08cd3febb9f846ef175f9}} 
+\index{Timer@{Timer}!m\_clock@{m\_clock}}
+\index{m\_clock@{m\_clock}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{m\_clock}{m\_clock}}
+{\footnotesize\ttfamily QElapsed\+Timer$\ast$ Timer\+::m\+\_\+clock\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Definition at line 27 of file Timer.\+h.
+
+\mbox{\Hypertarget{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}\label{classTimer_aa5ac237590d82aeadcdc22f610ea5ac2}} 
+\index{Timer@{Timer}!m\_sec@{m\_sec}}
+\index{m\_sec@{m\_sec}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{m\_sec}{m\_sec}}
+{\footnotesize\ttfamily int Timer\+::m\+\_\+sec\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Definition at line 28 of file Timer.\+h.
+
+\mbox{\Hypertarget{classTimer_a572ddeb05b14b488f11858a3650dadba}\label{classTimer_a572ddeb05b14b488f11858a3650dadba}} 
+\index{Timer@{Timer}!m\_startSec@{m\_startSec}}
+\index{m\_startSec@{m\_startSec}!Timer@{Timer}}
+\doxysubsubsection{\texorpdfstring{m\_startSec}{m\_startSec}}
+{\footnotesize\ttfamily int Timer\+::m\+\_\+start\+Sec\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 23 of file Timer.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{Timer_8h}{Timer.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__Timer_8cpp}{moc\+\_\+\+Timer.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{Timer_8cpp}{Timer.\+cpp}}\end{DoxyCompactItemize}

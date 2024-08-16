@@ -1,0 +1,76 @@
+\hypertarget{classHelp}{}\doxysection{Help Class Reference}
+\label{classHelp}\index{Help@{Help}}
+
+
+{\ttfamily \#include $<$help.\+h$>$}
+
+
+
+Inheritance diagram for Help\+:
+% FIG 0
+
+
+Collaboration diagram for Help\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classHelp_ae8c1a817c69f8f6290f4ac4a774d3751}{Help}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classHelp_a123b4195136758782058cb78cbd0baf7}{$\sim$\+Help}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 10 of file help.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classHelp_ae8c1a817c69f8f6290f4ac4a774d3751}\label{classHelp_ae8c1a817c69f8f6290f4ac4a774d3751}} 
+\index{Help@{Help}!Help@{Help}}
+\index{Help@{Help}!Help@{Help}}
+\doxysubsubsection{\texorpdfstring{Help()}{Help()}}
+{\footnotesize\ttfamily Help\+::\+Help (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 4 of file help.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4                           :}
+\DoxyCodeLine{5     QDialog(parent),}
+\DoxyCodeLine{6     ui(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1Help}{Ui::Help}})}
+\DoxyCodeLine{7 \{}
+\DoxyCodeLine{8     ui-\/>\mbox{\hyperlink{classUi__Help_acd2c60ca2345d1ab4c5c9c770071a024}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{9 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classHelp_a123b4195136758782058cb78cbd0baf7}\label{classHelp_a123b4195136758782058cb78cbd0baf7}} 
+\index{Help@{Help}!````~Help@{$\sim$Help}}
+\index{````~Help@{$\sim$Help}!Help@{Help}}
+\doxysubsubsection{\texorpdfstring{$\sim$Help()}{~Help()}}
+{\footnotesize\ttfamily Help\+::$\sim$\+Help (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 11 of file help.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{12 \{}
+\DoxyCodeLine{13     \textcolor{keyword}{delete} ui;}
+\DoxyCodeLine{14 \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{help_8h}{help.\+h}}\item 
+MATFWars/src/\mbox{\hyperlink{help_8cpp}{help.\+cpp}}\end{DoxyCompactItemize}

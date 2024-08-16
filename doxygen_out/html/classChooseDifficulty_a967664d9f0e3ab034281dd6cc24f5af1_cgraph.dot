@@ -1,0 +1,32 @@
+digraph "ChooseDifficulty::on_go_difficulty_button_clicked"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="ChooseDifficulty::on\l_go_difficulty_button\l_clicked",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="GuessGame::setDifficulty",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#aeca7405a05c9cdd2234b954f65064e5a",tooltip=" "];
+  Node1 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="GuessGame::startGuessGame",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#a17749d2f6b23bd82da114de1a77f6fab",tooltip=" "];
+  Node3 -> Node4 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="GuessGame::chooseFunction\lIndex",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#a60673c8f9cf52b75ff02f26f6ddcec63",tooltip=" "];
+  Node4 -> Node5 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="GuessGame::drawCurrentFunction",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#a2c62b84e9baeecb8a561755ac4be5ec5",tooltip=" "];
+  Node5 -> Node6 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="Function::cutOffNan",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classFunction.html#a5ace6faa4ef8e33cfb9acf2611ea375a",tooltip=" "];
+  Node5 -> Node7 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node7 [label="Canvas::gridWidth",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classCanvas.html#a3b20fb06937bd760985f56d96af00765",tooltip=" "];
+  Node5 -> Node8 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 [label="Function::scaleToCanvas",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classFunction.html#a012069702c5205fb71746de064982c65",tooltip=" "];
+  Node5 -> Node9 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node9 [label="Function::translatePoints\lObserverView",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classFunction.html#acc51f2a318d49571a4dfd7ae038f4b72",tooltip=" "];
+  Node3 -> Node10 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node10 [label="GuessGame::readFunctions\lFromFile",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#aade0645155f4fe2da684275d1920969c",tooltip=" "];
+  Node10 -> Node11 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node11 [label="Catch::cerr",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespaceCatch.html#a4e5b5dc07abdfa30de33593dfab71f43",tooltip=" "];
+  Node3 -> Node12 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node12 [label="GuessGame::resetScore",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#a291fde751793bbddedd0b80b161041e8",tooltip=" "];
+  Node3 -> Node13 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node13 [label="Timer::resetSec",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classTimer.html#a06318b9af67090ee96472e034914e0b5",tooltip=" "];
+}

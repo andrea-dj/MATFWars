@@ -1,0 +1,96 @@
+\hypertarget{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{}\doxysection{Catch\+::Matchers\+::Impl\+::Matcher\+Base$<$ T $>$ Struct Template Reference}
+\label{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}\index{Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}}
+
+
+{\ttfamily \#include $<$catch.\+hpp$>$}
+
+
+
+Inheritance diagram for Catch\+::Matchers\+::Impl\+::Matcher\+Base$<$ T $>$\+:
+% FIG 0
+
+
+Collaboration diagram for Catch\+::Matchers\+::Impl\+::Matcher\+Base$<$ T $>$\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatchAllOf}{Match\+All\+Of}}$<$ T $>$ \mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_aae4a9827601f6f26a52126e193d012de}{operator\&\&}} (\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Matcher\+Base}} const \&other) const
+\item 
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatchAnyOf}{Match\+Any\+Of}}$<$ T $>$ \mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_a5f8542b8f1567a6f9c65d0a6da7b679b}{operator$\vert$$\vert$}} (\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Matcher\+Base}} const \&other) const
+\item 
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatchNotOf}{Match\+Not\+Of}}$<$ T $>$ \mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_a5bb94bf2ff5c7ef73b7c11eb173bdf3b}{operator!}} () const
+\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+struct Catch\+::\+Matchers\+::\+Impl\+::\+Matcher\+Base$<$ T $>$}
+
+
+
+Definition at line 3278 of file catch.\+hpp.
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_a5bb94bf2ff5c7ef73b7c11eb173bdf3b}\label{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_a5bb94bf2ff5c7ef73b7c11eb173bdf3b}} 
+\index{Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}!operator"!@{operator"!}}
+\index{operator"!@{operator"!}!Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator"!()}{operator!()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatchNotOf}{Match\+Not\+Of}}$<$ T $>$ \mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Catch\+::\+Matchers\+::\+Impl\+::\+Matcher\+Base}}$<$ T $>$\+::operator!}
+
+
+
+Definition at line 3377 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3377                                                         \{}
+\DoxyCodeLine{3378             \textcolor{keywordflow}{return} MatchNotOf<T>( *\textcolor{keyword}{this} );}
+\DoxyCodeLine{3379         \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_aae4a9827601f6f26a52126e193d012de}\label{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_aae4a9827601f6f26a52126e193d012de}} 
+\index{Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}!operator\&\&@{operator\&\&}}
+\index{operator\&\&@{operator\&\&}!Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\&\&()}{operator\&\&()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatchAllOf}{Match\+All\+Of}}$<$ T $>$ \mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Catch\+::\+Matchers\+::\+Impl\+::\+Matcher\+Base}}$<$ T $>$\+::operator\&\& (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Matcher\+Base}}$<$ T $>$ const \&}]{other }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 3369 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3369                                                                                    \{}
+\DoxyCodeLine{3370             \textcolor{keywordflow}{return} MatchAllOf<T>() \&\& *\textcolor{keyword}{this} \&\& other;}
+\DoxyCodeLine{3371         \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_a5f8542b8f1567a6f9c65d0a6da7b679b}\label{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase_a5f8542b8f1567a6f9c65d0a6da7b679b}} 
+\index{Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}!operator\texttt{"|}\texttt{"|}@{operator\texttt{"|}\texttt{"|}}}
+\index{operator\texttt{"|}\texttt{"|}@{operator\texttt{"|}\texttt{"|}}!Catch::Matchers::Impl::MatcherBase$<$ T $>$@{Catch::Matchers::Impl::MatcherBase$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texttt{"|}\texttt{"|}()}{operator||()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatchAnyOf}{Match\+Any\+Of}}$<$ T $>$ \mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Catch\+::\+Matchers\+::\+Impl\+::\+Matcher\+Base}}$<$ T $>$\+::operator$\vert$$\vert$ (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structCatch_1_1Matchers_1_1Impl_1_1MatcherBase}{Matcher\+Base}}$<$ T $>$ const \&}]{other }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 3373 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3373                                                                                    \{}
+\DoxyCodeLine{3374             \textcolor{keywordflow}{return} MatchAnyOf<T>() || *\textcolor{keyword}{this} || other;}
+\DoxyCodeLine{3375         \}}
+
+\end{DoxyCode}
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/tests/\mbox{\hyperlink{catch_8hpp}{catch.\+hpp}}\end{DoxyCompactItemize}

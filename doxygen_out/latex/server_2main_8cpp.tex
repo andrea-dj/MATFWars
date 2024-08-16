@@ -1,0 +1,38 @@
+\hypertarget{server_2main_8cpp}{}\doxysection{MATFWars/server/main.cpp File Reference}
+\label{server_2main_8cpp}\index{MATFWars/server/main.cpp@{MATFWars/server/main.cpp}}
+{\ttfamily \#include $<$QApplication$>$}\newline
+{\ttfamily \#include \char`\"{}mainwindow.\+h\char`\"{}}\newline
+Include dependency graph for main.\+cpp\+:
+% FIG 0
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{server_2main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char $\ast$argv\mbox{[}$\,$\mbox{]})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{server_2main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}\label{server_2main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char $\ast$}]{argv\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
+
+
+
+Definition at line 4 of file main.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{5 \{}
+\DoxyCodeLine{6     QApplication a(argc, argv);}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8     \textcolor{comment}{//QTextCodec::setCodecForTr(QTextCodec::codecForName("{}UTF-\/8"{}));}}
+\DoxyCodeLine{9 }
+\DoxyCodeLine{10     \mbox{\hyperlink{classMainWindow}{MainWindow}} w;}
+\DoxyCodeLine{11     w.show();}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{13     \textcolor{keywordflow}{return} a.exec();}
+\DoxyCodeLine{14 \}}
+
+\end{DoxyCode}

@@ -1,0 +1,328 @@
+\hypertarget{classObstacle}{}\doxysection{Obstacle Class Reference}
+\label{classObstacle}\index{Obstacle@{Obstacle}}
+
+
+{\ttfamily \#include $<$Obstacle.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classObstacle_a8f734072321fa06a7b7dae2d5f50f352}{Obstacle}} ()
+\item 
+QPointF \mbox{\hyperlink{classObstacle_a15608df27c277b8c116a39f908d7dfc4}{center}} () const
+\item 
+void \mbox{\hyperlink{classObstacle_acc1ee50161fe1a176c734e17ba2babba}{set\+Center}} (QPointF new\+Coordinates)
+\item 
+float \mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}} () const
+\item 
+void \mbox{\hyperlink{classObstacle_a10f7a83b3e075901aaac1dd372c3cf2c}{set\+Diameter}} (double new\+Diameter)
+\item 
+double \mbox{\hyperlink{classObstacle_a454528bc863259eaf54d2cea2993485d}{generate\+Diameter}} ()
+\item 
+void \mbox{\hyperlink{classObstacle_a493e7a5850d91e416a92cdf950059fd3}{flipX}} ()
+\item 
+void \mbox{\hyperlink{classObstacle_a3fc5a27b568328e51a8160729738cdd3}{got\+Hit}} ()
+\item 
+bool \mbox{\hyperlink{classObstacle_a80e683bbaa24840604abee222d8803e4}{is\+Alive}} ()
+\item 
+double \mbox{\hyperlink{classObstacle_a60e72a6e2d36beecba6174fd9e7b6290}{health}} () const
+\item 
+QJson\+Object \mbox{\hyperlink{classObstacle_a8f45872c46463a57a36a536141407c84}{create\+Json}} ()
+\item 
+double \mbox{\hyperlink{classObstacle_aca77b8fca21cf5a6a8aefc2a368c85eb}{max\+Health}} () const
+\item 
+void \mbox{\hyperlink{classObstacle_afcf3f5ad4784b8ab407f4758d5b2b49d}{set\+Health}} (double new\+Health)
+\item 
+void \mbox{\hyperlink{classObstacle_a4e5fefa0a66d90a605b8e0036b07eb3d}{set\+Max\+Health}} (double new\+Max\+Health)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 11 of file Obstacle.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classObstacle_a8f734072321fa06a7b7dae2d5f50f352}\label{classObstacle_a8f734072321fa06a7b7dae2d5f50f352}} 
+\index{Obstacle@{Obstacle}!Obstacle@{Obstacle}}
+\index{Obstacle@{Obstacle}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{Obstacle()}{Obstacle()}}
+{\footnotesize\ttfamily Obstacle\+::\+Obstacle (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 3 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4 \{}
+\DoxyCodeLine{5     m\_maxHealth = 1 + QRandomGenerator::global()-\/>bounded(5);}
+\DoxyCodeLine{6     m\_health = m\_maxHealth;}
+\DoxyCodeLine{7 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classObstacle_a15608df27c277b8c116a39f908d7dfc4}\label{classObstacle_a15608df27c277b8c116a39f908d7dfc4}} 
+\index{Obstacle@{Obstacle}!center@{center}}
+\index{center@{center}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{center()}{center()}}
+{\footnotesize\ttfamily QPointF Obstacle\+::center (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 9 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{10 \{}
+\DoxyCodeLine{11     \textcolor{keywordflow}{return} m\_center;}
+\DoxyCodeLine{12 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 0
+\mbox{\Hypertarget{classObstacle_a8f45872c46463a57a36a536141407c84}\label{classObstacle_a8f45872c46463a57a36a536141407c84}} 
+\index{Obstacle@{Obstacle}!createJson@{createJson}}
+\index{createJson@{createJson}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{createJson()}{createJson()}}
+{\footnotesize\ttfamily QJson\+Object Obstacle\+::create\+Json (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 48 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{49 \{}
+\DoxyCodeLine{50     \textcolor{comment}{// Add obstacles to the array}}
+\DoxyCodeLine{51     QJsonObject obstacleObject;}
+\DoxyCodeLine{52     obstacleObject[\textcolor{stringliteral}{"{}m\_diameter"{}}] = m\_diameter;}
+\DoxyCodeLine{53     obstacleObject[\textcolor{stringliteral}{"{}m\_center"{}}] = QJsonObject\{}
+\DoxyCodeLine{54         \{\textcolor{stringliteral}{"{}x"{}}, m\_center.x()\},}
+\DoxyCodeLine{55         \{\textcolor{stringliteral}{"{}y"{}}, m\_center.y()\}}
+\DoxyCodeLine{56     \};}
+\DoxyCodeLine{57     obstacleObject[\textcolor{stringliteral}{"{}m\_health"{}}] = m\_health;}
+\DoxyCodeLine{58     obstacleObject[\textcolor{stringliteral}{"{}m\_maxHealth"{}}] = m\_maxHealth;}
+\DoxyCodeLine{59 }
+\DoxyCodeLine{60     \textcolor{keywordflow}{return} obstacleObject;}
+\DoxyCodeLine{61 }
+\DoxyCodeLine{62 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}\label{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}} 
+\index{Obstacle@{Obstacle}!diameter@{diameter}}
+\index{diameter@{diameter}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{diameter()}{diameter()}}
+{\footnotesize\ttfamily float Obstacle\+::diameter (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 19 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{20 \{}
+\DoxyCodeLine{21     \textcolor{keywordflow}{return} m\_diameter;}
+\DoxyCodeLine{22 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 1
+\mbox{\Hypertarget{classObstacle_a493e7a5850d91e416a92cdf950059fd3}\label{classObstacle_a493e7a5850d91e416a92cdf950059fd3}} 
+\index{Obstacle@{Obstacle}!flipX@{flipX}}
+\index{flipX@{flipX}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{flipX()}{flipX()}}
+{\footnotesize\ttfamily void Obstacle\+::flipX (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 29 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{29                     \{}
+\DoxyCodeLine{30     m\_center.setX(-\/m\_center.x());}
+\DoxyCodeLine{31 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classObstacle_a454528bc863259eaf54d2cea2993485d}\label{classObstacle_a454528bc863259eaf54d2cea2993485d}} 
+\index{Obstacle@{Obstacle}!generateDiameter@{generateDiameter}}
+\index{generateDiameter@{generateDiameter}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{generateDiameter()}{generateDiameter()}}
+{\footnotesize\ttfamily double Obstacle\+::generate\+Diameter (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 79 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{80 \{}
+\DoxyCodeLine{81 }
+\DoxyCodeLine{82     \textcolor{keywordtype}{double} \mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}} = QRandomGenerator::global()-\/>generateDouble();}
+\DoxyCodeLine{83     \textcolor{keywordtype}{int} scale = 1 + QRandomGenerator::global()-\/>bounded(10);}
+\DoxyCodeLine{84     \textcolor{comment}{// 1.5 je minSize}}
+\DoxyCodeLine{85     \mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}} = m\_minSize + \mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}} * scale;}
+\DoxyCodeLine{86 }
+\DoxyCodeLine{87     \textcolor{keywordflow}{return} \mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}};}
+\DoxyCodeLine{88 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classObstacle_a3fc5a27b568328e51a8160729738cdd3}\label{classObstacle_a3fc5a27b568328e51a8160729738cdd3}} 
+\index{Obstacle@{Obstacle}!gotHit@{gotHit}}
+\index{gotHit@{gotHit}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{gotHit()}{gotHit()}}
+{\footnotesize\ttfamily void Obstacle\+::got\+Hit (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 33 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{34 \{}
+\DoxyCodeLine{35     m\_health-\/-\/;}
+\DoxyCodeLine{36 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classObstacle_a60e72a6e2d36beecba6174fd9e7b6290}\label{classObstacle_a60e72a6e2d36beecba6174fd9e7b6290}} 
+\index{Obstacle@{Obstacle}!health@{health}}
+\index{health@{health}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{health()}{health()}}
+{\footnotesize\ttfamily double Obstacle\+::health (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 43 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{44 \{}
+\DoxyCodeLine{45     \textcolor{keywordflow}{return} m\_health;}
+\DoxyCodeLine{46 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classObstacle_a80e683bbaa24840604abee222d8803e4}\label{classObstacle_a80e683bbaa24840604abee222d8803e4}} 
+\index{Obstacle@{Obstacle}!isAlive@{isAlive}}
+\index{isAlive@{isAlive}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{isAlive()}{isAlive()}}
+{\footnotesize\ttfamily bool Obstacle\+::is\+Alive (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 38 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{39 \{}
+\DoxyCodeLine{40     \textcolor{keywordflow}{return} m\_health > 0;}
+\DoxyCodeLine{41 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classObstacle_aca77b8fca21cf5a6a8aefc2a368c85eb}\label{classObstacle_aca77b8fca21cf5a6a8aefc2a368c85eb}} 
+\index{Obstacle@{Obstacle}!maxHealth@{maxHealth}}
+\index{maxHealth@{maxHealth}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{maxHealth()}{maxHealth()}}
+{\footnotesize\ttfamily double Obstacle\+::max\+Health (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 64 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{65 \{}
+\DoxyCodeLine{66     \textcolor{keywordflow}{return} m\_maxHealth;}
+\DoxyCodeLine{67 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classObstacle_acc1ee50161fe1a176c734e17ba2babba}\label{classObstacle_acc1ee50161fe1a176c734e17ba2babba}} 
+\index{Obstacle@{Obstacle}!setCenter@{setCenter}}
+\index{setCenter@{setCenter}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{setCenter()}{setCenter()}}
+{\footnotesize\ttfamily void Obstacle\+::set\+Center (\begin{DoxyParamCaption}\item[{QPointF}]{new\+Coordinates }\end{DoxyParamCaption})}
+
+
+
+Definition at line 14 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{15 \{}
+\DoxyCodeLine{16     m\_center = newCenter;}
+\DoxyCodeLine{17 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classObstacle_a10f7a83b3e075901aaac1dd372c3cf2c}\label{classObstacle_a10f7a83b3e075901aaac1dd372c3cf2c}} 
+\index{Obstacle@{Obstacle}!setDiameter@{setDiameter}}
+\index{setDiameter@{setDiameter}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{setDiameter()}{setDiameter()}}
+{\footnotesize\ttfamily void Obstacle\+::set\+Diameter (\begin{DoxyParamCaption}\item[{double}]{new\+Diameter }\end{DoxyParamCaption})}
+
+
+
+Definition at line 24 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{25 \{}
+\DoxyCodeLine{26     m\_diameter = newDiameter;}
+\DoxyCodeLine{27 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classObstacle_afcf3f5ad4784b8ab407f4758d5b2b49d}\label{classObstacle_afcf3f5ad4784b8ab407f4758d5b2b49d}} 
+\index{Obstacle@{Obstacle}!setHealth@{setHealth}}
+\index{setHealth@{setHealth}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{setHealth()}{setHealth()}}
+{\footnotesize\ttfamily void Obstacle\+::set\+Health (\begin{DoxyParamCaption}\item[{double}]{new\+Health }\end{DoxyParamCaption})}
+
+
+
+Definition at line 69 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{70 \{}
+\DoxyCodeLine{71     m\_health = newHealth;}
+\DoxyCodeLine{72 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classObstacle_a4e5fefa0a66d90a605b8e0036b07eb3d}\label{classObstacle_a4e5fefa0a66d90a605b8e0036b07eb3d}} 
+\index{Obstacle@{Obstacle}!setMaxHealth@{setMaxHealth}}
+\index{setMaxHealth@{setMaxHealth}!Obstacle@{Obstacle}}
+\doxysubsubsection{\texorpdfstring{setMaxHealth()}{setMaxHealth()}}
+{\footnotesize\ttfamily void Obstacle\+::set\+Max\+Health (\begin{DoxyParamCaption}\item[{double}]{new\+Max\+Health }\end{DoxyParamCaption})}
+
+
+
+Definition at line 74 of file Obstacle.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{75 \{}
+\DoxyCodeLine{76     m\_maxHealth = newMaxHealth;}
+\DoxyCodeLine{77 \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{Obstacle_8h}{Obstacle.\+h}}\item 
+MATFWars/src/\mbox{\hyperlink{Obstacle_8cpp}{Obstacle.\+cpp}}\end{DoxyCompactItemize}

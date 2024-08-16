@@ -1,0 +1,34 @@
+digraph "mu::Test::ParserTester::TestOptimizer"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="mu::Test::ParserTester\l::TestOptimizer",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="mu::ParserBase::ClearFun",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#abc296c44f8a9522b2cf12a9ad36071b2",tooltip="Clear all functions."];
+  Node1 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="mu::console",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespacemu.html#a0346964f0b93f6c904a9964387522d97",tooltip="Encapsulate cout."];
+  Node3 -> Node4 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="Catch::cout",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$namespaceCatch.html#a50af73c5a37ad5c6558df4ce4a275e83",tooltip=" "];
+  Node1 -> Node5 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="mu::ParserBase::DefineFun",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a19bff73a29e12bb1af90793ceb258059",tooltip="Define a parser function without arguments."];
+  Node1 -> Node6 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="mu::ParserBase::Eval",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a7160b70c1a04fa79f216e5dcb8d1b9d3",tooltip="Calculate the result."];
+  Node1 -> Node7 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node7 [label="mu::Test::ParserTester\l::f1of1",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1Test_1_1ParserTester.html#acb4b3ad9850ad8070e59e7325287091d",tooltip=" "];
+  Node1 -> Node8 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 [label="mu::ParserBase::GetByteCode",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a3638455b36aaa084c81254513beadd41",tooltip="Returns the bytecode of the current expression."];
+  Node1 -> Node9 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node9 [label="mu::ParserBase::SetExpr",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#aed9d02dd04f8e163102f9a8e082c4b26",tooltip="Set the formula."];
+  Node9 -> Node10 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node10 [label="mu::ParserBase::Error",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a487e5c7e13afe212746cc9b475aa0708",tooltip="Create an error containing the parse error position."];
+  Node9 -> Node11 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node11 [label="mu::ParserBase::ReInit",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#ae25a9288c72526494035ce7f23b2b588",tooltip="Reset parser to string parsing mode and clear internal buffers."];
+  Node11 -> Node12 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node12 [label="mu::ParserByteCode\l::clear",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserByteCode.html#a9cec7c19c5ebbc1eac31d3b93edae1e4",tooltip="Delete the bytecode."];
+  Node11 -> Node13 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node13 [label="mu::ParserBase::ParseString",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a18994b737dfe6f2996792fa7320673b0",tooltip="One of the two main parse functions."];
+  Node13 -> Node14 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node14 [label="mu::ParserError::SetFormula",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserError.html#a1b7b4b511525f13f728c9c2942983b19",tooltip="Set the expression related to this error."];
+}

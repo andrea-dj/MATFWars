@@ -1,0 +1,72 @@
+\hypertarget{muParserTest_8cpp}{}\doxysection{MATFWars/src/lib/muparser/mu\+Parser\+Test.cpp File Reference}
+\label{muParserTest_8cpp}\index{MATFWars/src/lib/muparser/muParserTest.cpp@{MATFWars/src/lib/muparser/muParserTest.cpp}}
+
+
+This file contains the implementation of parser test cases.  
+
+
+{\ttfamily \#include \char`\"{}mu\+Parser\+Test.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$cstdio$>$}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$limits$>$}\newline
+Include dependency graph for mu\+Parser\+Test.\+cpp\+:
+% FIG 0
+\doxysubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+ \mbox{\hyperlink{namespacemu}{mu}}
+\begin{DoxyCompactList}\small\item\em Namespace for mathematical applications. \end{DoxyCompactList}\item 
+ \mbox{\hyperlink{namespacemu_1_1Test}{mu\+::\+Test}}
+\begin{DoxyCompactList}\small\item\em Namespace for test cases. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{muParserTest_8cpp_a95d5533a83afb20e4994d936f88ca43c}{EQN\+\_\+\+TEST\+\_\+\+BULK}}(EXPR,  R1,  R2,  R3,  R4,  PASS)
+\item 
+\#define \mbox{\hyperlink{muParserTest_8cpp_ae19b1bb38c280d8cd89fd8db1098ad87}{PARSER\+\_\+\+THROWCHECK}}(DOMAIN,  \mbox{\hyperlink{catch_8hpp_ac8d1eaf65528f86b445cf6e45b2d72c9}{FAIL}},  EXPR,  ARG)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+This file contains the implementation of parser test cases. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{muParserTest_8cpp_a95d5533a83afb20e4994d936f88ca43c}\label{muParserTest_8cpp_a95d5533a83afb20e4994d936f88ca43c}} 
+\index{muParserTest.cpp@{muParserTest.cpp}!EQN\_TEST\_BULK@{EQN\_TEST\_BULK}}
+\index{EQN\_TEST\_BULK@{EQN\_TEST\_BULK}!muParserTest.cpp@{muParserTest.cpp}}
+\doxysubsubsection{\texorpdfstring{EQN\_TEST\_BULK}{EQN\_TEST\_BULK}}
+{\footnotesize\ttfamily \#define EQN\+\_\+\+TEST\+\_\+\+BULK(\begin{DoxyParamCaption}\item[{}]{EXPR,  }\item[{}]{R1,  }\item[{}]{R2,  }\item[{}]{R3,  }\item[{}]{R4,  }\item[{}]{PASS }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{            \{ \(\backslash\)}
+\DoxyCodeLine{              double res[] = \{ R1, R2, R3, R4 \}; \(\backslash\)}
+\DoxyCodeLine{              iStat += EqnTestBulk(\mbox{\hyperlink{muParserDef_8h_ae936e4c15227768f7da4e0951def89c8}{\_T}}(EXPR), res, (PASS)); \(\backslash\)}
+\DoxyCodeLine{            \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{muParserTest_8cpp_ae19b1bb38c280d8cd89fd8db1098ad87}\label{muParserTest_8cpp_ae19b1bb38c280d8cd89fd8db1098ad87}} 
+\index{muParserTest.cpp@{muParserTest.cpp}!PARSER\_THROWCHECK@{PARSER\_THROWCHECK}}
+\index{PARSER\_THROWCHECK@{PARSER\_THROWCHECK}!muParserTest.cpp@{muParserTest.cpp}}
+\doxysubsubsection{\texorpdfstring{PARSER\_THROWCHECK}{PARSER\_THROWCHECK}}
+{\footnotesize\ttfamily \#define PARSER\+\_\+\+THROWCHECK(\begin{DoxyParamCaption}\item[{}]{DOMAIN,  }\item[{}]{\mbox{\hyperlink{catch_8hpp_ac8d1eaf65528f86b445cf6e45b2d72c9}{FAIL}},  }\item[{}]{EXPR,  }\item[{}]{ARG }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{            iErr = 0;                                       \(\backslash\)}
+\DoxyCodeLine{            ParserTester::c\_iCount++;                       \(\backslash\)}
+\DoxyCodeLine{            try                                             \(\backslash\)}
+\DoxyCodeLine{            \{                                               \(\backslash\)}
+\DoxyCodeLine{                p.Define\#\#DOMAIN(EXPR, ARG);                \(\backslash\)}
+\DoxyCodeLine{                iErr = (\mbox{\hyperlink{catch_8hpp_ac8d1eaf65528f86b445cf6e45b2d72c9}{FAIL}}) ? 0 : 1;                      \(\backslash\)}
+\DoxyCodeLine{            \}                                               \(\backslash\)}
+\DoxyCodeLine{            catch(...)                                      \(\backslash\)}
+\DoxyCodeLine{            \{                                               \(\backslash\)}
+\DoxyCodeLine{                iErr = (!\mbox{\hyperlink{catch_8hpp_ac8d1eaf65528f86b445cf6e45b2d72c9}{FAIL}}) ? 0 : 1;                     \(\backslash\)}
+\DoxyCodeLine{            \}                                               \(\backslash\)}
+\DoxyCodeLine{            iStat += iErr;}
+
+\end{DoxyCode}

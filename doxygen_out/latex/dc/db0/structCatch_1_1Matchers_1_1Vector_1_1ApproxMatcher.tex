@@ -1,0 +1,218 @@
+\hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{}\doxysection{Catch\+::Matchers\+::Vector\+::Approx\+Matcher$<$ T, Alloc\+Comp, Alloc\+Match $>$ Struct Template Reference}
+\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+
+
+{\ttfamily \#include $<$catch.\+hpp$>$}
+
+
+
+Inheritance diagram for Catch\+::Matchers\+::Vector\+::Approx\+Matcher$<$ T, Alloc\+Comp, Alloc\+Match $>$\+:
+% FIG 0
+
+
+Collaboration diagram for Catch\+::Matchers\+::Vector\+::Approx\+Matcher$<$ T, Alloc\+Comp, Alloc\+Match $>$\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a23147d891d3d9b6bb0af599ee87bbcc2}{Approx\+Matcher}} (std\+::vector$<$ T, Alloc\+Comp $>$ const \&comparator)
+\item 
+bool \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_af200c5c98e8e2a6f24617ef4a0a6830a}{match}} (std\+::vector$<$ T, Alloc\+Match $>$ const \&v) const override
+\item 
+std\+::string \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a760b0d1922d53b7ec327ac7418681c3f}{describe}} () const override
+\item 
+{\footnotesize template$<$typename  = typename std\+::enable\+\_\+if$<$std\+::is\+\_\+constructible$<$double, T$>$\+::value$>$\+::type$>$ }\\\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}} \& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a31c47dac5f7346b526a145da343f9e3e}{epsilon}} (T const \&new\+Epsilon)
+\item 
+{\footnotesize template$<$typename  = typename std\+::enable\+\_\+if$<$std\+::is\+\_\+constructible$<$double, T$>$\+::value$>$\+::type$>$ }\\\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}} \& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a619714cd68a4791584e040902bff583c}{margin}} (T const \&new\+Margin)
+\item 
+{\footnotesize template$<$typename  = typename std\+::enable\+\_\+if$<$std\+::is\+\_\+constructible$<$double, T$>$\+::value$>$\+::type$>$ }\\\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}} \& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a6856447aebfb7c4fe6b792900fb68f45}{scale}} (T const \&new\+Scale)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ T, Alloc\+Comp $>$ const  \& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}{m\+\_\+comparator}}
+\item 
+\mbox{\hyperlink{classCatch_1_1Detail_1_1Approx}{Catch\+::\+Detail\+::\+Approx}} \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}{approx}} = \mbox{\hyperlink{classCatch_1_1Detail_1_1Approx_aaf86dc0ee92272ac2d9839197a07951d}{Catch\+::\+Detail\+::\+Approx\+::custom}}()
+\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T, typename Alloc\+Comp, typename Alloc\+Match$>$\newline
+struct Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher$<$ T, Alloc\+Comp, Alloc\+Match $>$}
+
+
+
+Definition at line 3679 of file catch.\+hpp.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a23147d891d3d9b6bb0af599ee87bbcc2}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a23147d891d3d9b6bb0af599ee87bbcc2}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!ApproxMatcher@{ApproxMatcher}}
+\index{ApproxMatcher@{ApproxMatcher}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{ApproxMatcher()}{ApproxMatcher()}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}} (\begin{DoxyParamCaption}\item[{std\+::vector$<$ T, Alloc\+Comp $>$ const \&}]{comparator }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 3681 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3681 : \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}{m\_comparator}}( comparator ) \{\}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a760b0d1922d53b7ec327ac7418681c3f}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a760b0d1922d53b7ec327ac7418681c3f}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!describe@{describe}}
+\index{describe@{describe}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{describe()}{describe()}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+std\+::string \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::describe (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classCatch_1_1Matchers_1_1Impl_1_1MatcherUntypedBase_a91d3a907dbfcbb596077df24f6e11fe2}{Catch\+::\+Matchers\+::\+Impl\+::\+Matcher\+Untyped\+Base}}.
+
+
+
+Definition at line 3691 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3691                                                 \{}
+\DoxyCodeLine{3692                 \textcolor{keywordflow}{return} \textcolor{stringliteral}{"{}is approx: "{}} + \mbox{\hyperlink{namespaceCatch_1_1Detail_af0ad48344ffd3f92f3568465248a9880}{::Catch::Detail::stringify}}( \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}{m\_comparator}} );}
+\DoxyCodeLine{3693             \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a31c47dac5f7346b526a145da343f9e3e}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a31c47dac5f7346b526a145da343f9e3e}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!epsilon@{epsilon}}
+\index{epsilon@{epsilon}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{epsilon()}{epsilon()}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+template$<$typename  = typename std\+::enable\+\_\+if$<$std\+::is\+\_\+constructible$<$double, T$>$\+::value$>$\+::type$>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}}\& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::epsilon (\begin{DoxyParamCaption}\item[{T const \&}]{new\+Epsilon }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 3695 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3695                                                           \{}
+\DoxyCodeLine{3696                 \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}{approx}}.\mbox{\hyperlink{classCatch_1_1Detail_1_1Approx_acd26adba86a066b9f40dad467f23bc85}{epsilon}}(newEpsilon);}
+\DoxyCodeLine{3697                 \textcolor{keywordflow}{return} *\textcolor{keyword}{this};}
+\DoxyCodeLine{3698             \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a619714cd68a4791584e040902bff583c}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a619714cd68a4791584e040902bff583c}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!margin@{margin}}
+\index{margin@{margin}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{margin()}{margin()}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+template$<$typename  = typename std\+::enable\+\_\+if$<$std\+::is\+\_\+constructible$<$double, T$>$\+::value$>$\+::type$>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}}\& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::margin (\begin{DoxyParamCaption}\item[{T const \&}]{new\+Margin }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 3700 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3700                                                         \{}
+\DoxyCodeLine{3701                 \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}{approx}}.\mbox{\hyperlink{classCatch_1_1Detail_1_1Approx_a6467dc18791e1a1f4c15c4fb63cf5051}{margin}}(newMargin);}
+\DoxyCodeLine{3702                 \textcolor{keywordflow}{return} *\textcolor{keyword}{this};}
+\DoxyCodeLine{3703             \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 5
+Here is the caller graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_af200c5c98e8e2a6f24617ef4a0a6830a}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_af200c5c98e8e2a6f24617ef4a0a6830a}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!match@{match}}
+\index{match@{match}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{match()}{match()}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+bool \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::match (\begin{DoxyParamCaption}\item[{std\+::vector$<$ T, Alloc\+Match $>$ const \&}]{v }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}}
+
+
+
+Definition at line 3683 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3683                                                                          \{}
+\DoxyCodeLine{3684                 \textcolor{keywordflow}{if} (\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}{m\_comparator}}.size() != v.size())}
+\DoxyCodeLine{3685                     \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{3686                 \textcolor{keywordflow}{for} (std::size\_t i = 0; i < v.size(); ++i)}
+\DoxyCodeLine{3687                     \textcolor{keywordflow}{if} (\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}{m\_comparator}}[i] != \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}{approx}}(v[i]))}
+\DoxyCodeLine{3688                         \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{3689                 \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{3690             \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a6856447aebfb7c4fe6b792900fb68f45}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a6856447aebfb7c4fe6b792900fb68f45}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!scale@{scale}}
+\index{scale@{scale}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{scale()}{scale()}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+template$<$typename  = typename std\+::enable\+\_\+if$<$std\+::is\+\_\+constructible$<$double, T$>$\+::value$>$\+::type$>$ \\
+\mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Approx\+Matcher}}\& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::scale (\begin{DoxyParamCaption}\item[{T const \&}]{new\+Scale }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 3705 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3705                                                       \{}
+\DoxyCodeLine{3706                 \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}{approx}}.\mbox{\hyperlink{classCatch_1_1Detail_1_1Approx_a8f4d2def2920a3840d3271f6d9c5ede2}{scale}}(newScale);}
+\DoxyCodeLine{3707                 \textcolor{keywordflow}{return} *\textcolor{keyword}{this};}
+\DoxyCodeLine{3708             \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 7
+Here is the caller graph for this function\+:
+% FIG 8
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a0da9e77e66822ed7fd0164fc42420fa5}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!approx@{approx}}
+\index{approx@{approx}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{approx}{approx}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+\mbox{\hyperlink{classCatch_1_1Detail_1_1Approx}{Catch\+::\+Detail\+::\+Approx}} \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::approx = \mbox{\hyperlink{classCatch_1_1Detail_1_1Approx_aaf86dc0ee92272ac2d9839197a07951d}{Catch\+::\+Detail\+::\+Approx\+::custom}}()\hspace{0.3cm}{\ttfamily [mutable]}}
+
+
+
+Definition at line 3711 of file catch.\+hpp.
+
+\mbox{\Hypertarget{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}\label{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher_a482a43ccf47697830d23bf0beaf06b9b}} 
+\index{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}!m\_comparator@{m\_comparator}}
+\index{m\_comparator@{m\_comparator}!Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$@{Catch::Matchers::Vector::ApproxMatcher$<$ T, AllocComp, AllocMatch $>$}}
+\doxysubsubsection{\texorpdfstring{m\_comparator}{m\_comparator}}
+{\footnotesize\ttfamily template$<$typename T , typename Alloc\+Comp , typename Alloc\+Match $>$ \\
+std\+::vector$<$T, Alloc\+Comp$>$ const\& \mbox{\hyperlink{structCatch_1_1Matchers_1_1Vector_1_1ApproxMatcher}{Catch\+::\+Matchers\+::\+Vector\+::\+Approx\+Matcher}}$<$ T, Alloc\+Comp, Alloc\+Match $>$\+::m\+\_\+comparator}
+
+
+
+Definition at line 3710 of file catch.\+hpp.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/tests/\mbox{\hyperlink{catch_8hpp}{catch.\+hpp}}\end{DoxyCompactItemize}

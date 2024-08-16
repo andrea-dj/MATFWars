@@ -1,0 +1,25 @@
+digraph "Client::closeConnection"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Client::closeConnection",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="Client::Client",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d1/d37/classClient.html#a4250638fb32890ca55fe9b0540f4843b",tooltip=" "];
+  Node1 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="Join::clientReceivedMessage",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/dd2/classJoin.html#a61c0de65d00cd0a258104de187cf9bfb",tooltip=" "];
+  Node3 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="Join::on_join_pop2\l_button_clicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/dd2/classJoin.html#aad20522f495bfd90e77fe544776e461e",tooltip=" "];
+  Node1 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="Client::disconnectClicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d1/d37/classClient.html#aaed0eda15c666a4cbedaaa7816ccef92",tooltip=" "];
+  Node1 -> Node6 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="Client::readyRead",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d1/d37/classClient.html#acfd4db27c0fec82a26e4d112b585b534",tooltip=" "];
+  Node6 -> Node7 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node7 [label="Client::connect2host",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d1/d37/classClient.html#acf26113c633bc1c15bd4f3448fb266d9",tooltip=" "];
+  Node7 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 [label="Client::connectClicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d1/d37/classClient.html#ac413c89418e4c17ebe1fc0beecd336ca",tooltip=" "];
+  Node7 -> Node9 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node9 [label="Create::on_create_pop1\l_button_clicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d2/dc6/classCreate.html#a5c05d9109ec1d30d52721dabd86dd834",tooltip=" "];
+  Node7 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+}

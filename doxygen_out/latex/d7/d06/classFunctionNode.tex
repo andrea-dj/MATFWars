@@ -1,0 +1,155 @@
+\hypertarget{classFunctionNode}{}\doxysection{Function\+Node Class Reference}
+\label{classFunctionNode}\index{FunctionNode@{FunctionNode}}
+
+
+{\ttfamily \#include $<$Function\+Node.\+h$>$}
+
+
+
+Inheritance diagram for Function\+Node\+:
+% FIG 0
+
+
+Collaboration diagram for Function\+Node\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classFunctionNode_a89ec3eb29c62daa70f509d7b866ca100}{Function\+Node}} (\mbox{\hyperlink{classFunction}{Function}} $\ast$function, double width, double height)
+\item 
+QRectF \mbox{\hyperlink{classFunctionNode_a80197a2e5665e7e13289695d96855e9a}{bounding\+Rect}} () const override
+\item 
+void \mbox{\hyperlink{classFunctionNode_ad00647ca9b75f1acfd5128bc88bdae61}{paint}} (QPainter $\ast$painter, const QStyle\+Option\+Graphics\+Item $\ast$option, QWidget $\ast$widget) override
+\item 
+const \mbox{\hyperlink{classFunction}{Function}} $\ast$ \mbox{\hyperlink{classFunctionNode_aaece2919ba00d990bf27de487c8bb480}{get\+Function}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classFunction}{Function}} $\ast$ \mbox{\hyperlink{classFunctionNode_ac17256ab2f25bee7815fec382578a300}{m\+\_\+function\+Node}}
+\item 
+QRectF \mbox{\hyperlink{classFunctionNode_ac22ea0c30136098c110e566b0cbc0bdd}{m\+\_\+bounding\+Rect}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 8 of file Function\+Node.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classFunctionNode_a89ec3eb29c62daa70f509d7b866ca100}\label{classFunctionNode_a89ec3eb29c62daa70f509d7b866ca100}} 
+\index{FunctionNode@{FunctionNode}!FunctionNode@{FunctionNode}}
+\index{FunctionNode@{FunctionNode}!FunctionNode@{FunctionNode}}
+\doxysubsubsection{\texorpdfstring{FunctionNode()}{FunctionNode()}}
+{\footnotesize\ttfamily Function\+Node\+::\+Function\+Node (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFunction}{Function}} $\ast$}]{function,  }\item[{double}]{width,  }\item[{double}]{height }\end{DoxyParamCaption})}
+
+
+
+Definition at line 9 of file Function\+Node.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{10     : QGraphicsItem()}
+\DoxyCodeLine{11     , \mbox{\hyperlink{classFunctionNode_ac17256ab2f25bee7815fec382578a300}{m\_functionNode}}(\textcolor{keyword}{function})}
+\DoxyCodeLine{12 \{}
+\DoxyCodeLine{13     \mbox{\hyperlink{classFunctionNode_ac22ea0c30136098c110e566b0cbc0bdd}{m\_boundingRect}} = QRectF(0, 0, width, height);}
+\DoxyCodeLine{14 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classFunctionNode_a80197a2e5665e7e13289695d96855e9a}\label{classFunctionNode_a80197a2e5665e7e13289695d96855e9a}} 
+\index{FunctionNode@{FunctionNode}!boundingRect@{boundingRect}}
+\index{boundingRect@{boundingRect}!FunctionNode@{FunctionNode}}
+\doxysubsubsection{\texorpdfstring{boundingRect()}{boundingRect()}}
+{\footnotesize\ttfamily QRectF Function\+Node\+::bounding\+Rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}}
+
+
+
+Definition at line 16 of file Function\+Node.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{17 \{}
+\DoxyCodeLine{18     \textcolor{keywordflow}{return} \mbox{\hyperlink{classFunctionNode_ac22ea0c30136098c110e566b0cbc0bdd}{m\_boundingRect}};}
+\DoxyCodeLine{19 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classFunctionNode_aaece2919ba00d990bf27de487c8bb480}\label{classFunctionNode_aaece2919ba00d990bf27de487c8bb480}} 
+\index{FunctionNode@{FunctionNode}!getFunction@{getFunction}}
+\index{getFunction@{getFunction}!FunctionNode@{FunctionNode}}
+\doxysubsubsection{\texorpdfstring{getFunction()}{getFunction()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classFunction}{Function}}$\ast$ Function\+Node\+::get\+Function (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 16 of file Function\+Node.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{17     \{}
+\DoxyCodeLine{18         \textcolor{keywordflow}{return} \mbox{\hyperlink{classFunctionNode_ac17256ab2f25bee7815fec382578a300}{m\_functionNode}};}
+\DoxyCodeLine{19     \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classFunctionNode_ad00647ca9b75f1acfd5128bc88bdae61}\label{classFunctionNode_ad00647ca9b75f1acfd5128bc88bdae61}} 
+\index{FunctionNode@{FunctionNode}!paint@{paint}}
+\index{paint@{paint}!FunctionNode@{FunctionNode}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Function\+Node\+::paint (\begin{DoxyParamCaption}\item[{QPainter $\ast$}]{painter,  }\item[{const QStyle\+Option\+Graphics\+Item $\ast$}]{option,  }\item[{QWidget $\ast$}]{widget }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}}
+
+
+
+Definition at line 21 of file Function\+Node.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{21                                                                                                    \{}
+\DoxyCodeLine{22     Q\_UNUSED(option);}
+\DoxyCodeLine{23     Q\_UNUSED(widget);}
+\DoxyCodeLine{24 }
+\DoxyCodeLine{25     QColor currentColor = \mbox{\hyperlink{classSettings_a595244c44a768aac02660a7f4b847148}{Settings::funcColor}};}
+\DoxyCodeLine{26     QPen pen;}
+\DoxyCodeLine{27     pen.setColor(currentColor);}
+\DoxyCodeLine{28     pen.setWidth(2);}
+\DoxyCodeLine{29 }
+\DoxyCodeLine{30     painter-\/>setPen(pen);}
+\DoxyCodeLine{31     painter-\/>drawPolyline(\mbox{\hyperlink{classFunctionNode_ac17256ab2f25bee7815fec382578a300}{m\_functionNode}}-\/>\mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}());}
+\DoxyCodeLine{32 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classFunctionNode_ac22ea0c30136098c110e566b0cbc0bdd}\label{classFunctionNode_ac22ea0c30136098c110e566b0cbc0bdd}} 
+\index{FunctionNode@{FunctionNode}!m\_boundingRect@{m\_boundingRect}}
+\index{m\_boundingRect@{m\_boundingRect}!FunctionNode@{FunctionNode}}
+\doxysubsubsection{\texorpdfstring{m\_boundingRect}{m\_boundingRect}}
+{\footnotesize\ttfamily QRectF Function\+Node\+::m\+\_\+bounding\+Rect\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 23 of file Function\+Node.\+h.
+
+\mbox{\Hypertarget{classFunctionNode_ac17256ab2f25bee7815fec382578a300}\label{classFunctionNode_ac17256ab2f25bee7815fec382578a300}} 
+\index{FunctionNode@{FunctionNode}!m\_functionNode@{m\_functionNode}}
+\index{m\_functionNode@{m\_functionNode}!FunctionNode@{FunctionNode}}
+\doxysubsubsection{\texorpdfstring{m\_functionNode}{m\_functionNode}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classFunction}{Function}}$\ast$ Function\+Node\+::m\+\_\+function\+Node\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 22 of file Function\+Node.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{FunctionNode_8h}{Function\+Node.\+h}}\item 
+MATFWars/src/\mbox{\hyperlink{FunctionNode_8cpp}{Function\+Node.\+cpp}}\end{DoxyCompactItemize}

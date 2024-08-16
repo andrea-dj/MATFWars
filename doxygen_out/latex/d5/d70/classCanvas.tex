@@ -1,0 +1,471 @@
+\hypertarget{classCanvas}{}\doxysection{Canvas Class Reference}
+\label{classCanvas}\index{Canvas@{Canvas}}
+
+
+{\ttfamily \#include $<$Canvas.\+h$>$}
+
+
+
+Inheritance diagram for Canvas\+:
+% FIG 0
+
+
+Collaboration diagram for Canvas\+:
+% FIG 1
+\doxysubsection*{Public Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classCanvas_adef0aad7391201fb8a05e3ea4def0a3f}{set\+Function}} (\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$function)
+\item 
+void \mbox{\hyperlink{classCanvas_ab9b10c0f762d77ee5fda35642afe02c6}{add\+Obstacle}} (\mbox{\hyperlink{classObstacleNode}{Obstacle\+Node}} $\ast$obstacle\+Node)
+\item 
+void \mbox{\hyperlink{classCanvas_a7e1deea465b83101305894244f5f81a3}{add\+Player}} (\mbox{\hyperlink{classPlayerNode}{Player\+Node}} $\ast$player\+Node)
+\item 
+void \mbox{\hyperlink{classCanvas_a36bb7dca930754399967d9dc59257d6f}{add\+Coordinate\+System}} ()
+\item 
+void \mbox{\hyperlink{classCanvas_a563c8f438e63ffb89ce9dfdf6960e9a1}{clean\+Up}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCanvas_abbd0cc7a1d0d175997c2aedddd6528c0}{Canvas}} (QObject $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classCanvas_a237c4549ad2e27c729cd1f71e89f0fd9}{$\sim$\+Canvas}} ()
+\item 
+double \mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{grid\+Width}} () const
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+QPointF \mbox{\hyperlink{classCanvas_abb5d7092d2e8ca6ca7fa9876322cf4c7}{get\+Canvas\+Coords}} (double logicalX, double logicalY)
+\item 
+double \mbox{\hyperlink{classCanvas_ad52789c81e03ee5fe80008c81a5b012e}{scale\+To\+Canvas}} (double len)
+\item 
+void \mbox{\hyperlink{classCanvas_ac63d7ac6d2c0ef6572f2cac22d53ce16}{add\+Point}} (int logicalX, int logicalY)
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$ \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\+\_\+function\+Node}}
+\item 
+QVector$<$ \mbox{\hyperlink{classPlayerNode}{Player\+Node}} $\ast$ $>$ \mbox{\hyperlink{classCanvas_a2c8765f42250ec1d26e1a88b58f50165}{m\+\_\+player\+Nodes}}
+\item 
+QVector$<$ \mbox{\hyperlink{classObstacleNode}{Obstacle\+Node}} $\ast$ $>$ \mbox{\hyperlink{classCanvas_a19b06277b907f3c17404e58cd6025261}{m\+\_\+obstacle\+Nodes}}
+\item 
+QGraphics\+Line\+Item $\ast$ \mbox{\hyperlink{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}{x\+Axis\+Item}} = nullptr
+\item 
+QGraphics\+Line\+Item $\ast$ \mbox{\hyperlink{classCanvas_a987192976bebe142f8e6991309940dfb}{y\+Axis\+Item}} = nullptr
+\item 
+QVector$<$ QGraphics\+Ellipse\+Item $\ast$ $>$ \mbox{\hyperlink{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}{axis\+Points}}
+\item 
+const double \mbox{\hyperlink{classCanvas_ae30ab9a74c1f9d89c2382eea9bb74761}{m\+\_\+grid\+Width}} = 30
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 16 of file Canvas.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCanvas_abbd0cc7a1d0d175997c2aedddd6528c0}\label{classCanvas_abbd0cc7a1d0d175997c2aedddd6528c0}} 
+\index{Canvas@{Canvas}!Canvas@{Canvas}}
+\index{Canvas@{Canvas}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{Canvas()}{Canvas()}}
+{\footnotesize\ttfamily Canvas\+::\+Canvas (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 5 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{6     :QGraphicsScene(parent),}
+\DoxyCodeLine{7     \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}}(\textcolor{keyword}{nullptr})}
+\DoxyCodeLine{8 \{}
+\DoxyCodeLine{9 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCanvas_a237c4549ad2e27c729cd1f71e89f0fd9}\label{classCanvas_a237c4549ad2e27c729cd1f71e89f0fd9}} 
+\index{Canvas@{Canvas}!````~Canvas@{$\sim$Canvas}}
+\index{````~Canvas@{$\sim$Canvas}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{$\sim$Canvas()}{~Canvas()}}
+{\footnotesize\ttfamily Canvas\+::$\sim$\+Canvas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 11 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{11                 \{}
+\DoxyCodeLine{12     \mbox{\hyperlink{classCanvas_a563c8f438e63ffb89ce9dfdf6960e9a1}{cleanUp}}();}
+\DoxyCodeLine{13 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCanvas_a36bb7dca930754399967d9dc59257d6f}\label{classCanvas_a36bb7dca930754399967d9dc59257d6f}} 
+\index{Canvas@{Canvas}!addCoordinateSystem@{addCoordinateSystem}}
+\index{addCoordinateSystem@{addCoordinateSystem}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{addCoordinateSystem}{addCoordinateSystem}}
+{\footnotesize\ttfamily void Canvas\+::add\+Coordinate\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 41 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{41                                  \{}
+\DoxyCodeLine{42     QLineF xAxis(0, this-\/>height()/2, this-\/>width(), this-\/>height()/2);}
+\DoxyCodeLine{43     QLineF yAxis(this-\/>width() / 2, 0, this-\/>width() / 2, this-\/>height());}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{45     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}{xAxisItem}} != \textcolor{keyword}{nullptr}) \{}
+\DoxyCodeLine{46         this-\/>removeItem(\mbox{\hyperlink{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}{xAxisItem}});}
+\DoxyCodeLine{47         \textcolor{keyword}{delete} \mbox{\hyperlink{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}{xAxisItem}};}
+\DoxyCodeLine{48     \}}
+\DoxyCodeLine{49 }
+\DoxyCodeLine{50     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classCanvas_a987192976bebe142f8e6991309940dfb}{yAxisItem}} != \textcolor{keyword}{nullptr}) \{}
+\DoxyCodeLine{51         this-\/>removeItem(\mbox{\hyperlink{classCanvas_a987192976bebe142f8e6991309940dfb}{yAxisItem}});}
+\DoxyCodeLine{52         \textcolor{keyword}{delete} \mbox{\hyperlink{classCanvas_a987192976bebe142f8e6991309940dfb}{yAxisItem}};}
+\DoxyCodeLine{53     \}}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{55     \mbox{\hyperlink{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}{xAxisItem}} = \textcolor{keyword}{new} QGraphicsLineItem(xAxis);}
+\DoxyCodeLine{56     \mbox{\hyperlink{classCanvas_a987192976bebe142f8e6991309940dfb}{yAxisItem}} = \textcolor{keyword}{new} QGraphicsLineItem(yAxis);}
+\DoxyCodeLine{57 }
+\DoxyCodeLine{58     this-\/>addItem(\mbox{\hyperlink{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}{xAxisItem}});}
+\DoxyCodeLine{59     this-\/>addItem(\mbox{\hyperlink{classCanvas_a987192976bebe142f8e6991309940dfb}{yAxisItem}});}
+\DoxyCodeLine{60 }
+\DoxyCodeLine{61     \textcolor{keywordflow}{while} (!\mbox{\hyperlink{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}{axisPoints}}.empty()) \{}
+\DoxyCodeLine{62         QGraphicsEllipseItem* point = \mbox{\hyperlink{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}{axisPoints}}.back();}
+\DoxyCodeLine{63         \mbox{\hyperlink{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}{axisPoints}}.pop\_back();}
+\DoxyCodeLine{64         this-\/>removeItem(point);}
+\DoxyCodeLine{65         \textcolor{keyword}{delete} point;}
+\DoxyCodeLine{66     \}}
+\DoxyCodeLine{67 }
+\DoxyCodeLine{68     \textcolor{keywordflow}{for}  (\textcolor{keywordtype}{int} start = -\/\mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}(); start <= \mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}(); start++) \{}
+\DoxyCodeLine{69         \mbox{\hyperlink{classCanvas_ac63d7ac6d2c0ef6572f2cac22d53ce16}{addPoint}}(start, 0);}
+\DoxyCodeLine{70         \mbox{\hyperlink{classCanvas_ac63d7ac6d2c0ef6572f2cac22d53ce16}{addPoint}}(0, start);}
+\DoxyCodeLine{71     \}}
+\DoxyCodeLine{72 }
+\DoxyCodeLine{73     \textcolor{keywordflow}{for} (QGraphicsEllipseItem* point : \mbox{\hyperlink{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}{axisPoints}}) \{}
+\DoxyCodeLine{74         this-\/>addItem(point);}
+\DoxyCodeLine{75     \}}
+\DoxyCodeLine{76 }
+\DoxyCodeLine{77 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classCanvas_ab9b10c0f762d77ee5fda35642afe02c6}\label{classCanvas_ab9b10c0f762d77ee5fda35642afe02c6}} 
+\index{Canvas@{Canvas}!addObstacle@{addObstacle}}
+\index{addObstacle@{addObstacle}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{addObstacle}{addObstacle}}
+{\footnotesize\ttfamily void Canvas\+::add\+Obstacle (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classObstacleNode}{Obstacle\+Node}} $\ast$}]{obstacle\+Node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 112 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{113 \{}
+\DoxyCodeLine{114     \mbox{\hyperlink{classCanvas_a19b06277b907f3c17404e58cd6025261}{m\_obstacleNodes}}.push\_back(obstacleNode);}
+\DoxyCodeLine{115 }
+\DoxyCodeLine{116     QPointF center = obstacleNode-\/>\mbox{\hyperlink{classObstacleNode_a325edd8a6ad76b73ad2ef296c6c0b47b}{getObstacle}}()-\/>\mbox{\hyperlink{classObstacle_a15608df27c277b8c116a39f908d7dfc4}{center}}();}
+\DoxyCodeLine{117 }
+\DoxyCodeLine{118     QPointF canvasPoint = \mbox{\hyperlink{classCanvas_abb5d7092d2e8ca6ca7fa9876322cf4c7}{getCanvasCoords}}(center.x(), center.y());}
+\DoxyCodeLine{119 }
+\DoxyCodeLine{120     \textcolor{keywordtype}{double} canvasDiameter = \mbox{\hyperlink{classCanvas_ad52789c81e03ee5fe80008c81a5b012e}{scaleToCanvas}}(obstacleNode-\/>\mbox{\hyperlink{classObstacleNode_a325edd8a6ad76b73ad2ef296c6c0b47b}{getObstacle}}()-\/>\mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}}());}
+\DoxyCodeLine{121 }
+\DoxyCodeLine{122     \textcolor{keywordtype}{double} topLeftX = canvasPoint.x() -\/ canvasDiameter/2;}
+\DoxyCodeLine{123     \textcolor{keywordtype}{double} topLeftY = canvasPoint.y() -\/ canvasDiameter/2;}
+\DoxyCodeLine{124 }
+\DoxyCodeLine{125     obstacleNode-\/>\mbox{\hyperlink{classObstacleNode_ad93c58327c350e0a2e13956ce85a5f7b}{setCanvasDiameter}}(canvasDiameter);}
+\DoxyCodeLine{126     obstacleNode-\/>setPos(QPointF(topLeftX, topLeftY));}
+\DoxyCodeLine{127 }
+\DoxyCodeLine{128     this-\/>addItem(obstacleNode);}
+\DoxyCodeLine{129 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 5
+Here is the caller graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classCanvas_a7e1deea465b83101305894244f5f81a3}\label{classCanvas_a7e1deea465b83101305894244f5f81a3}} 
+\index{Canvas@{Canvas}!addPlayer@{addPlayer}}
+\index{addPlayer@{addPlayer}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{addPlayer}{addPlayer}}
+{\footnotesize\ttfamily void Canvas\+::add\+Player (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classPlayerNode}{Player\+Node}} $\ast$}]{player\+Node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 131 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{132 \{}
+\DoxyCodeLine{133     \mbox{\hyperlink{classCanvas_a2c8765f42250ec1d26e1a88b58f50165}{m\_playerNodes}}.push\_back(playerNode);}
+\DoxyCodeLine{134 }
+\DoxyCodeLine{135     QPointF center = playerNode-\/>\mbox{\hyperlink{classPlayerNode_af670391c6c7c209231ab8641b58d9161}{getPlayer}}()-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}();}
+\DoxyCodeLine{136 }
+\DoxyCodeLine{137     QPointF canvasPoint = \mbox{\hyperlink{classCanvas_abb5d7092d2e8ca6ca7fa9876322cf4c7}{getCanvasCoords}}(center.x(), center.y());}
+\DoxyCodeLine{138     \textcolor{keywordtype}{double} canvasDiameter = \mbox{\hyperlink{classCanvas_ad52789c81e03ee5fe80008c81a5b012e}{scaleToCanvas}}(playerNode-\/>\mbox{\hyperlink{classPlayerNode_af670391c6c7c209231ab8641b58d9161}{getPlayer}}()-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}());}
+\DoxyCodeLine{139 }
+\DoxyCodeLine{140     \textcolor{keywordtype}{double} topLeftX = canvasPoint.x() -\/ canvasDiameter/2;}
+\DoxyCodeLine{141     \textcolor{keywordtype}{double} topLeftY = canvasPoint.y() -\/ canvasDiameter/2;}
+\DoxyCodeLine{142 }
+\DoxyCodeLine{143     playerNode-\/>\mbox{\hyperlink{classPlayerNode_a55c991f0e4daa8e9f68a55bb76bc1529}{setCanvasDiameter}}(canvasDiameter);}
+\DoxyCodeLine{144     playerNode-\/>setPos(QPointF(topLeftX, topLeftY));}
+\DoxyCodeLine{145 }
+\DoxyCodeLine{146     this-\/>addItem(playerNode);}
+\DoxyCodeLine{147 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 7
+Here is the caller graph for this function\+:
+% FIG 8
+\mbox{\Hypertarget{classCanvas_ac63d7ac6d2c0ef6572f2cac22d53ce16}\label{classCanvas_ac63d7ac6d2c0ef6572f2cac22d53ce16}} 
+\index{Canvas@{Canvas}!addPoint@{addPoint}}
+\index{addPoint@{addPoint}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{addPoint()}{addPoint()}}
+{\footnotesize\ttfamily void Canvas\+::add\+Point (\begin{DoxyParamCaption}\item[{int}]{logicalX,  }\item[{int}]{logicalY }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 30 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{30                                                 \{}
+\DoxyCodeLine{31     \textcolor{keywordtype}{double} r = 1.5;}
+\DoxyCodeLine{32     QPointF scenePoint = \mbox{\hyperlink{classCanvas_abb5d7092d2e8ca6ca7fa9876322cf4c7}{getCanvasCoords}}(logicalX, logicalY);}
+\DoxyCodeLine{33 }
+\DoxyCodeLine{34     QRectF pointRect(scenePoint.x() -\/ r, scenePoint.y() -\/ r,}
+\DoxyCodeLine{35                      r * 2, r * 2);}
+\DoxyCodeLine{36     QGraphicsEllipseItem* point = \textcolor{keyword}{new} QGraphicsEllipseItem(pointRect);}
+\DoxyCodeLine{37 }
+\DoxyCodeLine{38     \mbox{\hyperlink{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}{axisPoints}}.push\_back(point);}
+\DoxyCodeLine{39 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 9
+Here is the caller graph for this function\+:
+% FIG 10
+\mbox{\Hypertarget{classCanvas_a563c8f438e63ffb89ce9dfdf6960e9a1}\label{classCanvas_a563c8f438e63ffb89ce9dfdf6960e9a1}} 
+\index{Canvas@{Canvas}!cleanUp@{cleanUp}}
+\index{cleanUp@{cleanUp}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{cleanUp}{cleanUp}}
+{\footnotesize\ttfamily void Canvas\+::clean\+Up (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 79 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{80 \{}
+\DoxyCodeLine{81     \textcolor{keywordflow}{for} (\mbox{\hyperlink{classObstacleNode}{ObstacleNode}}* o : \mbox{\hyperlink{classCanvas_a19b06277b907f3c17404e58cd6025261}{m\_obstacleNodes}}) \{}
+\DoxyCodeLine{82         this-\/>removeItem(o);}
+\DoxyCodeLine{83         \textcolor{keyword}{delete} o;}
+\DoxyCodeLine{84     \}}
+\DoxyCodeLine{85     \mbox{\hyperlink{classCanvas_a19b06277b907f3c17404e58cd6025261}{m\_obstacleNodes}}.clear();}
+\DoxyCodeLine{86 }
+\DoxyCodeLine{87     \textcolor{keywordflow}{for} (\mbox{\hyperlink{classPlayerNode}{PlayerNode}}* p : \mbox{\hyperlink{classCanvas_a2c8765f42250ec1d26e1a88b58f50165}{m\_playerNodes}}) \{}
+\DoxyCodeLine{88         this-\/>removeItem(p);}
+\DoxyCodeLine{89         \textcolor{keyword}{delete} p;}
+\DoxyCodeLine{90     \}}
+\DoxyCodeLine{91     \mbox{\hyperlink{classCanvas_a2c8765f42250ec1d26e1a88b58f50165}{m\_playerNodes}}.clear();}
+\DoxyCodeLine{92 }
+\DoxyCodeLine{93     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}} != \textcolor{keyword}{nullptr}) \{}
+\DoxyCodeLine{94         this-\/>removeItem(\mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}});}
+\DoxyCodeLine{95         \textcolor{keyword}{delete} \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}};}
+\DoxyCodeLine{96         \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}} = \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{97     \}}
+\DoxyCodeLine{98 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 11
+\mbox{\Hypertarget{classCanvas_abb5d7092d2e8ca6ca7fa9876322cf4c7}\label{classCanvas_abb5d7092d2e8ca6ca7fa9876322cf4c7}} 
+\index{Canvas@{Canvas}!getCanvasCoords@{getCanvasCoords}}
+\index{getCanvasCoords@{getCanvasCoords}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{getCanvasCoords()}{getCanvasCoords()}}
+{\footnotesize\ttfamily QPointF Canvas\+::get\+Canvas\+Coords (\begin{DoxyParamCaption}\item[{double}]{logicalX,  }\item[{double}]{logicalY }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 19 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{19                                                                 \{}
+\DoxyCodeLine{20     \textcolor{keywordtype}{double} sceneX = logicalX*this-\/>width()/\mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}();}
+\DoxyCodeLine{21     sceneX += this-\/>width()/2;}
+\DoxyCodeLine{22 }
+\DoxyCodeLine{23     \textcolor{keywordtype}{double} sceneY = -\/logicalY*this-\/>width()/\mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}();}
+\DoxyCodeLine{24     sceneY += this-\/>height()/2;}
+\DoxyCodeLine{25 }
+\DoxyCodeLine{26     \textcolor{keywordflow}{return} QPointF(sceneX, sceneY);}
+\DoxyCodeLine{27 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 12
+Here is the caller graph for this function\+:
+% FIG 13
+\mbox{\Hypertarget{classCanvas_a3b20fb06937bd760985f56d96af00765}\label{classCanvas_a3b20fb06937bd760985f56d96af00765}} 
+\index{Canvas@{Canvas}!gridWidth@{gridWidth}}
+\index{gridWidth@{gridWidth}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{gridWidth()}{gridWidth()}}
+{\footnotesize\ttfamily double Canvas\+::grid\+Width (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 149 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{150 \{}
+\DoxyCodeLine{151     \textcolor{keywordflow}{return} \mbox{\hyperlink{classCanvas_ae30ab9a74c1f9d89c2382eea9bb74761}{m\_gridWidth}};}
+\DoxyCodeLine{152 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 14
+\mbox{\Hypertarget{classCanvas_ad52789c81e03ee5fe80008c81a5b012e}\label{classCanvas_ad52789c81e03ee5fe80008c81a5b012e}} 
+\index{Canvas@{Canvas}!scaleToCanvas@{scaleToCanvas}}
+\index{scaleToCanvas@{scaleToCanvas}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{scaleToCanvas()}{scaleToCanvas()}}
+{\footnotesize\ttfamily double Canvas\+::scale\+To\+Canvas (\begin{DoxyParamCaption}\item[{double}]{len }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 15 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{15                                        \{}
+\DoxyCodeLine{16     \textcolor{keywordflow}{return} len*this-\/>width()/\mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}();}
+\DoxyCodeLine{17 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 15
+Here is the caller graph for this function\+:
+% FIG 16
+\mbox{\Hypertarget{classCanvas_adef0aad7391201fb8a05e3ea4def0a3f}\label{classCanvas_adef0aad7391201fb8a05e3ea4def0a3f}} 
+\index{Canvas@{Canvas}!setFunction@{setFunction}}
+\index{setFunction@{setFunction}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{setFunction}{setFunction}}
+{\footnotesize\ttfamily void Canvas\+::set\+Function (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$}]{function }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 100 of file Canvas.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{101 \{}
+\DoxyCodeLine{102     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}} != \textcolor{keyword}{nullptr}) \{}
+\DoxyCodeLine{103         this-\/>removeItem(\mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}});}
+\DoxyCodeLine{104         \textcolor{keyword}{delete} \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}};}
+\DoxyCodeLine{105         \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}} = \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{106     \}}
+\DoxyCodeLine{107 }
+\DoxyCodeLine{108     \mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}} = node;}
+\DoxyCodeLine{109     this-\/>addItem(\mbox{\hyperlink{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}{m\_functionNode}});}
+\DoxyCodeLine{110 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 17
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}\label{classCanvas_a6d415ed9f3e550c3dc66459553ee4df0}} 
+\index{Canvas@{Canvas}!axisPoints@{axisPoints}}
+\index{axisPoints@{axisPoints}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{axisPoints}{axisPoints}}
+{\footnotesize\ttfamily QVector$<$QGraphics\+Ellipse\+Item$\ast$$>$ Canvas\+::axis\+Points\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 37 of file Canvas.\+h.
+
+\mbox{\Hypertarget{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}\label{classCanvas_a6eae8278351c40e2de30d421fb2d63c2}} 
+\index{Canvas@{Canvas}!m\_functionNode@{m\_functionNode}}
+\index{m\_functionNode@{m\_functionNode}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{m\_functionNode}{m\_functionNode}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classFunctionNode}{Function\+Node}}$\ast$ Canvas\+::m\+\_\+function\+Node\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 31 of file Canvas.\+h.
+
+\mbox{\Hypertarget{classCanvas_ae30ab9a74c1f9d89c2382eea9bb74761}\label{classCanvas_ae30ab9a74c1f9d89c2382eea9bb74761}} 
+\index{Canvas@{Canvas}!m\_gridWidth@{m\_gridWidth}}
+\index{m\_gridWidth@{m\_gridWidth}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{m\_gridWidth}{m\_gridWidth}}
+{\footnotesize\ttfamily const double Canvas\+::m\+\_\+grid\+Width = 30\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 38 of file Canvas.\+h.
+
+\mbox{\Hypertarget{classCanvas_a19b06277b907f3c17404e58cd6025261}\label{classCanvas_a19b06277b907f3c17404e58cd6025261}} 
+\index{Canvas@{Canvas}!m\_obstacleNodes@{m\_obstacleNodes}}
+\index{m\_obstacleNodes@{m\_obstacleNodes}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{m\_obstacleNodes}{m\_obstacleNodes}}
+{\footnotesize\ttfamily QVector$<$\mbox{\hyperlink{classObstacleNode}{Obstacle\+Node}}$\ast$$>$ Canvas\+::m\+\_\+obstacle\+Nodes\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 33 of file Canvas.\+h.
+
+\mbox{\Hypertarget{classCanvas_a2c8765f42250ec1d26e1a88b58f50165}\label{classCanvas_a2c8765f42250ec1d26e1a88b58f50165}} 
+\index{Canvas@{Canvas}!m\_playerNodes@{m\_playerNodes}}
+\index{m\_playerNodes@{m\_playerNodes}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{m\_playerNodes}{m\_playerNodes}}
+{\footnotesize\ttfamily QVector$<$\mbox{\hyperlink{classPlayerNode}{Player\+Node}}$\ast$$>$ Canvas\+::m\+\_\+player\+Nodes\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 32 of file Canvas.\+h.
+
+\mbox{\Hypertarget{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}\label{classCanvas_af12be6f90bc7ae017dc459f8ab6ac75d}} 
+\index{Canvas@{Canvas}!xAxisItem@{xAxisItem}}
+\index{xAxisItem@{xAxisItem}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{xAxisItem}{xAxisItem}}
+{\footnotesize\ttfamily QGraphics\+Line\+Item$\ast$ Canvas\+::x\+Axis\+Item = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 35 of file Canvas.\+h.
+
+\mbox{\Hypertarget{classCanvas_a987192976bebe142f8e6991309940dfb}\label{classCanvas_a987192976bebe142f8e6991309940dfb}} 
+\index{Canvas@{Canvas}!yAxisItem@{yAxisItem}}
+\index{yAxisItem@{yAxisItem}!Canvas@{Canvas}}
+\doxysubsubsection{\texorpdfstring{yAxisItem}{yAxisItem}}
+{\footnotesize\ttfamily QGraphics\+Line\+Item$\ast$ Canvas\+::y\+Axis\+Item = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 36 of file Canvas.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{Canvas_8h}{Canvas.\+h}}\item 
+MATFWars/src/\mbox{\hyperlink{Canvas_8cpp}{Canvas.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,252 @@
+\hypertarget{classFunction}{}\doxysection{Function Class Reference}
+\label{classFunction}\index{Function@{Function}}
+
+
+{\ttfamily \#include $<$Function.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classFunction_a04b87aeb2c76b637d832e99faff0c55f}{Function}} (std\+::string function, double startX=-\/15, double endX=15, int numX=1000)
+\item 
+QVector$<$ QPointF $>$ \mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}} ()
+\item 
+void \mbox{\hyperlink{classFunction_a455e4264c6a20c8650fb350ce3636942}{translate\+Points\+Player\+View}} (double coorX, double coorY)
+\item 
+void \mbox{\hyperlink{classFunction_acc51f2a318d49571a4dfd7ae038f4b72}{translate\+Points\+Observer\+View}} (double coorX, double coorY)
+\item 
+void \mbox{\hyperlink{classFunction_a012069702c5205fb71746de064982c65}{scale\+To\+Canvas}} (double width, double height, double grid\+Width)
+\item 
+bool \mbox{\hyperlink{classFunction_a3dc11e30f3e1b6a0beaa94247c363cac}{equals}} (\mbox{\hyperlink{classFunction}{Function}} $\ast$other\+Function)
+\item 
+void \mbox{\hyperlink{classFunction_a27956b70efa8108933b2cb9138d7050d}{remove\+Points\+After\+Cutoff}} (int cutoff)
+\item 
+void \mbox{\hyperlink{classFunction_a5ace6faa4ef8e33cfb9acf2611ea375a}{cut\+Off\+Nan}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 9 of file Function.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classFunction_a04b87aeb2c76b637d832e99faff0c55f}\label{classFunction_a04b87aeb2c76b637d832e99faff0c55f}} 
+\index{Function@{Function}!Function@{Function}}
+\index{Function@{Function}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{Function()}{Function()}}
+{\footnotesize\ttfamily Function\+::\+Function (\begin{DoxyParamCaption}\item[{std\+::string}]{function,  }\item[{double}]{startX = {\ttfamily -\/15},  }\item[{double}]{endX = {\ttfamily 15},  }\item[{int}]{numX = {\ttfamily 1000} }\end{DoxyParamCaption})}
+
+
+
+Definition at line 3 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{3                                                                                   \{}
+\DoxyCodeLine{4     m\_parser.\mbox{\hyperlink{classmu_1_1ParserBase_a8350970819c77352af8d79ce3110393e}{DefineVar}}(\textcolor{stringliteral}{"{}x"{}}, \&m\_varX);}
+\DoxyCodeLine{5     m\_parser.\mbox{\hyperlink{classmu_1_1ParserBase_aed9d02dd04f8e163102f9a8e082c4b26}{SetExpr}}(functionString);}
+\DoxyCodeLine{6     setPoints(startX, endX, numX);}
+\DoxyCodeLine{7 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 0
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classFunction_a5ace6faa4ef8e33cfb9acf2611ea375a}\label{classFunction_a5ace6faa4ef8e33cfb9acf2611ea375a}} 
+\index{Function@{Function}!cutOffNan@{cutOffNan}}
+\index{cutOffNan@{cutOffNan}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{cutOffNan()}{cutOffNan()}}
+{\footnotesize\ttfamily void Function\+::cut\+Off\+Nan (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 137 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{137                          \{}
+\DoxyCodeLine{138     \textcolor{keyword}{auto} isInvalid = [](\textcolor{keyword}{const} QPointF \&point) \{}
+\DoxyCodeLine{139         \textcolor{keywordflow}{return} qIsNaN(point.x()) || qIsNaN(point.y());}
+\DoxyCodeLine{140     \};}
+\DoxyCodeLine{141 }
+\DoxyCodeLine{142     \textcolor{comment}{// Iterate and remove invalid points}}
+\DoxyCodeLine{143     \textcolor{keywordflow}{for} (\textcolor{keywordtype}{int} i = 0; i < m\_points.size(); ) \{}
+\DoxyCodeLine{144         \textcolor{keywordflow}{if} (isInvalid(m\_points[i])) \{}
+\DoxyCodeLine{145             m\_points.removeAt(i);}
+\DoxyCodeLine{146         \} \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{147             ++i;}
+\DoxyCodeLine{148         \}}
+\DoxyCodeLine{149     \}}
+\DoxyCodeLine{150 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classFunction_a3dc11e30f3e1b6a0beaa94247c363cac}\label{classFunction_a3dc11e30f3e1b6a0beaa94247c363cac}} 
+\index{Function@{Function}!equals@{equals}}
+\index{equals@{equals}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{equals()}{equals()}}
+{\footnotesize\ttfamily bool Function\+::equals (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFunction}{Function}} $\ast$}]{other\+Function }\end{DoxyParamCaption})}
+
+
+
+Definition at line 107 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{107                                      \{}
+\DoxyCodeLine{108 }
+\DoxyCodeLine{109     \textcolor{keywordflow}{if} (this-\/>\mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}().size() != other-\/>points().size()) \{}
+\DoxyCodeLine{110         \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{111     \}}
+\DoxyCodeLine{112 }
+\DoxyCodeLine{113     \textcolor{keywordtype}{double} tolerance = 1e-\/5;}
+\DoxyCodeLine{114 }
+\DoxyCodeLine{115     \textcolor{keywordflow}{for} (\textcolor{keywordtype}{int} i = 0; i < this-\/>\mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}().size(); ++i) \{}
+\DoxyCodeLine{116 }
+\DoxyCodeLine{117         \textcolor{keywordflow}{if} (std::isnan(this-\/>\mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}().at(i).y()) \&\& std::isnan(other-\/>points().at(i).y()))\{}
+\DoxyCodeLine{118            \textcolor{comment}{// std::cout << "{}yeet"{} << std::endl;}}
+\DoxyCodeLine{119             \textcolor{keywordflow}{continue};}
+\DoxyCodeLine{120         \}}
+\DoxyCodeLine{121 }
+\DoxyCodeLine{122         \textcolor{keywordflow}{if} (std::abs(this-\/>\mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}().at(i).x() -\/ other-\/>points().at(i).x()) > tolerance ||}
+\DoxyCodeLine{123             std::abs(this-\/>\mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}().at(i).y() -\/ other-\/>points().at(i).y()) > tolerance) \{}
+\DoxyCodeLine{124             \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{125         \}}
+\DoxyCodeLine{126     \}}
+\DoxyCodeLine{127 }
+\DoxyCodeLine{128     \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{129 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 1
+Here is the caller graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}\label{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}} 
+\index{Function@{Function}!points@{points}}
+\index{points@{points}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{points()}{points()}}
+{\footnotesize\ttfamily QVector$<$ QPointF $>$ Function\+::points (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 66 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{66                                   \{}
+\DoxyCodeLine{67     \textcolor{keywordflow}{return} m\_points;}
+\DoxyCodeLine{68 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classFunction_a27956b70efa8108933b2cb9138d7050d}\label{classFunction_a27956b70efa8108933b2cb9138d7050d}} 
+\index{Function@{Function}!removePointsAfterCutoff@{removePointsAfterCutoff}}
+\index{removePointsAfterCutoff@{removePointsAfterCutoff}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{removePointsAfterCutoff()}{removePointsAfterCutoff()}}
+{\footnotesize\ttfamily void Function\+::remove\+Points\+After\+Cutoff (\begin{DoxyParamCaption}\item[{int}]{cutoff }\end{DoxyParamCaption})}
+
+
+
+Definition at line 131 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{131                                                  \{}
+\DoxyCodeLine{132     \textcolor{keywordflow}{if} (cutoff < m\_points.size() -\/ 1) \{}
+\DoxyCodeLine{133         m\_points.remove(cutoff + 1, m\_points.size() -\/ cutoff -\/ 1);}
+\DoxyCodeLine{134     \}}
+\DoxyCodeLine{135 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classFunction_a012069702c5205fb71746de064982c65}\label{classFunction_a012069702c5205fb71746de064982c65}} 
+\index{Function@{Function}!scaleToCanvas@{scaleToCanvas}}
+\index{scaleToCanvas@{scaleToCanvas}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{scaleToCanvas()}{scaleToCanvas()}}
+{\footnotesize\ttfamily void Function\+::scale\+To\+Canvas (\begin{DoxyParamCaption}\item[{double}]{width,  }\item[{double}]{height,  }\item[{double}]{grid\+Width }\end{DoxyParamCaption})}
+
+
+
+Definition at line 95 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{95                                                                           \{}
+\DoxyCodeLine{96     \textcolor{keywordflow}{for} (QPointF \&point : m\_points) \{}
+\DoxyCodeLine{97         \textcolor{keywordtype}{double} currentX = point.x();}
+\DoxyCodeLine{98         \textcolor{keywordtype}{double} currentY = point.y();}
+\DoxyCodeLine{99 }
+\DoxyCodeLine{100         \textcolor{comment}{// ovo 30 je ustvari sirina canvasa}}
+\DoxyCodeLine{101         point.setX(currentX*width/gridWidth);}
+\DoxyCodeLine{102 }
+\DoxyCodeLine{103         point.setY(-\/currentY*width/gridWidth);}
+\DoxyCodeLine{104     \}}
+\DoxyCodeLine{105 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classFunction_acc51f2a318d49571a4dfd7ae038f4b72}\label{classFunction_acc51f2a318d49571a4dfd7ae038f4b72}} 
+\index{Function@{Function}!translatePointsObserverView@{translatePointsObserverView}}
+\index{translatePointsObserverView@{translatePointsObserverView}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{translatePointsObserverView()}{translatePointsObserverView()}}
+{\footnotesize\ttfamily void Function\+::translate\+Points\+Observer\+View (\begin{DoxyParamCaption}\item[{double}]{coorX,  }\item[{double}]{coorY }\end{DoxyParamCaption})}
+
+
+
+Definition at line 84 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{84                                                                      \{}
+\DoxyCodeLine{85     \textcolor{keywordflow}{for} (QPointF \&point : m\_points) \{}
+\DoxyCodeLine{86         \textcolor{keywordtype}{double} currentX = point.x();}
+\DoxyCodeLine{87         \textcolor{keywordtype}{double} currentY = point.y();}
+\DoxyCodeLine{88         point.setX(currentX + coorX);}
+\DoxyCodeLine{89 }
+\DoxyCodeLine{90         point.setY(currentY + coorY);}
+\DoxyCodeLine{91     \}}
+\DoxyCodeLine{92 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classFunction_a455e4264c6a20c8650fb350ce3636942}\label{classFunction_a455e4264c6a20c8650fb350ce3636942}} 
+\index{Function@{Function}!translatePointsPlayerView@{translatePointsPlayerView}}
+\index{translatePointsPlayerView@{translatePointsPlayerView}!Function@{Function}}
+\doxysubsubsection{\texorpdfstring{translatePointsPlayerView()}{translatePointsPlayerView()}}
+{\footnotesize\ttfamily void Function\+::translate\+Points\+Player\+View (\begin{DoxyParamCaption}\item[{double}]{coorX,  }\item[{double}]{coorY }\end{DoxyParamCaption})}
+
+
+
+Definition at line 71 of file Function.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{71                                                                    \{}
+\DoxyCodeLine{72 }
+\DoxyCodeLine{73     \textcolor{keywordtype}{double} fixedY = \mbox{\hyperlink{classFunction_a45b8b8e5c443464f19ee4e3fef195feb}{points}}().at(0).y();}
+\DoxyCodeLine{74 }
+\DoxyCodeLine{75     \textcolor{keywordflow}{for} (QPointF \&point : m\_points) \{}
+\DoxyCodeLine{76         \textcolor{keywordtype}{double} currentX = point.x();}
+\DoxyCodeLine{77         \textcolor{keywordtype}{double} currentY = point.y();}
+\DoxyCodeLine{78         point.setX(currentX + coorX);}
+\DoxyCodeLine{79 }
+\DoxyCodeLine{80         point.setY(currentY + coorY -\/ fixedY);}
+\DoxyCodeLine{81     \}}
+\DoxyCodeLine{82 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 5
+Here is the caller graph for this function\+:
+% FIG 6
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{Function_8h}{Function.\+h}}\item 
+MATFWars/src/\mbox{\hyperlink{Function_8cpp}{Function.\+cpp}}\end{DoxyCompactItemize}

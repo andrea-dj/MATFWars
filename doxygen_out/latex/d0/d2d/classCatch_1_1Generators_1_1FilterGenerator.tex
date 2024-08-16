@@ -1,0 +1,161 @@
+\hypertarget{classCatch_1_1Generators_1_1FilterGenerator}{}\doxysection{Catch\+::Generators\+::Filter\+Generator$<$ T, Predicate $>$ Class Template Reference}
+\label{classCatch_1_1Generators_1_1FilterGenerator}\index{Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}}
+
+
+{\ttfamily \#include $<$catch.\+hpp$>$}
+
+
+
+Inheritance diagram for Catch\+::Generators\+::Filter\+Generator$<$ T, Predicate $>$\+:
+% FIG 0
+
+
+Collaboration diagram for Catch\+::Generators\+::Filter\+Generator$<$ T, Predicate $>$\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$typename P  = Predicate$>$ }\\\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_aa16886a5e41cbd3b6ffa3dd52388a3a1}{Filter\+Generator}} (P \&\&pred, \mbox{\hyperlink{classCatch_1_1Generators_1_1GeneratorWrapper}{Generator\+Wrapper}}$<$ T $>$ \&\&generator)
+\item 
+T const  \& \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_ab30e81b61a77430661d40f814758f6fe}{get}} () const override
+\item 
+bool \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a02ce0839dcaa7545c55d0fe70cc50e84}{next}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCatch_1_1Generators_1_1GeneratorWrapper}{Generator\+Wrapper}}$<$ T $>$ \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\+\_\+generator}}
+\item 
+Predicate \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a51cda8aafad62eba1d26618f3ca8cff1}{m\+\_\+predicate}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T, typename Predicate$>$\newline
+class Catch\+::\+Generators\+::\+Filter\+Generator$<$ T, Predicate $>$}
+
+
+
+Definition at line 4154 of file catch.\+hpp.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1FilterGenerator_aa16886a5e41cbd3b6ffa3dd52388a3a1}\label{classCatch_1_1Generators_1_1FilterGenerator_aa16886a5e41cbd3b6ffa3dd52388a3a1}} 
+\index{Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}!FilterGenerator@{FilterGenerator}}
+\index{FilterGenerator@{FilterGenerator}!Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}}
+\doxysubsubsection{\texorpdfstring{FilterGenerator()}{FilterGenerator()}}
+{\footnotesize\ttfamily template$<$typename T , typename Predicate $>$ \\
+template$<$typename P  = Predicate$>$ \\
+\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator}{Catch\+::\+Generators\+::\+Filter\+Generator}}$<$ T, Predicate $>$\+::\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator}{Filter\+Generator}} (\begin{DoxyParamCaption}\item[{P \&\&}]{pred,  }\item[{\mbox{\hyperlink{classCatch_1_1Generators_1_1GeneratorWrapper}{Generator\+Wrapper}}$<$ T $>$ \&\&}]{generator }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 4159 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4159                                                                   :}
+\DoxyCodeLine{4160             \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\_generator}}(std::move(generator)),}
+\DoxyCodeLine{4161             \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a51cda8aafad62eba1d26618f3ca8cff1}{m\_predicate}}(std::forward<P>(pred))}
+\DoxyCodeLine{4162         \{}
+\DoxyCodeLine{4163             \textcolor{keywordflow}{if} (!\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a51cda8aafad62eba1d26618f3ca8cff1}{m\_predicate}}(\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\_generator}}.get())) \{}
+\DoxyCodeLine{4164                 \textcolor{comment}{// It might happen that there are no values that pass the}}
+\DoxyCodeLine{4165                 \textcolor{comment}{// filter. In that case we throw an exception.}}
+\DoxyCodeLine{4166                 \textcolor{keyword}{auto} has\_initial\_value = \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a02ce0839dcaa7545c55d0fe70cc50e84}{next}}();}
+\DoxyCodeLine{4167                 \textcolor{keywordflow}{if} (!has\_initial\_value) \{}
+\DoxyCodeLine{4168                     \mbox{\hyperlink{namespaceCatch_a3cbceeab9252d1b752f66a2826e92548}{Catch::throw\_exception}}(GeneratorException(\textcolor{stringliteral}{"{}No valid value found in filtered generator"{}}));}
+\DoxyCodeLine{4169                 \}}
+\DoxyCodeLine{4170             \}}
+\DoxyCodeLine{4171         \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1FilterGenerator_ab30e81b61a77430661d40f814758f6fe}\label{classCatch_1_1Generators_1_1FilterGenerator_ab30e81b61a77430661d40f814758f6fe}} 
+\index{Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}!get@{get}}
+\index{get@{get}!Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily template$<$typename T , typename Predicate $>$ \\
+T const\& \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator}{Catch\+::\+Generators\+::\+Filter\+Generator}}$<$ T, Predicate $>$\+::get (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCatch_1_1Generators_1_1IGenerator_a525d381fc9249a885b075a0632a8579a}{Catch\+::\+Generators\+::\+IGenerator$<$ T $>$}}.
+
+
+
+Definition at line 4173 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4173                                       \{}
+\DoxyCodeLine{4174             \textcolor{keywordflow}{return} \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\_generator}}.get();}
+\DoxyCodeLine{4175         \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1FilterGenerator_a02ce0839dcaa7545c55d0fe70cc50e84}\label{classCatch_1_1Generators_1_1FilterGenerator_a02ce0839dcaa7545c55d0fe70cc50e84}} 
+\index{Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}!next@{next}}
+\index{next@{next}!Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}}
+\doxysubsubsection{\texorpdfstring{next()}{next()}}
+{\footnotesize\ttfamily template$<$typename T , typename Predicate $>$ \\
+bool \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator}{Catch\+::\+Generators\+::\+Filter\+Generator}}$<$ T, Predicate $>$\+::next (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classCatch_1_1Generators_1_1GeneratorUntypedBase_aeed3c0cd6233c5f553549e453b8d6638}{Catch\+::\+Generators\+::\+Generator\+Untyped\+Base}}.
+
+
+
+Definition at line 4177 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4177                              \{}
+\DoxyCodeLine{4178             \textcolor{keywordtype}{bool} success = \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\_generator}}.next();}
+\DoxyCodeLine{4179             \textcolor{keywordflow}{if} (!success) \{}
+\DoxyCodeLine{4180                 \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{4181             \}}
+\DoxyCodeLine{4182             \textcolor{keywordflow}{while} (!\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a51cda8aafad62eba1d26618f3ca8cff1}{m\_predicate}}(\mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\_generator}}.get()) \&\& (success = \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}{m\_generator}}.next()) == \textcolor{keyword}{true});}
+\DoxyCodeLine{4183             \textcolor{keywordflow}{return} success;}
+\DoxyCodeLine{4184         \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 4
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}\label{classCatch_1_1Generators_1_1FilterGenerator_a6fb6975b1401cf7bd7e76e3a542a45cf}} 
+\index{Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}!m\_generator@{m\_generator}}
+\index{m\_generator@{m\_generator}!Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}}
+\doxysubsubsection{\texorpdfstring{m\_generator}{m\_generator}}
+{\footnotesize\ttfamily template$<$typename T , typename Predicate $>$ \\
+\mbox{\hyperlink{classCatch_1_1Generators_1_1GeneratorWrapper}{Generator\+Wrapper}}$<$T$>$ \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator}{Catch\+::\+Generators\+::\+Filter\+Generator}}$<$ T, Predicate $>$\+::m\+\_\+generator\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 4155 of file catch.\+hpp.
+
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1FilterGenerator_a51cda8aafad62eba1d26618f3ca8cff1}\label{classCatch_1_1Generators_1_1FilterGenerator_a51cda8aafad62eba1d26618f3ca8cff1}} 
+\index{Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}!m\_predicate@{m\_predicate}}
+\index{m\_predicate@{m\_predicate}!Catch::Generators::FilterGenerator$<$ T, Predicate $>$@{Catch::Generators::FilterGenerator$<$ T, Predicate $>$}}
+\doxysubsubsection{\texorpdfstring{m\_predicate}{m\_predicate}}
+{\footnotesize\ttfamily template$<$typename T , typename Predicate $>$ \\
+Predicate \mbox{\hyperlink{classCatch_1_1Generators_1_1FilterGenerator}{Catch\+::\+Generators\+::\+Filter\+Generator}}$<$ T, Predicate $>$\+::m\+\_\+predicate\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 4156 of file catch.\+hpp.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/tests/\mbox{\hyperlink{catch_8hpp}{catch.\+hpp}}\end{DoxyCompactItemize}

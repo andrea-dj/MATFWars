@@ -1,0 +1,333 @@
+\hypertarget{classJoin}{}\doxysection{Join Class Reference}
+\label{classJoin}\index{Join@{Join}}
+
+
+{\ttfamily \#include $<$join.\+h$>$}
+
+
+
+Inheritance diagram for Join\+:
+% FIG 0
+
+
+Collaboration diagram for Join\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classJoin_a5b8d5e2f71bb463a9efaab02cad03e74}{back\+Join\+Pop2\+Clicked}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classJoin_a55f408b12ff7c2b2989b2c2851d19311}{Join}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classJoin_a78d39db9343e80eb02c114266fddebb3}{$\sim$\+Join}} ()
+\item 
+void \mbox{\hyperlink{classJoin_a7cb540c3e408990c090722513ed1075d}{pop\+Up\+Show}} ()
+\item 
+void \mbox{\hyperlink{classJoin_a1adc416796a5f4b44275dff1e8fdbf33}{show\+Pop\+Up}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classJoin_a1479a422e2db684cc4b51e42ea06d683}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classJoin_a3fc5f9c336a6c7cfc1c9a56fa13d174f}{on\+\_\+back\+\_\+pop2\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classJoin_aad20522f495bfd90e77fe544776e461e}{on\+\_\+join\+\_\+pop2\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classJoin_a61c0de65d00cd0a258104de187cf9bfb}{client\+Received\+Message}} (QString msg)
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUi_1_1Join}{Ui\+::\+Join}} $\ast$ \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}
+\item 
+\mbox{\hyperlink{classWarGame}{War\+Game}} $\ast$ \mbox{\hyperlink{classJoin_acd82189c365ac254f80d934f71330949}{ptr\+War\+Game}} = nullptr
+\item 
+\mbox{\hyperlink{classClient}{Client}} $\ast$ \mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\+\_\+client}}
+\item 
+QString \mbox{\hyperlink{classJoin_a4dc911f977334e5d4418668201d55775}{back\+Style}}
+\item 
+QString \mbox{\hyperlink{classJoin_accb737f81621bf62e88ee266a7a2dc86}{join\+Style}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 13 of file join.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classJoin_a55f408b12ff7c2b2989b2c2851d19311}\label{classJoin_a55f408b12ff7c2b2989b2c2851d19311}} 
+\index{Join@{Join}!Join@{Join}}
+\index{Join@{Join}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{Join()}{Join()}}
+{\footnotesize\ttfamily Join\+::\+Join (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 4 of file join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4                           :}
+\DoxyCodeLine{5     QDialog(parent),}
+\DoxyCodeLine{6     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1Join}{Ui::Join}})}
+\DoxyCodeLine{7 \{}
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9 }
+\DoxyCodeLine{10     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a9cbd2c2ddaeadd51f16894d6d2e652f2}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{11     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a9d77d6424331935ee0e85a6956c6b5d9}{port\_lineEdit}}-\/>setText(\textcolor{stringliteral}{"{}5555"{}});}
+\DoxyCodeLine{12     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a456fada93d0ca1ad6aea9f41a4a55c82}{ip\_lineEdit}}-\/>setText(\textcolor{stringliteral}{"{}localhost"{}});}
+\DoxyCodeLine{13 }
+\DoxyCodeLine{14     \textcolor{comment}{//menjam}}
+\DoxyCodeLine{15     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{16     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{17 }
+\DoxyCodeLine{18     \mbox{\hyperlink{classJoin_a4dc911f977334e5d4418668201d55775}{backStyle}}=\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>styleSheet();}
+\DoxyCodeLine{19     \mbox{\hyperlink{classJoin_accb737f81621bf62e88ee266a7a2dc86}{joinStyle}}=\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>styleSheet();}
+\DoxyCodeLine{20 }
+\DoxyCodeLine{21     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{22     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{23     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{24     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{25     \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a6a50801f0e06820392797b512032206f}{name\_lineEdit}}-\/>setFocusPolicy(Qt::StrongFocus);}
+\DoxyCodeLine{26 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classJoin_a78d39db9343e80eb02c114266fddebb3}\label{classJoin_a78d39db9343e80eb02c114266fddebb3}} 
+\index{Join@{Join}!````~Join@{$\sim$Join}}
+\index{````~Join@{$\sim$Join}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{$\sim$Join()}{~Join()}}
+{\footnotesize\ttfamily Join\+::$\sim$\+Join (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 28 of file join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{29 \{}
+\DoxyCodeLine{30     \textcolor{keyword}{delete} \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}};}
+\DoxyCodeLine{31     \textcolor{keywordflow}{if}(\mbox{\hyperlink{classJoin_acd82189c365ac254f80d934f71330949}{ptrWarGame}} != \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{32         \textcolor{keyword}{delete} \mbox{\hyperlink{classJoin_acd82189c365ac254f80d934f71330949}{ptrWarGame}};}
+\DoxyCodeLine{33 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classJoin_a5b8d5e2f71bb463a9efaab02cad03e74}\label{classJoin_a5b8d5e2f71bb463a9efaab02cad03e74}} 
+\index{Join@{Join}!backJoinPop2Clicked@{backJoinPop2Clicked}}
+\index{backJoinPop2Clicked@{backJoinPop2Clicked}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{backJoinPop2Clicked}{backJoinPop2Clicked}}
+{\footnotesize\ttfamily void Join\+::back\+Join\+Pop2\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 181 of file moc\+\_\+join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{182 \{}
+\DoxyCodeLine{183     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{184 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classJoin_a61c0de65d00cd0a258104de187cf9bfb}\label{classJoin_a61c0de65d00cd0a258104de187cf9bfb}} 
+\index{Join@{Join}!clientReceivedMessage@{clientReceivedMessage}}
+\index{clientReceivedMessage@{clientReceivedMessage}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{clientReceivedMessage}{clientReceivedMessage}}
+{\footnotesize\ttfamily void Join\+::client\+Received\+Message (\begin{DoxyParamCaption}\item[{QString}]{msg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 59 of file join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{60 \{}
+\DoxyCodeLine{61 }
+\DoxyCodeLine{62     \textcolor{keywordflow}{if} (msg == \textcolor{stringliteral}{"{}true"{}})\{}
+\DoxyCodeLine{63         \mbox{\hyperlink{classJoin_acd82189c365ac254f80d934f71330949}{ptrWarGame}} = \textcolor{keyword}{new} \mbox{\hyperlink{classWarGame}{WarGame}}(\mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}});}
+\DoxyCodeLine{64 }
+\DoxyCodeLine{65         this-\/>hide();}
+\DoxyCodeLine{66         \mbox{\hyperlink{classJoin_acd82189c365ac254f80d934f71330949}{ptrWarGame}}-\/>show();}
+\DoxyCodeLine{67     \}\textcolor{keywordflow}{else} \textcolor{keywordflow}{if} (msg == \textcolor{stringliteral}{"{}false"{}})\{}
+\DoxyCodeLine{68         QMessageBox dialog;}
+\DoxyCodeLine{69         \mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}}-\/>\mbox{\hyperlink{classClient_a450bc799e79d4a2ef239341b323d38a2}{closeConnection}}();}
+\DoxyCodeLine{70         dialog.setText(\textcolor{stringliteral}{"{}A game has not been created at this address. \(\backslash\)nPlease go back and try again."{}});}
+\DoxyCodeLine{71         dialog.setWindowTitle(\textcolor{stringliteral}{"{}Error"{}});}
+\DoxyCodeLine{72         dialog.exec();}
+\DoxyCodeLine{73     \}}
+\DoxyCodeLine{74 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 4
+Here is the caller graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classJoin_a1479a422e2db684cc4b51e42ea06d683}\label{classJoin_a1479a422e2db684cc4b51e42ea06d683}} 
+\index{Join@{Join}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool Join\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 77 of file join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{77                                                  \{}
+\DoxyCodeLine{78     \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{79         \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{80         \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classJoin_accb737f81621bf62e88ee266a7a2dc86}{joinStyle}}+\textcolor{stringliteral}{"{}border:4px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{81     \}}
+\DoxyCodeLine{82     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{83         \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{84         \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classJoin_a4dc911f977334e5d4418668201d55775}{backStyle}}+\textcolor{stringliteral}{"{}border:4px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{85     \}}
+\DoxyCodeLine{86     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{87         \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_acb1bd5b238a735886cea957f2ac59adf}{join\_pop2\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classJoin_accb737f81621bf62e88ee266a7a2dc86}{joinStyle}});}
+\DoxyCodeLine{88     \}}
+\DoxyCodeLine{89     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{90         \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a35edfc8fa3905f03f3fc28e6a83b3416}{back\_pop2\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classJoin_a4dc911f977334e5d4418668201d55775}{backStyle}});}
+\DoxyCodeLine{91     \}}
+\DoxyCodeLine{92 }
+\DoxyCodeLine{93     \textcolor{keywordflow}{return} QDialog::eventFilter(obj,event);}
+\DoxyCodeLine{94 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classJoin_a3fc5f9c336a6c7cfc1c9a56fa13d174f}\label{classJoin_a3fc5f9c336a6c7cfc1c9a56fa13d174f}} 
+\index{Join@{Join}!on\_back\_pop2\_button\_clicked@{on\_back\_pop2\_button\_clicked}}
+\index{on\_back\_pop2\_button\_clicked@{on\_back\_pop2\_button\_clicked}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{on\_back\_pop2\_button\_clicked}{on\_back\_pop2\_button\_clicked}}
+{\footnotesize\ttfamily void Join\+::on\+\_\+back\+\_\+pop2\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 35 of file join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{36 \{}
+\DoxyCodeLine{37     emit \mbox{\hyperlink{classJoin_a5b8d5e2f71bb463a9efaab02cad03e74}{backJoinPop2Clicked}}();}
+\DoxyCodeLine{38     this-\/>hide();}
+\DoxyCodeLine{39 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classJoin_aad20522f495bfd90e77fe544776e461e}\label{classJoin_aad20522f495bfd90e77fe544776e461e}} 
+\index{Join@{Join}!on\_join\_pop2\_button\_clicked@{on\_join\_pop2\_button\_clicked}}
+\index{on\_join\_pop2\_button\_clicked@{on\_join\_pop2\_button\_clicked}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{on\_join\_pop2\_button\_clicked}{on\_join\_pop2\_button\_clicked}}
+{\footnotesize\ttfamily void Join\+::on\+\_\+join\+\_\+pop2\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 42 of file join.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{43 \{}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{45     \mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}} = \textcolor{keyword}{new} \mbox{\hyperlink{classClient}{Client}}(\textcolor{keyword}{nullptr}, \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a456fada93d0ca1ad6aea9f41a4a55c82}{ip\_lineEdit}}-\/>text(), \mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a9d77d6424331935ee0e85a6956c6b5d9}{port\_lineEdit}}-\/>text().toUShort());}
+\DoxyCodeLine{46     \mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}}-\/>\mbox{\hyperlink{classClient_a95afc80712f3f691bedc7516ed88112e}{setName}}(\mbox{\hyperlink{classJoin_ab85584e2a8353922f36af24c7db864bf}{ui}}-\/>\mbox{\hyperlink{classUi__Join_a6a50801f0e06820392797b512032206f}{name\_lineEdit}}-\/>text());}
+\DoxyCodeLine{47     \mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}}-\/>\mbox{\hyperlink{classClient_acf26113c633bc1c15bd4f3448fb266d9}{connect2host}}();}
+\DoxyCodeLine{48 }
+\DoxyCodeLine{49     QJsonObject question;}
+\DoxyCodeLine{50     question[\textcolor{stringliteral}{"{}type"{}}] = \textcolor{stringliteral}{"{}question"{}};}
+\DoxyCodeLine{51     QJsonDocument jsonDocument(question);}
+\DoxyCodeLine{52     QString questionString = jsonDocument.toJson();}
+\DoxyCodeLine{53     \mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}}-\/>\mbox{\hyperlink{classClient_afb437a9341f10d6f8199f0c413ef7508}{sendData}}(questionString);}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{55     connect(\mbox{\hyperlink{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}{m\_client}}, \&\mbox{\hyperlink{classClient_aee21f7d1ab6ac5d04725ebd039e01387}{Client::someMessage}}, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classJoin_a61c0de65d00cd0a258104de187cf9bfb}{Join::clientReceivedMessage}});}
+\DoxyCodeLine{56 }
+\DoxyCodeLine{57 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classJoin_a7cb540c3e408990c090722513ed1075d}\label{classJoin_a7cb540c3e408990c090722513ed1075d}} 
+\index{Join@{Join}!popUpShow@{popUpShow}}
+\index{popUpShow@{popUpShow}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{popUpShow()}{popUpShow()}}
+{\footnotesize\ttfamily void Join\+::pop\+Up\+Show (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classJoin_a1adc416796a5f4b44275dff1e8fdbf33}\label{classJoin_a1adc416796a5f4b44275dff1e8fdbf33}} 
+\index{Join@{Join}!showPopUp@{showPopUp}}
+\index{showPopUp@{showPopUp}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{showPopUp()}{showPopUp()}}
+{\footnotesize\ttfamily void Join\+::show\+Pop\+Up (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classJoin_a4dc911f977334e5d4418668201d55775}\label{classJoin_a4dc911f977334e5d4418668201d55775}} 
+\index{Join@{Join}!backStyle@{backStyle}}
+\index{backStyle@{backStyle}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{backStyle}{backStyle}}
+{\footnotesize\ttfamily QString Join\+::back\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 43 of file join.\+h.
+
+\mbox{\Hypertarget{classJoin_accb737f81621bf62e88ee266a7a2dc86}\label{classJoin_accb737f81621bf62e88ee266a7a2dc86}} 
+\index{Join@{Join}!joinStyle@{joinStyle}}
+\index{joinStyle@{joinStyle}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{joinStyle}{joinStyle}}
+{\footnotesize\ttfamily QString Join\+::join\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 44 of file join.\+h.
+
+\mbox{\Hypertarget{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}\label{classJoin_aa3b8a66b52f9c1267b18b7f33eb36246}} 
+\index{Join@{Join}!m\_client@{m\_client}}
+\index{m\_client@{m\_client}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{m\_client}{m\_client}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classClient}{Client}}$\ast$ Join\+::m\+\_\+client\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 41 of file join.\+h.
+
+\mbox{\Hypertarget{classJoin_acd82189c365ac254f80d934f71330949}\label{classJoin_acd82189c365ac254f80d934f71330949}} 
+\index{Join@{Join}!ptrWarGame@{ptrWarGame}}
+\index{ptrWarGame@{ptrWarGame}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{ptrWarGame}{ptrWarGame}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classWarGame}{War\+Game}}$\ast$ Join\+::ptr\+War\+Game = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 40 of file join.\+h.
+
+\mbox{\Hypertarget{classJoin_ab85584e2a8353922f36af24c7db864bf}\label{classJoin_ab85584e2a8353922f36af24c7db864bf}} 
+\index{Join@{Join}!ui@{ui}}
+\index{ui@{ui}!Join@{Join}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUi_1_1Join}{Ui\+::\+Join}}$\ast$ Join\+::ui\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 39 of file join.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{join_8h}{join.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__join_8cpp}{moc\+\_\+join.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{join_8cpp}{join.\+cpp}}\end{DoxyCompactItemize}

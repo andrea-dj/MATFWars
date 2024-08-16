@@ -1,0 +1,157 @@
+\hypertarget{classMainWindow}{}\doxysection{Main\+Window Class Reference}
+\label{classMainWindow}\index{MainWindow@{MainWindow}}
+
+
+{\ttfamily \#include $<$mainwindow.\+h$>$}
+
+
+
+Inheritance diagram for Main\+Window\+:
+% FIG 0
+
+
+Collaboration diagram for Main\+Window\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMainWindow_a8b244be8b7b7db1b08de2a2acb9409db}{Main\+Window}} (QWidget $\ast$parent=0)
+\item 
+\mbox{\hyperlink{classMainWindow_ae98d00a93bc118200eeef9f9bba1dba7}{$\sim$\+Main\+Window}} ()
+\item 
+\mbox{\hyperlink{classMainWindow_a996c5a2b6f77944776856f08ec30858d}{Main\+Window}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classMainWindow_ae98d00a93bc118200eeef9f9bba1dba7}{$\sim$\+Main\+Window}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classMainWindow_ade305265b2120df2489a5ebeb07ebbe1}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 12 of file mainwindow.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classMainWindow_a8b244be8b7b7db1b08de2a2acb9409db}\label{classMainWindow_a8b244be8b7b7db1b08de2a2acb9409db}} 
+\index{MainWindow@{MainWindow}!MainWindow@{MainWindow}}
+\index{MainWindow@{MainWindow}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{MainWindow()}{MainWindow()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Main\+Window\+::\+Main\+Window (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 5 of file mainwindow.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{5                                       :}
+\DoxyCodeLine{6     QMainWindow(parent),}
+\DoxyCodeLine{7     ui(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1MainWindow}{Ui::MainWindow}})}
+\DoxyCodeLine{8 \{}
+\DoxyCodeLine{9     ui-\/>\mbox{\hyperlink{classUi__MainWindow_acf4a0872c4c77d8f43a2ec66ed849b58}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{10     ui-\/>\mbox{\hyperlink{classUi__MainWindow_a9e4de55232580225063dde26fa3f9f63}{textEdit\_log}}-\/>setReadOnly(\textcolor{keyword}{true});}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12     server = \textcolor{keyword}{new} \mbox{\hyperlink{classServer}{Server}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{13     connect(server, \&\mbox{\hyperlink{classServer_ab16f34d79ba10f708d3bef3961b57833}{Server::newMessage}},}
+\DoxyCodeLine{14             \textcolor{keyword}{this}, \&MainWindow::gotNewMesssage);}
+\DoxyCodeLine{15     connect(server-\/>\mbox{\hyperlink{classServer_a995c2ff229147f28b500dedc3a23d294}{m\_server}}, \&QTcpServer::newConnection,}
+\DoxyCodeLine{16             \textcolor{keyword}{this}, \&MainWindow::smbConnectedToServer);}
+\DoxyCodeLine{17     connect(server, \&\mbox{\hyperlink{classServer_a38e4db8984d313e126b80774f704c275}{Server::smbDisconnected}}, \textcolor{keyword}{this}, \&MainWindow::disconnection);}
+\DoxyCodeLine{18 }
+\DoxyCodeLine{19 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classMainWindow_ae98d00a93bc118200eeef9f9bba1dba7}\label{classMainWindow_ae98d00a93bc118200eeef9f9bba1dba7}} 
+\index{MainWindow@{MainWindow}!````~MainWindow@{$\sim$MainWindow}}
+\index{````~MainWindow@{$\sim$MainWindow}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{$\sim$MainWindow()}{~MainWindow()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Main\+Window\+::$\sim$\+Main\+Window (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 21 of file mainwindow.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{22 \{}
+\DoxyCodeLine{23     \textcolor{keyword}{delete} server;}
+\DoxyCodeLine{24     \textcolor{keyword}{delete} ui;}
+\DoxyCodeLine{25 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classMainWindow_a996c5a2b6f77944776856f08ec30858d}\label{classMainWindow_a996c5a2b6f77944776856f08ec30858d}} 
+\index{MainWindow@{MainWindow}!MainWindow@{MainWindow}}
+\index{MainWindow@{MainWindow}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{MainWindow()}{MainWindow()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Main\+Window\+::\+Main\+Window (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classMainWindow_ae98d00a93bc118200eeef9f9bba1dba7}\label{classMainWindow_ae98d00a93bc118200eeef9f9bba1dba7}} 
+\index{MainWindow@{MainWindow}!````~MainWindow@{$\sim$MainWindow}}
+\index{````~MainWindow@{$\sim$MainWindow}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{$\sim$MainWindow()}{~MainWindow()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Main\+Window\+::$\sim$\+Main\+Window (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classMainWindow_ade305265b2120df2489a5ebeb07ebbe1}\label{classMainWindow_ade305265b2120df2489a5ebeb07ebbe1}} 
+\index{MainWindow@{MainWindow}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool Main\+Window\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 81 of file mainwindow.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{81                                                        \{}
+\DoxyCodeLine{82     \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_a166115b456bea0806dd8bf252086b1e5}{war\_game\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{83         ui-\/>\mbox{\hyperlink{classUi__MainWindow_a166115b456bea0806dd8bf252086b1e5}{war\_game\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{84         ui-\/>\mbox{\hyperlink{classUi__MainWindow_a166115b456bea0806dd8bf252086b1e5}{war\_game\_button}}-\/>setStyleSheet(warStyle+\textcolor{stringliteral}{"{}border: 5px solid;"{}});}
+\DoxyCodeLine{85     \}}
+\DoxyCodeLine{86     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_a41b5d680d55a58af7f79fac0e625edff}{guess\_game\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{87         ui-\/>\mbox{\hyperlink{classUi__MainWindow_a41b5d680d55a58af7f79fac0e625edff}{guess\_game\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{88         ui-\/>\mbox{\hyperlink{classUi__MainWindow_a41b5d680d55a58af7f79fac0e625edff}{guess\_game\_button}}-\/>setStyleSheet(guessStyle+\textcolor{stringliteral}{"{}border: 5px solid;"{}});}
+\DoxyCodeLine{89     \}}
+\DoxyCodeLine{90     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_aa1a20fb3214455f6aac8f99ea4614284}{leaderboard\_main\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{91         ui-\/>\mbox{\hyperlink{classUi__MainWindow_aa1a20fb3214455f6aac8f99ea4614284}{leaderboard\_main\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{92         ui-\/>\mbox{\hyperlink{classUi__MainWindow_aa1a20fb3214455f6aac8f99ea4614284}{leaderboard\_main\_button}}-\/>setStyleSheet(leaderboardStyle+\textcolor{stringliteral}{"{}border: 8px solid rgb(59, 23, 23);"{}});}
+\DoxyCodeLine{93     \}}
+\DoxyCodeLine{94     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_ac22aa0b067baaaf9c56050033fcc65af}{tool\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{95         ui-\/>\mbox{\hyperlink{classUi__MainWindow_ac22aa0b067baaaf9c56050033fcc65af}{tool\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{96         ui-\/>\mbox{\hyperlink{classUi__MainWindow_ac22aa0b067baaaf9c56050033fcc65af}{tool\_button}}-\/>setStyleSheet(toolStyle+\textcolor{stringliteral}{"{}border: 5px solid;"{}});}
+\DoxyCodeLine{97     \}}
+\DoxyCodeLine{98     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_a166115b456bea0806dd8bf252086b1e5}{war\_game\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{99         ui-\/>\mbox{\hyperlink{classUi__MainWindow_a166115b456bea0806dd8bf252086b1e5}{war\_game\_button}}-\/>setStyleSheet(warStyle);}
+\DoxyCodeLine{100     \}}
+\DoxyCodeLine{101     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_a41b5d680d55a58af7f79fac0e625edff}{guess\_game\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{102         ui-\/>\mbox{\hyperlink{classUi__MainWindow_a41b5d680d55a58af7f79fac0e625edff}{guess\_game\_button}}-\/>setStyleSheet(guessStyle);}
+\DoxyCodeLine{103     \}}
+\DoxyCodeLine{104     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_aa1a20fb3214455f6aac8f99ea4614284}{leaderboard\_main\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{105         ui-\/>\mbox{\hyperlink{classUi__MainWindow_aa1a20fb3214455f6aac8f99ea4614284}{leaderboard\_main\_button}}-\/>setStyleSheet(leaderboardStyle);}
+\DoxyCodeLine{106     \}}
+\DoxyCodeLine{107     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__MainWindow_ac22aa0b067baaaf9c56050033fcc65af}{tool\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{108         ui-\/>\mbox{\hyperlink{classUi__MainWindow_ac22aa0b067baaaf9c56050033fcc65af}{tool\_button}}-\/>setStyleSheet(toolStyle);}
+\DoxyCodeLine{109     \}}
+\DoxyCodeLine{110 }
+\DoxyCodeLine{111 }
+\DoxyCodeLine{112     \textcolor{keywordflow}{return} QMainWindow::eventFilter(obj,event);}
+\DoxyCodeLine{113 \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/server/\mbox{\hyperlink{server_2mainwindow_8h}{mainwindow.\+h}}\item 
+MATFWars/server/\mbox{\hyperlink{server_2mainwindow_8cpp}{mainwindow.\+cpp}}\end{DoxyCompactItemize}

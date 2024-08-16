@@ -1,0 +1,368 @@
+\hypertarget{classResult}{}\doxysection{Result Class Reference}
+\label{classResult}\index{Result@{Result}}
+
+
+{\ttfamily \#include $<$result.\+h$>$}
+
+
+
+Inheritance diagram for Result\+:
+% FIG 0
+
+
+Collaboration diagram for Result\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classResult_a6ad88e438239a1aece3bc4e4a907d4b1}{menu\+Result\+Clicked}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classResult_a9fc0a6e422502410b9fce64c80116136}{Result}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classResult_ab83cf33a31236b3da75d66aaf9a05ed0}{$\sim$\+Result}} ()
+\item 
+void \mbox{\hyperlink{classResult_a23319b26714e7324829ae356664accd9}{evaluate\+For\+Leaderboard}} (int score)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classResult_ad04a3650be6012b894af45bce055695a}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classResult_a082b15ecbdb5f2c0e579c31f476cd7e4}{on\+\_\+menu\+\_\+result\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classResult_aeeaab7bd4d9da79310aa68be2a908696}{on\+\_\+enter\+\_\+result\+\_\+button\+\_\+clicked}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classResult_a7c034ea64d8a2bf3000ff61ce2dcaa72}{load\+Leaderboard\+Members}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUi_1_1Result}{Ui\+::\+Result}} $\ast$ \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}
+\item 
+std\+::vector$<$ std\+::pair$<$ int, std\+::string $>$ $>$ \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\+\_\+leaderboard\+Members}}
+\item 
+QString \mbox{\hyperlink{classResult_a3694b5600c7feea713934b6ba8579202}{menu\+Style}}
+\item 
+QString \mbox{\hyperlink{classResult_a6f946dc9b96ce04bd3a55f8f31cf47eb}{enter\+Style}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 20 of file result.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classResult_a9fc0a6e422502410b9fce64c80116136}\label{classResult_a9fc0a6e422502410b9fce64c80116136}} 
+\index{Result@{Result}!Result@{Result}}
+\index{Result@{Result}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{Result()}{Result()}}
+{\footnotesize\ttfamily Result\+::\+Result (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 4 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4                               :}
+\DoxyCodeLine{5     QDialog(parent),}
+\DoxyCodeLine{6     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1Result}{Ui::Result}})}
+\DoxyCodeLine{7 \{}
+\DoxyCodeLine{8     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_ad00feffc410d6533c9d84e13d32a9316}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{9 }
+\DoxyCodeLine{10     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{11     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{12     \mbox{\hyperlink{classResult_a6f946dc9b96ce04bd3a55f8f31cf47eb}{enterStyle}}=\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>styleSheet();}
+\DoxyCodeLine{13     \mbox{\hyperlink{classResult_a3694b5600c7feea713934b6ba8579202}{menuStyle}}=\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}}-\/>styleSheet();}
+\DoxyCodeLine{14 }
+\DoxyCodeLine{15 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classResult_ab83cf33a31236b3da75d66aaf9a05ed0}\label{classResult_ab83cf33a31236b3da75d66aaf9a05ed0}} 
+\index{Result@{Result}!````~Result@{$\sim$Result}}
+\index{````~Result@{$\sim$Result}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{$\sim$Result()}{~Result()}}
+{\footnotesize\ttfamily Result\+::$\sim$\+Result (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 17 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{18 \{}
+\DoxyCodeLine{19     \textcolor{keyword}{delete} \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}};}
+\DoxyCodeLine{20 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classResult_a23319b26714e7324829ae356664accd9}\label{classResult_a23319b26714e7324829ae356664accd9}} 
+\index{Result@{Result}!evaluateForLeaderboard@{evaluateForLeaderboard}}
+\index{evaluateForLeaderboard@{evaluateForLeaderboard}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{evaluateForLeaderboard()}{evaluateForLeaderboard()}}
+{\footnotesize\ttfamily void Result\+::evaluate\+For\+Leaderboard (\begin{DoxyParamCaption}\item[{int}]{score }\end{DoxyParamCaption})}
+
+
+
+Definition at line 29 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{30 \{}
+\DoxyCodeLine{31     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_a97ce2be878e60543cb26a6a972ad9d17}{score\_label}}-\/>setText(QString::number(score));}
+\DoxyCodeLine{32     \mbox{\hyperlink{classResult_a7c034ea64d8a2bf3000ff61ce2dcaa72}{loadLeaderboardMembers}}();}
+\DoxyCodeLine{33     \textcolor{keyword}{auto} minElement = std::min\_element(\mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.begin(), \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.end());}
+\DoxyCodeLine{34     \textcolor{keywordflow}{if}(score<=(minElement-\/>first))\{   }
+\DoxyCodeLine{35         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_a0cb06081cc2f3b7da9b774e730d94ca4}{congrats\_label}}-\/>hide();}
+\DoxyCodeLine{36         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_ad501c750f144a5e0eb9b40ef62e600ee}{label\_2}}-\/>hide();}
+\DoxyCodeLine{37         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>hide();}
+\DoxyCodeLine{38         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa913aa8969d820ae4a5c7caf4b479d9a}{result\_lineEdit}}-\/>hide();}
+\DoxyCodeLine{39     \}}
+\DoxyCodeLine{40     \textcolor{keywordflow}{else}\{}
+\DoxyCodeLine{41         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_a0cb06081cc2f3b7da9b774e730d94ca4}{congrats\_label}}-\/>show();}
+\DoxyCodeLine{42         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_ad501c750f144a5e0eb9b40ef62e600ee}{label\_2}}-\/>show();}
+\DoxyCodeLine{43         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>show();}
+\DoxyCodeLine{44         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa913aa8969d820ae4a5c7caf4b479d9a}{result\_lineEdit}}-\/>show();}
+\DoxyCodeLine{45     \}}
+\DoxyCodeLine{46 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classResult_ad04a3650be6012b894af45bce055695a}\label{classResult_ad04a3650be6012b894af45bce055695a}} 
+\index{Result@{Result}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool Result\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 118 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{118                                                    \{}
+\DoxyCodeLine{119     \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{120         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{121         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classResult_a6f946dc9b96ce04bd3a55f8f31cf47eb}{enterStyle}}+\textcolor{stringliteral}{"{}border:7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{122     \}}
+\DoxyCodeLine{123     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{124         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{125         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classResult_a3694b5600c7feea713934b6ba8579202}{menuStyle}}+\textcolor{stringliteral}{"{}border:7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{126     \}}
+\DoxyCodeLine{127     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{128         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classResult_a6f946dc9b96ce04bd3a55f8f31cf47eb}{enterStyle}});}
+\DoxyCodeLine{129     \}}
+\DoxyCodeLine{130     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{131         \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa7804aae663d23e9fcafadd2032f4a0f}{menu\_result\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classResult_a3694b5600c7feea713934b6ba8579202}{menuStyle}});}
+\DoxyCodeLine{132     \}}
+\DoxyCodeLine{133 }
+\DoxyCodeLine{134     \textcolor{keywordflow}{return} QDialog::eventFilter(obj,event);}
+\DoxyCodeLine{135 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classResult_a7c034ea64d8a2bf3000ff61ce2dcaa72}\label{classResult_a7c034ea64d8a2bf3000ff61ce2dcaa72}} 
+\index{Result@{Result}!loadLeaderboardMembers@{loadLeaderboardMembers}}
+\index{loadLeaderboardMembers@{loadLeaderboardMembers}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{loadLeaderboardMembers()}{loadLeaderboardMembers()}}
+{\footnotesize\ttfamily void Result\+::load\+Leaderboard\+Members (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 48 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{49 \{}
+\DoxyCodeLine{50     QString appDirPath = QCoreApplication::applicationDirPath();}
+\DoxyCodeLine{51 }
+\DoxyCodeLine{52     std::ifstream file(appDirPath.toStdString() + \textcolor{stringliteral}{"{}/../MATFWars/resources/txt/leaderboard.txt"{}});}
+\DoxyCodeLine{53 }
+\DoxyCodeLine{54     std::regex pattern(\textcolor{stringliteral}{"{}<li> \&nbsp; (\(\backslash\)\(\backslash\)d+) \&nbsp; (.+?) </li>"{}});}
+\DoxyCodeLine{55 }
+\DoxyCodeLine{56     std::smatch matches;}
+\DoxyCodeLine{57 }
+\DoxyCodeLine{58     \textcolor{keywordflow}{if} (file.is\_open()) \{}
+\DoxyCodeLine{59 }
+\DoxyCodeLine{60         std::string line;}
+\DoxyCodeLine{61 }
+\DoxyCodeLine{62         \textcolor{keywordflow}{while} (std::getline(file, line)) \{}
+\DoxyCodeLine{63             \textcolor{keywordflow}{if} (std::regex\_search(line, matches, pattern)) \{}
+\DoxyCodeLine{64 }
+\DoxyCodeLine{65                 std::string number = matches[1].str();}
+\DoxyCodeLine{66                 std::string stringValue = matches[2].str();}
+\DoxyCodeLine{67 }
+\DoxyCodeLine{68                 \textcolor{keywordtype}{int} numericValue = std::stoi(number);}
+\DoxyCodeLine{69                 \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.push\_back(std::make\_pair(numericValue, stringValue));}
+\DoxyCodeLine{70             \}}
+\DoxyCodeLine{71         \}}
+\DoxyCodeLine{72         file.close();}
+\DoxyCodeLine{73     \} \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{74         \mbox{\hyperlink{namespaceCatch_a4e5b5dc07abdfa30de33593dfab71f43}{std::cerr}} << \textcolor{stringliteral}{"{}Unable to open file in loadLeaderboardMembers()"{}} << std::endl;}
+\DoxyCodeLine{75     \}}
+\DoxyCodeLine{76 }
+\DoxyCodeLine{77 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 5
+Here is the caller graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classResult_a6ad88e438239a1aece3bc4e4a907d4b1}\label{classResult_a6ad88e438239a1aece3bc4e4a907d4b1}} 
+\index{Result@{Result}!menuResultClicked@{menuResultClicked}}
+\index{menuResultClicked@{menuResultClicked}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{menuResultClicked}{menuResultClicked}}
+{\footnotesize\ttfamily void Result\+::menu\+Result\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 180 of file moc\+\_\+result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{181 \{}
+\DoxyCodeLine{182     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{183 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classResult_aeeaab7bd4d9da79310aa68be2a908696}\label{classResult_aeeaab7bd4d9da79310aa68be2a908696}} 
+\index{Result@{Result}!on\_enter\_result\_button\_clicked@{on\_enter\_result\_button\_clicked}}
+\index{on\_enter\_result\_button\_clicked@{on\_enter\_result\_button\_clicked}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{on\_enter\_result\_button\_clicked}{on\_enter\_result\_button\_clicked}}
+{\footnotesize\ttfamily void Result\+::on\+\_\+enter\+\_\+result\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 80 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{81 \{}
+\DoxyCodeLine{82     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_ad501c750f144a5e0eb9b40ef62e600ee}{label\_2}}-\/>hide();}
+\DoxyCodeLine{83     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aeaf2020b88010370de0ff4278aaf26ac}{enter\_result\_button}}-\/>hide();}
+\DoxyCodeLine{84     \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa913aa8969d820ae4a5c7caf4b479d9a}{result\_lineEdit}}-\/>hide();}
+\DoxyCodeLine{85     QString playerName = \mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_aa913aa8969d820ae4a5c7caf4b479d9a}{result\_lineEdit}}-\/>text();}
+\DoxyCodeLine{86     \textcolor{keywordflow}{if}(playerName.isEmpty())}
+\DoxyCodeLine{87         playerName = \textcolor{stringliteral}{"{}player"{}};}
+\DoxyCodeLine{88     \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.erase(std::min\_element(\mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.begin(), \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.end()));}
+\DoxyCodeLine{89     \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.push\_back(std::make\_pair((\mbox{\hyperlink{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}{ui}}-\/>\mbox{\hyperlink{classUi__Result_a97ce2be878e60543cb26a6a972ad9d17}{score\_label}}-\/>text()).toInt(),playerName.toStdString()));}
+\DoxyCodeLine{90     \textcolor{keyword}{auto} comparePairs = [](\textcolor{keyword}{const} \textcolor{keyword}{auto}\& a, \textcolor{keyword}{const} \textcolor{keyword}{auto}\& b) \{}
+\DoxyCodeLine{91         \textcolor{keywordflow}{return} a.first > b.first;}
+\DoxyCodeLine{92     \};}
+\DoxyCodeLine{93 }
+\DoxyCodeLine{94     std::sort(\mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.begin(), \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.end(), comparePairs);}
+\DoxyCodeLine{95 }
+\DoxyCodeLine{96     QString appDirPath = QCoreApplication::applicationDirPath();}
+\DoxyCodeLine{97 }
+\DoxyCodeLine{98     std::ofstream outputFile(appDirPath.toStdString() + \textcolor{stringliteral}{"{}/../MATFWars/resources/txt/leaderboard.txt"{}});}
+\DoxyCodeLine{99 }
+\DoxyCodeLine{100     \textcolor{keywordflow}{if} (outputFile.is\_open()) \{}
+\DoxyCodeLine{101 }
+\DoxyCodeLine{102         outputFile << \textcolor{stringliteral}{"{}<ol>"{}} << std::endl;}
+\DoxyCodeLine{103         \textcolor{keywordflow}{for} (\textcolor{keyword}{const} \textcolor{keyword}{auto}\& pair : \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}) \{}
+\DoxyCodeLine{104             outputFile << \textcolor{stringliteral}{"{}<li> \&nbsp; "{}};}
+\DoxyCodeLine{105             \textcolor{keywordflow}{if}(pair.first < 10)}
+\DoxyCodeLine{106                 outputFile << \textcolor{stringliteral}{"{}0"{}};}
+\DoxyCodeLine{107             outputFile << pair.first << \textcolor{stringliteral}{"{} \&nbsp; "{}} << pair.second << \textcolor{stringliteral}{"{} </li>"{}} << std::endl;}
+\DoxyCodeLine{108         \}}
+\DoxyCodeLine{109         outputFile << \textcolor{stringliteral}{"{}<ol>"{}} << std::endl;}
+\DoxyCodeLine{110 }
+\DoxyCodeLine{111         outputFile.close();}
+\DoxyCodeLine{112     \}}
+\DoxyCodeLine{113     \textcolor{keywordflow}{else}\{}
+\DoxyCodeLine{114         \mbox{\hyperlink{namespaceCatch_a4e5b5dc07abdfa30de33593dfab71f43}{std::cerr}} << \textcolor{stringliteral}{"{}Error opening the file in on\_enter\_result\_button\_clicked() "{}} << std::endl;}
+\DoxyCodeLine{115     \}}
+\DoxyCodeLine{116 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 8
+\mbox{\Hypertarget{classResult_a082b15ecbdb5f2c0e579c31f476cd7e4}\label{classResult_a082b15ecbdb5f2c0e579c31f476cd7e4}} 
+\index{Result@{Result}!on\_menu\_result\_button\_clicked@{on\_menu\_result\_button\_clicked}}
+\index{on\_menu\_result\_button\_clicked@{on\_menu\_result\_button\_clicked}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{on\_menu\_result\_button\_clicked}{on\_menu\_result\_button\_clicked}}
+{\footnotesize\ttfamily void Result\+::on\+\_\+menu\+\_\+result\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 22 of file result.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{23 \{}
+\DoxyCodeLine{24     this-\/>hide();}
+\DoxyCodeLine{25     \mbox{\hyperlink{classResult_a9328c8c9150a078f0772c542c6465e47}{m\_leaderboardMembers}}.clear();}
+\DoxyCodeLine{26     emit \mbox{\hyperlink{classResult_a6ad88e438239a1aece3bc4e4a907d4b1}{menuResultClicked}}();}
+\DoxyCodeLine{27 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classResult_a6f946dc9b96ce04bd3a55f8f31cf47eb}\label{classResult_a6f946dc9b96ce04bd3a55f8f31cf47eb}} 
+\index{Result@{Result}!enterStyle@{enterStyle}}
+\index{enterStyle@{enterStyle}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{enterStyle}{enterStyle}}
+{\footnotesize\ttfamily QString Result\+::enter\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 47 of file result.\+h.
+
+\mbox{\Hypertarget{classResult_a9328c8c9150a078f0772c542c6465e47}\label{classResult_a9328c8c9150a078f0772c542c6465e47}} 
+\index{Result@{Result}!m\_leaderboardMembers@{m\_leaderboardMembers}}
+\index{m\_leaderboardMembers@{m\_leaderboardMembers}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{m\_leaderboardMembers}{m\_leaderboardMembers}}
+{\footnotesize\ttfamily std\+::vector$<$std\+::pair$<$int,std\+::string$>$ $>$ Result\+::m\+\_\+leaderboard\+Members\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 45 of file result.\+h.
+
+\mbox{\Hypertarget{classResult_a3694b5600c7feea713934b6ba8579202}\label{classResult_a3694b5600c7feea713934b6ba8579202}} 
+\index{Result@{Result}!menuStyle@{menuStyle}}
+\index{menuStyle@{menuStyle}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{menuStyle}{menuStyle}}
+{\footnotesize\ttfamily QString Result\+::menu\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 46 of file result.\+h.
+
+\mbox{\Hypertarget{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}\label{classResult_a02c7aeed8d3d615c1fc20d8b2c0c9888}} 
+\index{Result@{Result}!ui@{ui}}
+\index{ui@{ui}!Result@{Result}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUi_1_1Result}{Ui\+::\+Result}}$\ast$ Result\+::ui\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 44 of file result.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{result_8h}{result.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__result_8cpp}{moc\+\_\+result.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{result_8cpp}{result.\+cpp}}\end{DoxyCompactItemize}

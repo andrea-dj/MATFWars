@@ -1,0 +1,72 @@
+\hypertarget{classmu_1_1ParserErrorMsg}{}\doxysection{mu\+::Parser\+Error\+Msg Class Reference}
+\label{classmu_1_1ParserErrorMsg}\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+
+
+A class that handles the error messages.  
+
+
+
+
+{\ttfamily \#include $<$mu\+Parser\+Error.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a3c79f515c2b9731e32638543f0cce6e7}{operator\mbox{[}$\,$\mbox{]}}} (unsigned a\+\_\+i\+Idx) const
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \& \mbox{\hyperlink{classmu_1_1ParserErrorMsg_a3ffa52ec8676870b4af280ccd62ec329}{Instance}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A class that handles the error messages. 
+
+Definition at line 53 of file mu\+Parser\+Error.\+h.
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a3ffa52ec8676870b4af280ccd62ec329}\label{classmu_1_1ParserErrorMsg_a3ffa52ec8676870b4af280ccd62ec329}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!Instance@{Instance}}
+\index{Instance@{Instance}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{Instance()}{Instance()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classmu_1_1ParserErrorMsg}{Parser\+Error\+Msg}} \& mu\+::\+Parser\+Error\+Msg\+::\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line 40 of file mu\+Parser\+Error.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{41     \{}
+\DoxyCodeLine{42         \textcolor{keyword}{static} \textcolor{keyword}{const} ParserErrorMsg instance;}
+\DoxyCodeLine{43         \textcolor{keywordflow}{return} instance;}
+\DoxyCodeLine{44     \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classmu_1_1ParserErrorMsg_a3c79f515c2b9731e32638543f0cce6e7}\label{classmu_1_1ParserErrorMsg_a3c79f515c2b9731e32638543f0cce6e7}} 
+\index{mu::ParserErrorMsg@{mu::ParserErrorMsg}!operator\mbox{[}\mbox{]}@{operator[]}}
+\index{operator\mbox{[}\mbox{]}@{operator[]}!mu::ParserErrorMsg@{mu::ParserErrorMsg}}
+\doxysubsubsection{\texorpdfstring{operator[]()}{operator[]()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\+\_\+type}} mu\+::\+Parser\+Error\+Msg\+::operator\mbox{[}$\,$\mbox{]} (\begin{DoxyParamCaption}\item[{unsigned}]{a\+\_\+i\+Idx }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 47 of file mu\+Parser\+Error.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{48     \{}
+\DoxyCodeLine{49         \textcolor{keywordflow}{return} (a\_iIdx < m\_vErrMsg.size()) ? m\_vErrMsg[a\_iIdx] : \mbox{\hyperlink{namespacemu_ae9f8b44d9a97dd397180891e8390c3e9}{string\_type}}();}
+\DoxyCodeLine{50     \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParserError_8h}{mu\+Parser\+Error.\+h}}\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParserError_8cpp}{mu\+Parser\+Error.\+cpp}}\end{DoxyCompactItemize}

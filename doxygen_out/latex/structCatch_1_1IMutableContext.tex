@@ -1,0 +1,103 @@
+\hypertarget{structCatch_1_1IMutableContext}{}\doxysection{Catch\+::IMutable\+Context Struct Reference}
+\label{structCatch_1_1IMutableContext}\index{Catch::IMutableContext@{Catch::IMutableContext}}
+
+
+{\ttfamily \#include $<$catch.\+hpp$>$}
+
+
+
+Inheritance diagram for Catch\+::IMutable\+Context\+:
+% FIG 0
+
+
+Collaboration diagram for Catch\+::IMutable\+Context\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{structCatch_1_1IMutableContext_a93f32b2ab6d0fb83637059240be799ab}{$\sim$\+IMutable\+Context}} ()
+\item 
+virtual void \mbox{\hyperlink{structCatch_1_1IMutableContext_a4a80afd0525b7def21bee8d9b48f2d39}{set\+Result\+Capture}} (\mbox{\hyperlink{structCatch_1_1IResultCapture}{IResult\+Capture}} $\ast$result\+Capture)=0
+\item 
+virtual void \mbox{\hyperlink{structCatch_1_1IMutableContext_af2e53b1dea4527a2587cff266a730f6e}{set\+Runner}} (\mbox{\hyperlink{structCatch_1_1IRunner}{IRunner}} $\ast$runner)=0
+\item 
+virtual void \mbox{\hyperlink{structCatch_1_1IMutableContext_aa81ba080fce084e9482f20338bc88531}{set\+Config}} (\mbox{\hyperlink{namespaceCatch_afd20a5d4f9d2f4d525db81a7765367b0}{IConfig\+Ptr}} const \&config)=0
+\end{DoxyCompactItemize}
+\doxysubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structCatch_1_1IMutableContext}{IMutable\+Context}} \& \mbox{\hyperlink{structCatch_1_1IMutableContext_aea4b25692aaf4397cdf630716976f6b8}{get\+Current\+Mutable\+Context}} ()
+\item 
+void \mbox{\hyperlink{structCatch_1_1IMutableContext_ac07cdb7d744cc8f09672d924324b55fd}{clean\+Up\+Context}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 4360 of file catch.\+hpp.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structCatch_1_1IMutableContext_a93f32b2ab6d0fb83637059240be799ab}\label{structCatch_1_1IMutableContext_a93f32b2ab6d0fb83637059240be799ab}} 
+\index{Catch::IMutableContext@{Catch::IMutableContext}!````~IMutableContext@{$\sim$IMutableContext}}
+\index{````~IMutableContext@{$\sim$IMutableContext}!Catch::IMutableContext@{Catch::IMutableContext}}
+\doxysubsubsection{\texorpdfstring{$\sim$IMutableContext()}{~IMutableContext()}}
+{\footnotesize\ttfamily virtual Catch\+::\+IMutable\+Context\+::$\sim$\+IMutable\+Context (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structCatch_1_1IMutableContext_aa81ba080fce084e9482f20338bc88531}\label{structCatch_1_1IMutableContext_aa81ba080fce084e9482f20338bc88531}} 
+\index{Catch::IMutableContext@{Catch::IMutableContext}!setConfig@{setConfig}}
+\index{setConfig@{setConfig}!Catch::IMutableContext@{Catch::IMutableContext}}
+\doxysubsubsection{\texorpdfstring{setConfig()}{setConfig()}}
+{\footnotesize\ttfamily virtual void Catch\+::\+IMutable\+Context\+::set\+Config (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{namespaceCatch_afd20a5d4f9d2f4d525db81a7765367b0}{IConfig\+Ptr}} const \&}]{config }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+\mbox{\Hypertarget{structCatch_1_1IMutableContext_a4a80afd0525b7def21bee8d9b48f2d39}\label{structCatch_1_1IMutableContext_a4a80afd0525b7def21bee8d9b48f2d39}} 
+\index{Catch::IMutableContext@{Catch::IMutableContext}!setResultCapture@{setResultCapture}}
+\index{setResultCapture@{setResultCapture}!Catch::IMutableContext@{Catch::IMutableContext}}
+\doxysubsubsection{\texorpdfstring{setResultCapture()}{setResultCapture()}}
+{\footnotesize\ttfamily virtual void Catch\+::\+IMutable\+Context\+::set\+Result\+Capture (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structCatch_1_1IResultCapture}{IResult\+Capture}} $\ast$}]{result\+Capture }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+\mbox{\Hypertarget{structCatch_1_1IMutableContext_af2e53b1dea4527a2587cff266a730f6e}\label{structCatch_1_1IMutableContext_af2e53b1dea4527a2587cff266a730f6e}} 
+\index{Catch::IMutableContext@{Catch::IMutableContext}!setRunner@{setRunner}}
+\index{setRunner@{setRunner}!Catch::IMutableContext@{Catch::IMutableContext}}
+\doxysubsubsection{\texorpdfstring{setRunner()}{setRunner()}}
+{\footnotesize\ttfamily virtual void Catch\+::\+IMutable\+Context\+::set\+Runner (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structCatch_1_1IRunner}{IRunner}} $\ast$}]{runner }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+\doxysubsection{Friends And Related Function Documentation}
+\mbox{\Hypertarget{structCatch_1_1IMutableContext_ac07cdb7d744cc8f09672d924324b55fd}\label{structCatch_1_1IMutableContext_ac07cdb7d744cc8f09672d924324b55fd}} 
+\index{Catch::IMutableContext@{Catch::IMutableContext}!cleanUpContext@{cleanUpContext}}
+\index{cleanUpContext@{cleanUpContext}!Catch::IMutableContext@{Catch::IMutableContext}}
+\doxysubsubsection{\texorpdfstring{cleanUpContext}{cleanUpContext}}
+{\footnotesize\ttfamily void clean\+Up\+Context (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [friend]}}
+
+\mbox{\Hypertarget{structCatch_1_1IMutableContext_aea4b25692aaf4397cdf630716976f6b8}\label{structCatch_1_1IMutableContext_aea4b25692aaf4397cdf630716976f6b8}} 
+\index{Catch::IMutableContext@{Catch::IMutableContext}!getCurrentMutableContext@{getCurrentMutableContext}}
+\index{getCurrentMutableContext@{getCurrentMutableContext}!Catch::IMutableContext@{Catch::IMutableContext}}
+\doxysubsubsection{\texorpdfstring{getCurrentMutableContext}{getCurrentMutableContext}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structCatch_1_1IMutableContext}{IMutable\+Context}}\& get\+Current\+Mutable\+Context (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+Definition at line 4374 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4375     \{}
+\DoxyCodeLine{4376         \textcolor{keywordflow}{if}( !IMutableContext::currentContext )}
+\DoxyCodeLine{4377             IMutableContext::createContext();}
+\DoxyCodeLine{4378         \textcolor{comment}{// NOLINTNEXTLINE(clang-\/analyzer-\/core.uninitialized.UndefReturn)}}
+\DoxyCodeLine{4379         \textcolor{keywordflow}{return} *IMutableContext::currentContext;}
+\DoxyCodeLine{4380     \}}
+
+\end{DoxyCode}
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/tests/\mbox{\hyperlink{catch_8hpp}{catch.\+hpp}}\end{DoxyCompactItemize}

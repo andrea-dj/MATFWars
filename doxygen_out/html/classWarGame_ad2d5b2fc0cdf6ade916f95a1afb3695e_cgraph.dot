@@ -1,0 +1,18 @@
+digraph "WarGame::startWarGame"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="WarGame::startWarGame",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="Player::createJson",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classPlayer.html#a6c026781f7e37f51a115cfb97b0f9200",tooltip=" "];
+  Node1 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="WarGame::createObstacleJson\lArray",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classWarGame.html#a42f600335daaa8be4513a1da25f2bb32",tooltip=" "];
+  Node1 -> Node4 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="Player::flipX",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classPlayer.html#a0a923e56d80fb307e50149532490dcf0",tooltip=" "];
+  Node1 -> Node5 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="Client::name",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classClient.html#afc0a297740f0901c455354d24f186dcb",tooltip=" "];
+  Node1 -> Node6 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="Client::sendData",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classClient.html#afb437a9341f10d6f8199f0c413ef7508",tooltip=" "];
+}

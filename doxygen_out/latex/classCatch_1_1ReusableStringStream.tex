@@ -1,0 +1,101 @@
+\hypertarget{classCatch_1_1ReusableStringStream}{}\doxysection{Catch\+::Reusable\+String\+Stream Class Reference}
+\label{classCatch_1_1ReusableStringStream}\index{Catch::ReusableStringStream@{Catch::ReusableStringStream}}
+
+
+{\ttfamily \#include $<$catch.\+hpp$>$}
+
+
+
+Inheritance diagram for Catch\+::Reusable\+String\+Stream\+:
+% FIG 0
+
+
+Collaboration diagram for Catch\+::Reusable\+String\+Stream\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCatch_1_1ReusableStringStream_a9b3f8c52b0d2d63ffd825297a9c09781}{Reusable\+String\+Stream}} ()
+\item 
+\mbox{\hyperlink{classCatch_1_1ReusableStringStream_aba9384e258a4db3178447b6a58414712}{$\sim$\+Reusable\+String\+Stream}} ()
+\item 
+auto \mbox{\hyperlink{classCatch_1_1ReusableStringStream_a0e9ecf260b2a5d35f4886ef0d51f6270}{str}} () const -\/$>$ std\+::string
+\item 
+{\footnotesize template$<$typename T $>$ }\\auto \mbox{\hyperlink{classCatch_1_1ReusableStringStream_af95f72024c082db70e5e50782e28e4f6}{operator$<$$<$}} (T const \&value) -\/$>$ \mbox{\hyperlink{classCatch_1_1ReusableStringStream}{Reusable\+String\+Stream}} \&
+\item 
+auto \mbox{\hyperlink{classCatch_1_1ReusableStringStream_a6881808c60a080d4e24a0b81c94cbf67}{get}} () -\/$>$ std\+::ostream \&
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 1438 of file catch.\+hpp.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCatch_1_1ReusableStringStream_a9b3f8c52b0d2d63ffd825297a9c09781}\label{classCatch_1_1ReusableStringStream_a9b3f8c52b0d2d63ffd825297a9c09781}} 
+\index{Catch::ReusableStringStream@{Catch::ReusableStringStream}!ReusableStringStream@{ReusableStringStream}}
+\index{ReusableStringStream@{ReusableStringStream}!Catch::ReusableStringStream@{Catch::ReusableStringStream}}
+\doxysubsubsection{\texorpdfstring{ReusableStringStream()}{ReusableStringStream()}}
+{\footnotesize\ttfamily Catch\+::\+Reusable\+String\+Stream\+::\+Reusable\+String\+Stream (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classCatch_1_1ReusableStringStream_aba9384e258a4db3178447b6a58414712}\label{classCatch_1_1ReusableStringStream_aba9384e258a4db3178447b6a58414712}} 
+\index{Catch::ReusableStringStream@{Catch::ReusableStringStream}!````~ReusableStringStream@{$\sim$ReusableStringStream}}
+\index{````~ReusableStringStream@{$\sim$ReusableStringStream}!Catch::ReusableStringStream@{Catch::ReusableStringStream}}
+\doxysubsubsection{\texorpdfstring{$\sim$ReusableStringStream()}{~ReusableStringStream()}}
+{\footnotesize\ttfamily Catch\+::\+Reusable\+String\+Stream\+::$\sim$\+Reusable\+String\+Stream (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCatch_1_1ReusableStringStream_a6881808c60a080d4e24a0b81c94cbf67}\label{classCatch_1_1ReusableStringStream_a6881808c60a080d4e24a0b81c94cbf67}} 
+\index{Catch::ReusableStringStream@{Catch::ReusableStringStream}!get@{get}}
+\index{get@{get}!Catch::ReusableStringStream@{Catch::ReusableStringStream}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily auto Catch\+::\+Reusable\+String\+Stream\+::get (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) -\/$>$ std\+::ostream\& \hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 1452 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1452 \{ \textcolor{keywordflow}{return} *m\_oss; \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCatch_1_1ReusableStringStream_af95f72024c082db70e5e50782e28e4f6}\label{classCatch_1_1ReusableStringStream_af95f72024c082db70e5e50782e28e4f6}} 
+\index{Catch::ReusableStringStream@{Catch::ReusableStringStream}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!Catch::ReusableStringStream@{Catch::ReusableStringStream}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$()}{operator<<()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+auto Catch\+::\+Reusable\+String\+Stream\+::operator$<$$<$ (\begin{DoxyParamCaption}\item[{T const \&}]{value }\end{DoxyParamCaption}) -\/$>$ \mbox{\hyperlink{classCatch_1_1ReusableStringStream}{Reusable\+String\+Stream}}\& \hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 1448 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1448                                                                      \{}
+\DoxyCodeLine{1449             *m\_oss << \mbox{\hyperlink{namespaceCatch_1_1Generators_a3c4989dd0dca44455f55484cedaa18da}{value}};}
+\DoxyCodeLine{1450             \textcolor{keywordflow}{return} *\textcolor{keyword}{this};}
+\DoxyCodeLine{1451         \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classCatch_1_1ReusableStringStream_a0e9ecf260b2a5d35f4886ef0d51f6270}\label{classCatch_1_1ReusableStringStream_a0e9ecf260b2a5d35f4886ef0d51f6270}} 
+\index{Catch::ReusableStringStream@{Catch::ReusableStringStream}!str@{str}}
+\index{str@{str}!Catch::ReusableStringStream@{Catch::ReusableStringStream}}
+\doxysubsubsection{\texorpdfstring{str()}{str()}}
+{\footnotesize\ttfamily auto Catch\+::\+Reusable\+String\+Stream\+::str (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const -\/$>$  std\+::string}
+
+Here is the caller graph for this function\+:
+% FIG 3
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/tests/\mbox{\hyperlink{catch_8hpp}{catch.\+hpp}}\end{DoxyCompactItemize}

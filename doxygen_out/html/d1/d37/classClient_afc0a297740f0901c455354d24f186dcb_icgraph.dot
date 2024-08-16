@@ -1,0 +1,21 @@
+digraph "Client::name"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Client::name",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="WarGame::clientReceivedMessage",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#ad271ad1f7b8810d5e1f71ed5a9e999a1",tooltip=" "];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="WarGame::WarGame",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#ad7d4ae78587443d2328a5b0a1983b203",tooltip=" "];
+  Node1 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="WarGame::inputTaken",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#aba4011e8172149614fd379a6d5920660",tooltip=" "];
+  Node4 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node1 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="WarGame::sendMessage",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#a028036cdcb27e5735e6e0aeff746458c",tooltip=" "];
+  Node5 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node1 -> Node6 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="WarGame::startWarGame",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#ad2d5b2fc0cdf6ade916f95a1afb3695e",tooltip=" "];
+  Node6 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+}

@@ -1,0 +1,174 @@
+\hypertarget{classmu_1_1ParserInt_1_1change__dec__sep}{}\doxysection{mu\+::Parser\+Int\+::change\+\_\+dec\+\_\+sep$<$ TChar $>$ Class Template Reference}
+\label{classmu_1_1ParserInt_1_1change__dec__sep}\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+
+
+A facet class used to change decimal and thousands separator.  
+
+
+
+
+Inheritance diagram for mu\+::Parser\+Int\+::change\+\_\+dec\+\_\+sep$<$ TChar $>$\+:
+% FIG 0
+
+
+Collaboration diagram for mu\+::Parser\+Int\+::change\+\_\+dec\+\_\+sep$<$ TChar $>$\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_aba32307ed03540cc8e60a0ca898b703a}{change\+\_\+dec\+\_\+sep}} (\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} c\+Dec\+Sep, \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} c\+Thousands\+Sep=0, int n\+Group=3)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a171b7ae9a6ca8cb8a440f320d1c40fb3}{do\+\_\+decimal\+\_\+point}} () const
+\item 
+virtual \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a977c64f1be54cfc15b363679db3aea2a}{do\+\_\+thousands\+\_\+sep}} () const
+\item 
+virtual std\+::string \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_adbe28cb26125b60eb44be6168cc973db}{do\+\_\+grouping}} () const
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a5fcf0deee361387a9063cb409fa34cf7}{m\+\_\+n\+Group}}
+\item 
+\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a556a6a2aee999a72bd0ceb0bec9fdafd}{m\+\_\+c\+Dec\+Point}}
+\item 
+\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_aaa87259da3b11495c234c74d8c97c997}{m\+\_\+c\+Thousands\+Sep}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$class TChar$>$\newline
+class mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep$<$ TChar $>$}
+
+A facet class used to change decimal and thousands separator. 
+
+Definition at line 91 of file mu\+Parser\+Int.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_aba32307ed03540cc8e60a0ca898b703a}\label{classmu_1_1ParserInt_1_1change__dec__sep_aba32307ed03540cc8e60a0ca898b703a}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!change\_dec\_sep@{change\_dec\_sep}}
+\index{change\_dec\_sep@{change\_dec\_sep}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{change\_dec\_sep()}{change\_dec\_sep()}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+\mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::\mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{change\+\_\+dec\+\_\+sep}} (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}}}]{c\+Dec\+Sep,  }\item[{\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}}}]{c\+Thousands\+Sep = {\ttfamily 0},  }\item[{int}]{n\+Group = {\ttfamily 3} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Definition at line 95 of file mu\+Parser\+Int.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{96                 :std::numpunct<TChar>()}
+\DoxyCodeLine{97                 , \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a556a6a2aee999a72bd0ceb0bec9fdafd}{m\_cDecPoint}}(cDecSep)}
+\DoxyCodeLine{98                 , \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_aaa87259da3b11495c234c74d8c97c997}{m\_cThousandsSep}}(cThousandsSep)}
+\DoxyCodeLine{99                 , \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a5fcf0deee361387a9063cb409fa34cf7}{m\_nGroup}}(nGroup)}
+\DoxyCodeLine{100             \{\}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_a171b7ae9a6ca8cb8a440f320d1c40fb3}\label{classmu_1_1ParserInt_1_1change__dec__sep_a171b7ae9a6ca8cb8a440f320d1c40fb3}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!do\_decimal\_point@{do\_decimal\_point}}
+\index{do\_decimal\_point@{do\_decimal\_point}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{do\_decimal\_point()}{do\_decimal\_point()}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+virtual \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::do\+\_\+decimal\+\_\+point (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [protected]}, {\ttfamily [virtual]}}
+
+
+
+Definition at line 104 of file mu\+Parser\+Int.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{105             \{}
+\DoxyCodeLine{106                 \textcolor{keywordflow}{return} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a556a6a2aee999a72bd0ceb0bec9fdafd}{m\_cDecPoint}};}
+\DoxyCodeLine{107             \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_adbe28cb26125b60eb44be6168cc973db}\label{classmu_1_1ParserInt_1_1change__dec__sep_adbe28cb26125b60eb44be6168cc973db}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!do\_grouping@{do\_grouping}}
+\index{do\_grouping@{do\_grouping}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{do\_grouping()}{do\_grouping()}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+virtual std\+::string \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::do\+\_\+grouping (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [protected]}, {\ttfamily [virtual]}}
+
+
+
+Definition at line 114 of file mu\+Parser\+Int.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{115             \{}
+\DoxyCodeLine{116                 \textcolor{comment}{// fix for issue 4: https://code.google.com/p/muparser/issues/detail?id=4}}
+\DoxyCodeLine{117                 \textcolor{comment}{// courtesy of Jens Bartsch}}
+\DoxyCodeLine{118                 \textcolor{comment}{// original code:}}
+\DoxyCodeLine{119                 \textcolor{comment}{//        return std::string(1, (char)m\_nGroup); }}
+\DoxyCodeLine{120                 \textcolor{comment}{// new code:}}
+\DoxyCodeLine{121                 \textcolor{keywordflow}{return} std::string(1, (\textcolor{keywordtype}{char})(\mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_aaa87259da3b11495c234c74d8c97c997}{m\_cThousandsSep}} > 0 ? \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_a5fcf0deee361387a9063cb409fa34cf7}{m\_nGroup}} : CHAR\_MAX));}
+\DoxyCodeLine{122             \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_a977c64f1be54cfc15b363679db3aea2a}\label{classmu_1_1ParserInt_1_1change__dec__sep_a977c64f1be54cfc15b363679db3aea2a}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!do\_thousands\_sep@{do\_thousands\_sep}}
+\index{do\_thousands\_sep@{do\_thousands\_sep}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{do\_thousands\_sep()}{do\_thousands\_sep()}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+virtual \mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::do\+\_\+thousands\+\_\+sep (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [protected]}, {\ttfamily [virtual]}}
+
+
+
+Definition at line 109 of file mu\+Parser\+Int.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{110             \{}
+\DoxyCodeLine{111                 \textcolor{keywordflow}{return} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep_aaa87259da3b11495c234c74d8c97c997}{m\_cThousandsSep}};}
+\DoxyCodeLine{112             \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_a556a6a2aee999a72bd0ceb0bec9fdafd}\label{classmu_1_1ParserInt_1_1change__dec__sep_a556a6a2aee999a72bd0ceb0bec9fdafd}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!m\_cDecPoint@{m\_cDecPoint}}
+\index{m\_cDecPoint@{m\_cDecPoint}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{m\_cDecPoint}{m\_cDecPoint}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::m\+\_\+c\+Dec\+Point\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 127 of file mu\+Parser\+Int.\+h.
+
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_aaa87259da3b11495c234c74d8c97c997}\label{classmu_1_1ParserInt_1_1change__dec__sep_aaa87259da3b11495c234c74d8c97c997}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!m\_cThousandsSep@{m\_cThousandsSep}}
+\index{m\_cThousandsSep@{m\_cThousandsSep}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{m\_cThousandsSep}{m\_cThousandsSep}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+\mbox{\hyperlink{namespacemu_a81cc89a81a8872430ab1799b5848c5ca}{char\+\_\+type}} \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::m\+\_\+c\+Thousands\+Sep\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 128 of file mu\+Parser\+Int.\+h.
+
+\mbox{\Hypertarget{classmu_1_1ParserInt_1_1change__dec__sep_a5fcf0deee361387a9063cb409fa34cf7}\label{classmu_1_1ParserInt_1_1change__dec__sep_a5fcf0deee361387a9063cb409fa34cf7}} 
+\index{mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}!m\_nGroup@{m\_nGroup}}
+\index{m\_nGroup@{m\_nGroup}!mu::ParserInt::change\_dec\_sep$<$ TChar $>$@{mu::ParserInt::change\_dec\_sep$<$ TChar $>$}}
+\doxysubsubsection{\texorpdfstring{m\_nGroup}{m\_nGroup}}
+{\footnotesize\ttfamily template$<$class TChar $>$ \\
+int \mbox{\hyperlink{classmu_1_1ParserInt_1_1change__dec__sep}{mu\+::\+Parser\+Int\+::change\+\_\+dec\+\_\+sep}}$<$ TChar $>$\+::m\+\_\+n\+Group\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 126 of file mu\+Parser\+Int.\+h.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/lib/muparser/\mbox{\hyperlink{muParserInt_8h}{mu\+Parser\+Int.\+h}}\end{DoxyCompactItemize}

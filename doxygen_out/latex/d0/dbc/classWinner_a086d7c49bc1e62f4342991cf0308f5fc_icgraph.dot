@@ -1,0 +1,15 @@
+digraph "Winner::setWinnerName"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Winner::setWinnerName",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="WarGame::clientReceivedMessage",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#ad271ad1f7b8810d5e1f71ed5a9e999a1",tooltip=" "];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="WarGame::WarGame",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#ad7d4ae78587443d2328a5b0a1983b203",tooltip=" "];
+  Node1 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="WarGame::fireFunction",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d4/d7a/classWarGame.html#ac5077fa293b57150db01121d3fb73328",tooltip=" "];
+  Node4 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+}

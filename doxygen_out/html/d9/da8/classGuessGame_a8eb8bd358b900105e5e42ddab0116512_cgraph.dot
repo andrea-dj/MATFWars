@@ -1,0 +1,16 @@
+digraph "GuessGame::resultWindow"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="GuessGame::resultWindow",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="Result::evaluateForLeaderboard",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d8/dce/classResult.html#a23319b26714e7324829ae356664accd9",tooltip=" "];
+  Node2 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="Result::loadLeaderboardMembers",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d8/dce/classResult.html#a7c034ea64d8a2bf3000ff61ce2dcaa72",tooltip=" "];
+  Node3 -> Node4 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="Catch::cerr",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d8/d39/namespaceCatch.html#a4e5b5dc07abdfa30de33593dfab71f43",tooltip=" "];
+  Node1 -> Node5 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="Timer::stopCount",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$dc/dea/classTimer.html#ae3c80a301051cec0622cf0d29b083f6b",tooltip=" "];
+}

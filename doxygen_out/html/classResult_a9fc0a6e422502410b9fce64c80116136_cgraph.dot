@@ -1,0 +1,12 @@
+digraph "Result::Result"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="Result::Result",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="Ui_Result::setupUi",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classUi__Result.html#ad00feffc410d6533c9d84e13d32a9316",tooltip=" "];
+  Node2 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="Ui_Result::retranslateUi",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classUi__Result.html#af2b44833826a8ff9aaa8fd8732d7e75e",tooltip=" "];
+}

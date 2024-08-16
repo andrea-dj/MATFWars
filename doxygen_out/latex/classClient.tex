@@ -1,0 +1,570 @@
+\hypertarget{classClient}{}\doxysection{Client Class Reference}
+\label{classClient}\index{Client@{Client}}
+
+
+{\ttfamily \#include $<$Client.\+h$>$}
+
+
+
+Inheritance diagram for Client\+:
+% FIG 0
+
+
+Collaboration diagram for Client\+:
+% FIG 1
+\doxysubsection*{Public Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classClient_a450bc799e79d4a2ef239341b323d38a2}{close\+Connection}} ()
+\item 
+void \mbox{\hyperlink{classClient_acf26113c633bc1c15bd4f3448fb266d9}{connect2host}} ()
+\item 
+void \mbox{\hyperlink{classClient_ad31ab7d778ab576ef64e8717c82a1a34}{received\+Something}} (QString msg)
+\item 
+void \mbox{\hyperlink{classClient_abf47fc4e57da6487f234054b28f3e3da}{got\+Error}} (QAbstract\+Socket\+::\+Socket\+Error err)
+\item 
+void \mbox{\hyperlink{classClient_afb437a9341f10d6f8199f0c413ef7508}{send\+Data}} (QString msg)
+\item 
+void \mbox{\hyperlink{classClient_ac413c89418e4c17ebe1fc0beecd336ca}{connect\+Clicked}} ()
+\item 
+void \mbox{\hyperlink{classClient_aaed0eda15c666a4cbedaaa7816ccef92}{disconnect\+Clicked}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classClient_ace428ff402e794b9f59b06d53eb77688}{some\+Error}} (QString err)
+\item 
+void \mbox{\hyperlink{classClient_aee21f7d1ab6ac5d04725ebd039e01387}{some\+Message}} (QString msg)
+\item 
+void \mbox{\hyperlink{classClient_acacebaf193c9cdf3633c4bc49fb8a2a2}{has\+Read\+Some}} (QString msg)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classClient_a4250638fb32890ca55fe9b0540f4843b}{Client}} (QObject $\ast$parent, const QString host\+Address, quint16 port\+Number)
+\item 
+\mbox{\hyperlink{classClient_a840e519ca781888cbd54181572ebe3a7}{$\sim$\+Client}} ()
+\item 
+bool \mbox{\hyperlink{classClient_aea448e755f8b70b7ae799c77cdc89f4a}{get\+Status}} ()
+\item 
+QString \mbox{\hyperlink{classClient_a5d4c39802358bba9a9e7d107d8a55ec4}{host}} () const
+\item 
+void \mbox{\hyperlink{classClient_aab163f9cca1a5449d2b97ac57bc7fe84}{set\+Host}} (const QString \&new\+Host)
+\item 
+quint16 \mbox{\hyperlink{classClient_ac1e2753f0f8deb46b6beb9514fea57da}{port}} () const
+\item 
+void \mbox{\hyperlink{classClient_acaf82e64f2501e417ffb558f316f0ec5}{set\+Port}} (quint16 new\+Port)
+\item 
+QString \mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}} () const
+\item 
+void \mbox{\hyperlink{classClient_a95afc80712f3f691bedc7516ed88112e}{set\+Name}} (const QString \&new\+Name)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+QTcp\+Socket $\ast$ \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\+\_\+socket}} = nullptr
+\item 
+bool \mbox{\hyperlink{classClient_ac410f604f9e88b031c390ff782b7eb2c}{in\+Game}} = true
+\end{DoxyCompactItemize}
+\doxysubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classClient_a77e8b142ff8ee209bc04b7ed84a48779}{current\+Status}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 10 of file Client.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classClient_a4250638fb32890ca55fe9b0540f4843b}\label{classClient_a4250638fb32890ca55fe9b0540f4843b}} 
+\index{Client@{Client}!Client@{Client}}
+\index{Client@{Client}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{Client()}{Client()}}
+{\footnotesize\ttfamily Client\+::\+Client (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{parent,  }\item[{const QString}]{host\+Address,  }\item[{quint16}]{port\+Number }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 4 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4                                                                              : m\_NextBlockSize(0)\{}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{6     \textcolor{comment}{//m\_status = false;}}
+\DoxyCodeLine{7     \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}} = \textcolor{keyword}{new} QTcpSocket();}
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9     m\_host = hostAddress;}
+\DoxyCodeLine{10     m\_port = portNumber;}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12     m\_timeoutTimer = \textcolor{keyword}{new} QTimer();}
+\DoxyCodeLine{13     m\_timeoutTimer-\/>setSingleShot(\textcolor{keyword}{true});}
+\DoxyCodeLine{14 }
+\DoxyCodeLine{15     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classClient_acacebaf193c9cdf3633c4bc49fb8a2a2}{Client::hasReadSome}}, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classClient_ad31ab7d778ab576ef64e8717c82a1a34}{Client::receivedSomething}});}
+\DoxyCodeLine{16 }
+\DoxyCodeLine{17     connect(\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}, \&QTcpSocket::errorOccurred, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classClient_abf47fc4e57da6487f234054b28f3e3da}{Client::gotError}});}
+\DoxyCodeLine{18 }
+\DoxyCodeLine{19     connect(m\_timeoutTimer, \&QTimer::timeout, \textcolor{keyword}{this}, \&Client::connectionTimeout);}
+\DoxyCodeLine{20 }
+\DoxyCodeLine{21     connect(\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}, \&QTcpSocket::disconnected, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classClient_a450bc799e79d4a2ef239341b323d38a2}{Client::closeConnection}});}
+\DoxyCodeLine{22 }
+\DoxyCodeLine{23 }
+\DoxyCodeLine{24 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classClient_a840e519ca781888cbd54181572ebe3a7}\label{classClient_a840e519ca781888cbd54181572ebe3a7}} 
+\index{Client@{Client}!````~Client@{$\sim$Client}}
+\index{````~Client@{$\sim$Client}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{$\sim$Client()}{~Client()}}
+{\footnotesize\ttfamily Client\+::$\sim$\+Client (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 26 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{27 \{}
+\DoxyCodeLine{28     \textcolor{keyword}{delete} \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}};}
+\DoxyCodeLine{29     \textcolor{keyword}{delete} m\_timeoutTimer;}
+\DoxyCodeLine{30 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classClient_a450bc799e79d4a2ef239341b323d38a2}\label{classClient_a450bc799e79d4a2ef239341b323d38a2}} 
+\index{Client@{Client}!closeConnection@{closeConnection}}
+\index{closeConnection@{closeConnection}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{closeConnection}{closeConnection}}
+{\footnotesize\ttfamily void Client\+::close\+Connection (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 40 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{41 \{}
+\DoxyCodeLine{42 }
+\DoxyCodeLine{43     m\_timeoutTimer-\/>stop();}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{45     \textcolor{comment}{//qDebug() << tcpSocket-\/>state();}}
+\DoxyCodeLine{46     disconnect(\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}, \&QTcpSocket::connected, 0, 0);}
+\DoxyCodeLine{47     disconnect(\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}, \&QTcpSocket::readyRead, 0, 0);}
+\DoxyCodeLine{48 }
+\DoxyCodeLine{49     \textcolor{keywordtype}{bool} shouldEmit = \textcolor{keyword}{false};}
+\DoxyCodeLine{50     \textcolor{keywordflow}{switch} (\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}-\/>state())}
+\DoxyCodeLine{51     \{}
+\DoxyCodeLine{52     \textcolor{keywordflow}{case} 0:}
+\DoxyCodeLine{53         \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}-\/>disconnectFromHost();}
+\DoxyCodeLine{54         shouldEmit = \textcolor{keyword}{true};}
+\DoxyCodeLine{55         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{56     \textcolor{keywordflow}{case} 2:}
+\DoxyCodeLine{57         \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}-\/>abort();}
+\DoxyCodeLine{58         shouldEmit = \textcolor{keyword}{true};}
+\DoxyCodeLine{59         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{60     \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{61         \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}-\/>abort();}
+\DoxyCodeLine{62     \}}
+\DoxyCodeLine{63 }
+\DoxyCodeLine{64     \textcolor{keywordflow}{if} (shouldEmit)}
+\DoxyCodeLine{65     \{}
+\DoxyCodeLine{66         m\_status = \textcolor{keyword}{false};}
+\DoxyCodeLine{67 }
+\DoxyCodeLine{68     \}}
+\DoxyCodeLine{69 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classClient_acf26113c633bc1c15bd4f3448fb266d9}\label{classClient_acf26113c633bc1c15bd4f3448fb266d9}} 
+\index{Client@{Client}!connect2host@{connect2host}}
+\index{connect2host@{connect2host}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{connect2host}{connect2host}}
+{\footnotesize\ttfamily void Client\+::connect2host (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 71 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{72 \{}
+\DoxyCodeLine{73 }
+\DoxyCodeLine{74     m\_timeoutTimer-\/>start(3000);}
+\DoxyCodeLine{75 }
+\DoxyCodeLine{76     \mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}-\/>connectToHost(m\_host, m\_port);}
+\DoxyCodeLine{77     connect(\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}, \&QTcpSocket::connected, \textcolor{keyword}{this}, \&Client::connected);}
+\DoxyCodeLine{78     connect(\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}, \&QTcpSocket::readyRead, \textcolor{keyword}{this}, \&Client::readyRead);}
+\DoxyCodeLine{79 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 4
+\mbox{\Hypertarget{classClient_ac413c89418e4c17ebe1fc0beecd336ca}\label{classClient_ac413c89418e4c17ebe1fc0beecd336ca}} 
+\index{Client@{Client}!connectClicked@{connectClicked}}
+\index{connectClicked@{connectClicked}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{connectClicked}{connectClicked}}
+{\footnotesize\ttfamily void Client\+::connect\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 130 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{131 \{}
+\DoxyCodeLine{132 }
+\DoxyCodeLine{133 }
+\DoxyCodeLine{134     this-\/>\mbox{\hyperlink{classClient_acf26113c633bc1c15bd4f3448fb266d9}{connect2host}}();}
+\DoxyCodeLine{135 }
+\DoxyCodeLine{136 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classClient_aaed0eda15c666a4cbedaaa7816ccef92}\label{classClient_aaed0eda15c666a4cbedaaa7816ccef92}} 
+\index{Client@{Client}!disconnectClicked@{disconnectClicked}}
+\index{disconnectClicked@{disconnectClicked}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{disconnectClicked}{disconnectClicked}}
+{\footnotesize\ttfamily void Client\+::disconnect\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 138 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{139 \{}
+\DoxyCodeLine{140 }
+\DoxyCodeLine{141     this-\/>\mbox{\hyperlink{classClient_a450bc799e79d4a2ef239341b323d38a2}{closeConnection}}();}
+\DoxyCodeLine{142 }
+\DoxyCodeLine{143 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classClient_aea448e755f8b70b7ae799c77cdc89f4a}\label{classClient_aea448e755f8b70b7ae799c77cdc89f4a}} 
+\index{Client@{Client}!getStatus@{getStatus}}
+\index{getStatus@{getStatus}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{getStatus()}{getStatus()}}
+{\footnotesize\ttfamily bool Client\+::get\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 33 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{34 \{}
+\DoxyCodeLine{35 }
+\DoxyCodeLine{36     \textcolor{keywordflow}{return} m\_status;}
+\DoxyCodeLine{37 }
+\DoxyCodeLine{38 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classClient_abf47fc4e57da6487f234054b28f3e3da}\label{classClient_abf47fc4e57da6487f234054b28f3e3da}} 
+\index{Client@{Client}!gotError@{gotError}}
+\index{gotError@{gotError}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{gotError}{gotError}}
+{\footnotesize\ttfamily void Client\+::got\+Error (\begin{DoxyParamCaption}\item[{QAbstract\+Socket\+::\+Socket\+Error}]{err }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 88 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{89 \{}
+\DoxyCodeLine{90 }
+\DoxyCodeLine{91     \textcolor{comment}{//qDebug() << "{}got error"{};}}
+\DoxyCodeLine{92     QString strError = \textcolor{stringliteral}{"{}unknown"{}};}
+\DoxyCodeLine{93     \textcolor{keywordflow}{switch} (err)}
+\DoxyCodeLine{94     \{}
+\DoxyCodeLine{95     \textcolor{keywordflow}{case} 0:}
+\DoxyCodeLine{96         strError = \textcolor{stringliteral}{"{}Connection was refused"{}};}
+\DoxyCodeLine{97         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{98     \textcolor{keywordflow}{case} 1:}
+\DoxyCodeLine{99         strError = \textcolor{stringliteral}{"{}Remote host closed the connection"{}};}
+\DoxyCodeLine{100         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{101     \textcolor{keywordflow}{case} 2:}
+\DoxyCodeLine{102         strError = \textcolor{stringliteral}{"{}Host address was not found"{}};}
+\DoxyCodeLine{103         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{104     \textcolor{keywordflow}{case} 5:}
+\DoxyCodeLine{105         strError = \textcolor{stringliteral}{"{}Connection timed out"{}};}
+\DoxyCodeLine{106         \textcolor{keywordflow}{break};}
+\DoxyCodeLine{107     \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{108         strError = \textcolor{stringliteral}{"{}Unknown error"{}};}
+\DoxyCodeLine{109     \}}
+\DoxyCodeLine{110 }
+\DoxyCodeLine{111     \mbox{\hyperlink{classClient_ac410f604f9e88b031c390ff782b7eb2c}{inGame}} = \textcolor{keyword}{false};}
+\DoxyCodeLine{112     emit \mbox{\hyperlink{classClient_ace428ff402e794b9f59b06d53eb77688}{someError}}(strError);}
+\DoxyCodeLine{113 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 8
+\mbox{\Hypertarget{classClient_acacebaf193c9cdf3633c4bc49fb8a2a2}\label{classClient_acacebaf193c9cdf3633c4bc49fb8a2a2}} 
+\index{Client@{Client}!hasReadSome@{hasReadSome}}
+\index{hasReadSome@{hasReadSome}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{hasReadSome}{hasReadSome}}
+{\footnotesize\ttfamily void Client\+::has\+Read\+Some (\begin{DoxyParamCaption}\item[{QString}]{msg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 351 of file moc\+\_\+\+Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{352 \{}
+\DoxyCodeLine{353     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{354     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 2, \_a);}
+\DoxyCodeLine{355 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 9
+\mbox{\Hypertarget{classClient_a5d4c39802358bba9a9e7d107d8a55ec4}\label{classClient_a5d4c39802358bba9a9e7d107d8a55ec4}} 
+\index{Client@{Client}!host@{host}}
+\index{host@{host}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{host()}{host()}}
+{\footnotesize\ttfamily QString Client\+::host (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 200 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{201 \{}
+\DoxyCodeLine{202     \textcolor{keywordflow}{return} m\_host;}
+\DoxyCodeLine{203 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classClient_afc0a297740f0901c455354d24f186dcb}\label{classClient_afc0a297740f0901c455354d24f186dcb}} 
+\index{Client@{Client}!name@{name}}
+\index{name@{name}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{name()}{name()}}
+{\footnotesize\ttfamily QString Client\+::name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 190 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{191 \{}
+\DoxyCodeLine{192     \textcolor{keywordflow}{return} m\_name;}
+\DoxyCodeLine{193 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 10
+\mbox{\Hypertarget{classClient_ac1e2753f0f8deb46b6beb9514fea57da}\label{classClient_ac1e2753f0f8deb46b6beb9514fea57da}} 
+\index{Client@{Client}!port@{port}}
+\index{port@{port}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{port()}{port()}}
+{\footnotesize\ttfamily quint16 Client\+::port (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line 210 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{211 \{}
+\DoxyCodeLine{212     \textcolor{keywordflow}{return} m\_port;}
+\DoxyCodeLine{213 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classClient_ad31ab7d778ab576ef64e8717c82a1a34}\label{classClient_ad31ab7d778ab576ef64e8717c82a1a34}} 
+\index{Client@{Client}!receivedSomething@{receivedSomething}}
+\index{receivedSomething@{receivedSomething}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{receivedSomething}{receivedSomething}}
+{\footnotesize\ttfamily void Client\+::received\+Something (\begin{DoxyParamCaption}\item[{QString}]{msg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 82 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{83 \{}
+\DoxyCodeLine{84     emit \mbox{\hyperlink{classClient_aee21f7d1ab6ac5d04725ebd039e01387}{someMessage}}(msg);}
+\DoxyCodeLine{85 }
+\DoxyCodeLine{86 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 11
+\mbox{\Hypertarget{classClient_afb437a9341f10d6f8199f0c413ef7508}\label{classClient_afb437a9341f10d6f8199f0c413ef7508}} 
+\index{Client@{Client}!sendData@{sendData}}
+\index{sendData@{sendData}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{sendData}{sendData}}
+{\footnotesize\ttfamily void Client\+::send\+Data (\begin{DoxyParamCaption}\item[{QString}]{msg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+Definition at line 115 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{116 \{}
+\DoxyCodeLine{117 }
+\DoxyCodeLine{118     QByteArray arrBlock;}
+\DoxyCodeLine{119     QDataStream out(\&arrBlock, QIODevice::WriteOnly);}
+\DoxyCodeLine{120     \textcolor{comment}{//out.setVersion(QDataStream::Qt\_5\_10);}}
+\DoxyCodeLine{121     out << quint16(0) << msg;}
+\DoxyCodeLine{122 }
+\DoxyCodeLine{123     out.device()-\/>seek(0);}
+\DoxyCodeLine{124     out << quint16(arrBlock.size() -\/ \textcolor{keyword}{sizeof}(quint16));}
+\DoxyCodeLine{125 }
+\DoxyCodeLine{126     this-\/>\mbox{\hyperlink{classClient_a87cd45a74519455ef95406ff82d05aeb}{m\_socket}}-\/>write(arrBlock);}
+\DoxyCodeLine{127 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 12
+\mbox{\Hypertarget{classClient_aab163f9cca1a5449d2b97ac57bc7fe84}\label{classClient_aab163f9cca1a5449d2b97ac57bc7fe84}} 
+\index{Client@{Client}!setHost@{setHost}}
+\index{setHost@{setHost}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{setHost()}{setHost()}}
+{\footnotesize\ttfamily void Client\+::set\+Host (\begin{DoxyParamCaption}\item[{const QString \&}]{new\+Host }\end{DoxyParamCaption})}
+
+
+
+Definition at line 205 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{206 \{}
+\DoxyCodeLine{207     m\_host = newHost;}
+\DoxyCodeLine{208 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classClient_a95afc80712f3f691bedc7516ed88112e}\label{classClient_a95afc80712f3f691bedc7516ed88112e}} 
+\index{Client@{Client}!setName@{setName}}
+\index{setName@{setName}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{setName()}{setName()}}
+{\footnotesize\ttfamily void Client\+::set\+Name (\begin{DoxyParamCaption}\item[{const QString \&}]{new\+Name }\end{DoxyParamCaption})}
+
+
+
+Definition at line 195 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{196 \{}
+\DoxyCodeLine{197     m\_name = newName;}
+\DoxyCodeLine{198 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classClient_acaf82e64f2501e417ffb558f316f0ec5}\label{classClient_acaf82e64f2501e417ffb558f316f0ec5}} 
+\index{Client@{Client}!setPort@{setPort}}
+\index{setPort@{setPort}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{setPort()}{setPort()}}
+{\footnotesize\ttfamily void Client\+::set\+Port (\begin{DoxyParamCaption}\item[{quint16}]{new\+Port }\end{DoxyParamCaption})}
+
+
+
+Definition at line 215 of file Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{216 \{}
+\DoxyCodeLine{217     m\_port = newPort;}
+\DoxyCodeLine{218 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classClient_ace428ff402e794b9f59b06d53eb77688}\label{classClient_ace428ff402e794b9f59b06d53eb77688}} 
+\index{Client@{Client}!someError@{someError}}
+\index{someError@{someError}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{someError}{someError}}
+{\footnotesize\ttfamily void Client\+::some\+Error (\begin{DoxyParamCaption}\item[{QString}]{err }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 337 of file moc\+\_\+\+Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{338 \{}
+\DoxyCodeLine{339     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{340     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \_a);}
+\DoxyCodeLine{341 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 13
+\mbox{\Hypertarget{classClient_aee21f7d1ab6ac5d04725ebd039e01387}\label{classClient_aee21f7d1ab6ac5d04725ebd039e01387}} 
+\index{Client@{Client}!someMessage@{someMessage}}
+\index{someMessage@{someMessage}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{someMessage}{someMessage}}
+{\footnotesize\ttfamily void Client\+::some\+Message (\begin{DoxyParamCaption}\item[{QString}]{msg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 344 of file moc\+\_\+\+Client.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{345 \{}
+\DoxyCodeLine{346     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{347     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 1, \_a);}
+\DoxyCodeLine{348 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 14
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classClient_ac410f604f9e88b031c390ff782b7eb2c}\label{classClient_ac410f604f9e88b031c390ff782b7eb2c}} 
+\index{Client@{Client}!inGame@{inGame}}
+\index{inGame@{inGame}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{inGame}{inGame}}
+{\footnotesize\ttfamily bool Client\+::in\+Game = true}
+
+
+
+Definition at line 32 of file Client.\+h.
+
+\mbox{\Hypertarget{classClient_a87cd45a74519455ef95406ff82d05aeb}\label{classClient_a87cd45a74519455ef95406ff82d05aeb}} 
+\index{Client@{Client}!m\_socket@{m\_socket}}
+\index{m\_socket@{m\_socket}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{m\_socket}{m\_socket}}
+{\footnotesize\ttfamily QTcp\+Socket$\ast$ Client\+::m\+\_\+socket = nullptr}
+
+
+
+Definition at line 22 of file Client.\+h.
+
+
+
+\doxysubsection{Property Documentation}
+\mbox{\Hypertarget{classClient_a77e8b142ff8ee209bc04b7ed84a48779}\label{classClient_a77e8b142ff8ee209bc04b7ed84a48779}} 
+\index{Client@{Client}!currentStatus@{currentStatus}}
+\index{currentStatus@{currentStatus}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{currentStatus}{currentStatus}}
+{\footnotesize\ttfamily bool Client\+::current\+Status\hspace{0.3cm}{\ttfamily [read]}}
+
+
+
+Definition at line 1 of file Client.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{Client_8h}{Client.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{build-MATFWars-Desktop__Qt__6__6__0__GCC__64bit-Debug_2MATFWars__autogen_2EWIEGA46WW_2moc__Client_8cpp}{moc\+\_\+\+Client.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{Client_8cpp}{Client.\+cpp}}\end{DoxyCompactItemize}

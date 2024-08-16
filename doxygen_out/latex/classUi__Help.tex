@@ -1,0 +1,170 @@
+\hypertarget{classUi__Help}{}\doxysection{Ui\+\_\+\+Help Class Reference}
+\label{classUi__Help}\index{Ui\_Help@{Ui\_Help}}
+
+
+{\ttfamily \#include $<$ui\+\_\+help.\+h$>$}
+
+
+
+Inheritance diagram for Ui\+\_\+\+Help\+:
+% FIG 0
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classUi__Help_acd2c60ca2345d1ab4c5c9c770071a024}{setup\+Ui}} (QDialog $\ast$\mbox{\hyperlink{classHelp}{Help}})
+\item 
+void \mbox{\hyperlink{classUi__Help_a7d7ecfed16238fc52df88526d132281a}{retranslate\+Ui}} (QDialog $\ast$\mbox{\hyperlink{classHelp}{Help}})
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+QVBox\+Layout $\ast$ \mbox{\hyperlink{classUi__Help_a7edfd31946256d05e106219d30f9a5f8}{vertical\+Layout}}
+\item 
+QText\+Edit $\ast$ \mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{text\+Edit}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 20 of file ui\+\_\+help.\+h.
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classUi__Help_a7d7ecfed16238fc52df88526d132281a}\label{classUi__Help_a7d7ecfed16238fc52df88526d132281a}} 
+\index{Ui\_Help@{Ui\_Help}!retranslateUi@{retranslateUi}}
+\index{retranslateUi@{retranslateUi}!Ui\_Help@{Ui\_Help}}
+\doxysubsubsection{\texorpdfstring{retranslateUi()}{retranslateUi()}}
+{\footnotesize\ttfamily void Ui\+\_\+\+Help\+::retranslate\+Ui (\begin{DoxyParamCaption}\item[{QDialog $\ast$}]{Help }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 53 of file ui\+\_\+help.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{54     \{}
+\DoxyCodeLine{55         \mbox{\hyperlink{classHelp}{Help}}-\/>setWindowTitle(QCoreApplication::translate(\textcolor{stringliteral}{"{}Help"{}}, \textcolor{stringliteral}{"{}Dialog"{}}, \textcolor{keyword}{nullptr}));}
+\DoxyCodeLine{56         \mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{textEdit}}-\/>setHtml(QCoreApplication::translate(\textcolor{stringliteral}{"{}Help"{}}, \textcolor{stringliteral}{"{}<!DOCTYPE HTML PUBLIC \(\backslash\)"{}-\///W3C//DTD HTML 4.0//EN\(\backslash\)"{} \(\backslash\)"{}http://www.w3.org/TR/REC-\/html40/strict.dtd\(\backslash\)"{}>\(\backslash\)n"{}}}
+\DoxyCodeLine{57 \textcolor{stringliteral}{"{}<html><head><meta name=\(\backslash\)"{}qrichtext\(\backslash\)"{} content=\(\backslash\)"{}1\(\backslash\)"{} /><meta charset=\(\backslash\)"{}utf-\/8\(\backslash\)"{} /><style type=\(\backslash\)"{}text/css\(\backslash\)"{}>\(\backslash\)n"{}}}
+\DoxyCodeLine{58 \textcolor{stringliteral}{"{}p, li \{ white-\/space: pre-\/wrap; \}\(\backslash\)n"{}}}
+\DoxyCodeLine{59 \textcolor{stringliteral}{"{}hr \{ height: 1px; border-\/width: 0; \}\(\backslash\)n"{}}}
+\DoxyCodeLine{60 \textcolor{stringliteral}{"{}li.unchecked::marker \{ content: \(\backslash\)"{}\(\backslash\)\(\backslash\)2610\(\backslash\)"{}; \}\(\backslash\)n"{}}}
+\DoxyCodeLine{61 \textcolor{stringliteral}{"{}li.checked::marker \{ content: \(\backslash\)"{}\(\backslash\)\(\backslash\)2612\(\backslash\)"{}; \}\(\backslash\)n"{}}}
+\DoxyCodeLine{62 \textcolor{stringliteral}{"{}</style></head><body style=\(\backslash\)"{} font-\/family:'URW Bookman'; font-\/size:11pt; font-\/weight:600; font-\/style:normal;\(\backslash\)"{}>\(\backslash\)n"{}}}
+\DoxyCodeLine{63 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:0px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Liberation Serif','serif'; font-\/size:14pt; font-\/weight:700; background-\/color:transparent;\(\backslash\)"{}>Function Syntax</span></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{64 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:1; text-\/indent:0px; background-\/color:transparent;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>Operators </span></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{65 \textcolor{stringliteral}{"{}<ul style=\(\backslash\)"{}mar"{}}}
+\DoxyCodeLine{66                         \textcolor{stringliteral}{"{}gin-\/top: 0px; margin-\/bottom: 0px; margin-\/left: 0px; margin-\/right: 0px; -\/qt-\/list-\/indent: 2;\(\backslash\)"{}>\(\backslash\)n"{}}}
+\DoxyCodeLine{67 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>+ </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{68 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>-\/ </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{69 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>/ </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{70 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:"{}}}
+\DoxyCodeLine{71                         \textcolor{stringliteral}{"{}0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>* </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{72 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>\string^ </span></li></ul>\(\backslash\)n"{}}}
+\DoxyCodeLine{73 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:1; text-\/indent:0px; background-\/color:transparent;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>Functions </span></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{74 \textcolor{stringliteral}{"{}<ul style=\(\backslash\)"{}margin-\/top: 0px; margin-\/bottom: 0px; margin-\/left: 0px; margin-\/right: 0px; -\/qt-\/list-\/indent: 2;\(\backslash\)"{}>\(\backslash\)n"{}}}
+\DoxyCodeLine{75 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>sqrt() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{76 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; backgro"{}}}
+\DoxyCodeLine{77                         \textcolor{stringliteral}{"{}und-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>log() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{78 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>ln() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{79 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>abs() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{80 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>sin() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{81 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weigh"{}}}
+\DoxyCodeLine{82                         \textcolor{stringliteral}{"{}t:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>cos() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{83 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>tan() </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{84 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>exp() </span></li></ul>\(\backslash\)n"{}}}
+\DoxyCodeLine{85 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:1; text-\/indent:0px; background-\/color:transparent;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>Other Examples </span></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{86 \textcolor{stringliteral}{"{}<ul style=\(\backslash\)"{}margin-\/top: 0px; margin-\/bottom: 0p"{}}}
+\DoxyCodeLine{87                         \textcolor{stringliteral}{"{}x; margin-\/left: 0px; margin-\/right: 0px; -\/qt-\/list-\/indent: 2;\(\backslash\)"{}>\(\backslash\)n"{}}}
+\DoxyCodeLine{88 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>y = ((x-\/3)\string^2)/20 </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{89 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>y = ln(abs(x)) </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{90 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>y = sin(x/20)*5 </span></li>\(\backslash\)n"{}}}
+\DoxyCodeLine{91 \textcolor{stringliteral}{"{}<li style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{} style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; ma"{}}}
+\DoxyCodeLine{92                         \textcolor{stringliteral}{"{}rgin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/weight:700;\(\backslash\)"{}>y = 1.2\string^x </span></li></ul>\(\backslash\)n"{}}}
+\DoxyCodeLine{93 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px; background-\/color:transparent;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{}>Any constant added to your function is irrelevant to the result. For example, the functions </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = 2*x + 3</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>, </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = 2*x -\/ 8</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> and </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = 2*x </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>yield the exact same graph in the game. </span></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{94 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{}-\/qt-\/paragraph-\/type:empty; margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:"{}}}
+\DoxyCodeLine{95                         \textcolor{stringliteral}{"{}0px; -\/qt-\/block-\/indent:0; text-\/indent:0px; font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{}><br /></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{96 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:12px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px; background-\/color:transparent;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400; background-\/color:transparent;\(\backslash\)"{}>The </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>x</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> axis limits on the game are </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>-\/15</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> and </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>+15</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> and the </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> axis limits are </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>-\/9 </span><span styl"{}}}
+\DoxyCodeLine{97                         \textcolor{stringliteral}{"{}e=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>and </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>9</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>. That means functions can get very big. For example the function </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = x\string^2</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> has the value </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>100</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> when </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>x</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> equals </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>10</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>. That means this function will hit the ceiling of the game very fast. This problem can be solved by scaling the function appropriately, the function </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = (x\string^2)/50</span><spa"{}}}
+\DoxyCodeLine{98                         \textcolor{stringliteral}{"{}n style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> will produce a nice looking parabola. </span></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{99 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{}-\/qt-\/paragraph-\/type:empty; margin-\/top:0px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px; font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}><br /></p>\(\backslash\)n"{}}}
+\DoxyCodeLine{100 \textcolor{stringliteral}{"{}<p style=\(\backslash\)"{} margin-\/top:0px; margin-\/bottom:0px; margin-\/left:0px; margin-\/right:0px; -\/qt-\/block-\/indent:0; text-\/indent:0px;\(\backslash\)"{}><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>Another thing that may confuse you is that your soldiers will always be standing on negative values for </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>x</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>. You are located to the left of the </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> axis, so that is expected and it means functions like </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = sqrt(x)</span><span styl"{}}}
+\DoxyCodeLine{101                         \textcolor{stringliteral}{"{}e=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}> will not like you and will explode immediately. You should try something like </span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:700;\(\backslash\)"{}>y = sqrt(abs(x))</span><span style=\(\backslash\)"{} font-\/family:'Ubuntu'; font-\/weight:400;\(\backslash\)"{}>. </span></p></body></html>"{}}, \textcolor{keyword}{nullptr}));}
+\DoxyCodeLine{102     \} \textcolor{comment}{// retranslateUi}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 1
+\mbox{\Hypertarget{classUi__Help_acd2c60ca2345d1ab4c5c9c770071a024}\label{classUi__Help_acd2c60ca2345d1ab4c5c9c770071a024}} 
+\index{Ui\_Help@{Ui\_Help}!setupUi@{setupUi}}
+\index{setupUi@{setupUi}!Ui\_Help@{Ui\_Help}}
+\doxysubsubsection{\texorpdfstring{setupUi()}{setupUi()}}
+{\footnotesize\ttfamily void Ui\+\_\+\+Help\+::setup\+Ui (\begin{DoxyParamCaption}\item[{QDialog $\ast$}]{Help }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 26 of file ui\+\_\+help.\+h.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{27     \{}
+\DoxyCodeLine{28         \textcolor{keywordflow}{if} (\mbox{\hyperlink{classHelp}{Help}}-\/>objectName().isEmpty())}
+\DoxyCodeLine{29             \mbox{\hyperlink{classHelp}{Help}}-\/>setObjectName(\textcolor{stringliteral}{"{}Help"{}});}
+\DoxyCodeLine{30         \mbox{\hyperlink{classHelp}{Help}}-\/>resize(398, 368);}
+\DoxyCodeLine{31         \mbox{\hyperlink{classHelp}{Help}}-\/>setStyleSheet(QString::fromUtf8(\textcolor{stringliteral}{"{}\#Help\{\(\backslash\)n"{}}}
+\DoxyCodeLine{32 \textcolor{stringliteral}{"{}   background-\/color: rgb(73, 10, 10);\(\backslash\)n"{}}}
+\DoxyCodeLine{33 \textcolor{stringliteral}{"{}\}"{}}));}
+\DoxyCodeLine{34         \mbox{\hyperlink{classUi__Help_a7edfd31946256d05e106219d30f9a5f8}{verticalLayout}} = \textcolor{keyword}{new} QVBoxLayout(\mbox{\hyperlink{classHelp}{Help}});}
+\DoxyCodeLine{35         \mbox{\hyperlink{classUi__Help_a7edfd31946256d05e106219d30f9a5f8}{verticalLayout}}-\/>setObjectName(\textcolor{stringliteral}{"{}verticalLayout"{}});}
+\DoxyCodeLine{36         \mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{textEdit}} = \textcolor{keyword}{new} QTextEdit(\mbox{\hyperlink{classHelp}{Help}});}
+\DoxyCodeLine{37         \mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{textEdit}}-\/>setObjectName(\textcolor{stringliteral}{"{}textEdit"{}});}
+\DoxyCodeLine{38         \mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{textEdit}}-\/>setStyleSheet(QString::fromUtf8(\textcolor{stringliteral}{"{}\#textEdit\{\(\backslash\)n"{}}}
+\DoxyCodeLine{39 \textcolor{stringliteral}{"{}background-\/color: rgb(73, 10, 10);\(\backslash\)n"{}}}
+\DoxyCodeLine{40 \textcolor{stringliteral}{"{}   color: rgb(230, 160, 160);\(\backslash\)n"{}}}
+\DoxyCodeLine{41 \textcolor{stringliteral}{"{}font: 600 11pt \(\backslash\)"{}URW Bookman\(\backslash\)"{};\(\backslash\)n"{}}}
+\DoxyCodeLine{42 \textcolor{stringliteral}{"{}\}"{}}));}
+\DoxyCodeLine{43         \mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{textEdit}}-\/>setReadOnly(\textcolor{keyword}{true});}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{45         \mbox{\hyperlink{classUi__Help_a7edfd31946256d05e106219d30f9a5f8}{verticalLayout}}-\/>addWidget(\mbox{\hyperlink{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}{textEdit}});}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{47 }
+\DoxyCodeLine{48         \mbox{\hyperlink{classUi__Help_a7d7ecfed16238fc52df88526d132281a}{retranslateUi}}(\mbox{\hyperlink{classHelp}{Help}});}
+\DoxyCodeLine{49 }
+\DoxyCodeLine{50         QMetaObject::connectSlotsByName(\mbox{\hyperlink{classHelp}{Help}});}
+\DoxyCodeLine{51     \} \textcolor{comment}{// setupUi}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+Here is the caller graph for this function\+:
+% FIG 3
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}\label{classUi__Help_abf32390ac546eaab5a4f6ba66945f40e}} 
+\index{Ui\_Help@{Ui\_Help}!textEdit@{textEdit}}
+\index{textEdit@{textEdit}!Ui\_Help@{Ui\_Help}}
+\doxysubsubsection{\texorpdfstring{textEdit}{textEdit}}
+{\footnotesize\ttfamily QText\+Edit$\ast$ Ui\+\_\+\+Help\+::text\+Edit}
+
+
+
+Definition at line 24 of file ui\+\_\+help.\+h.
+
+\mbox{\Hypertarget{classUi__Help_a7edfd31946256d05e106219d30f9a5f8}\label{classUi__Help_a7edfd31946256d05e106219d30f9a5f8}} 
+\index{Ui\_Help@{Ui\_Help}!verticalLayout@{verticalLayout}}
+\index{verticalLayout@{verticalLayout}!Ui\_Help@{Ui\_Help}}
+\doxysubsubsection{\texorpdfstring{verticalLayout}{verticalLayout}}
+{\footnotesize\ttfamily QVBox\+Layout$\ast$ Ui\+\_\+\+Help\+::vertical\+Layout}
+
+
+
+Definition at line 23 of file ui\+\_\+help.\+h.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/include/\mbox{\hyperlink{ui__help_8h}{ui\+\_\+help.\+h}}\end{DoxyCompactItemize}

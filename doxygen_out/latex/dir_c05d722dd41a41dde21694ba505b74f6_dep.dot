@@ -1,0 +1,14 @@
+digraph "build-MATFWars-Desktop_Qt_6_6_0_GCC_64bit-Debug" {
+  compound=true
+  node [ fontsize="10", fontname="Helvetica"];
+  edge [ labelfontsize="10", labelfontname="Helvetica"];
+  subgraph clusterdir_c05d722dd41a41dde21694ba505b74f6 {
+    graph [ bgcolor="#eeeeff", pencolor="black", label="" URL="dir_c05d722dd41a41dde21694ba505b74f6.html"];
+    dir_c05d722dd41a41dde21694ba505b74f6 [shape=plaintext label="build-MATFWars-Desktop_Qt_6_6_0_GCC_64bit-Debug"];
+  dir_43b8a413da1340f0773161f4f24af0b5 [shape=box label="CMakeFiles" fillcolor="white" style="filled" color="red" URL="dir_43b8a413da1340f0773161f4f24af0b5.html"];
+  dir_d328be58af5d3ecb158d20fba6c743f4 [shape=box label="MATFWars_autogen" fillcolor="white" style="filled" color="red" URL="dir_d328be58af5d3ecb158d20fba6c743f4.html"];
+  }
+  dir_1b6eedef28896f78e5232ca69e9e15e3 [shape=box label="MATFWars" fillcolor="white" style="filled" color="red" URL="dir_1b6eedef28896f78e5232ca69e9e15e3.html"];
+  dir_1b6eedef28896f78e5232ca69e9e15e3->dir_d328be58af5d3ecb158d20fba6c743f4 [headlabel="13", labeldistance=1.5 headhref="dir_000004_000014.html"];
+  dir_d328be58af5d3ecb158d20fba6c743f4->dir_1b6eedef28896f78e5232ca69e9e15e3 [headlabel="15", labeldistance=1.5 headhref="dir_000014_000004.html"];
+}

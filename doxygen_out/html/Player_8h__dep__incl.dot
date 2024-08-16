@@ -1,0 +1,56 @@
+digraph "MATFWars/src/Player.h"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  Node1 [label="MATFWars/src/Player.h",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="MATFWars/src/Canvas.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$Canvas_8cpp.html",tooltip=" "];
+  Node1 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="MATFWars/src/Player.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$Player_8cpp.html",tooltip=" "];
+  Node1 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="MATFWars/src/PlayerNode.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$PlayerNode_8cpp.html",tooltip=" "];
+  Node1 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="MATFWars/src/testwindow.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$testwindow_8cpp.html",tooltip=" "];
+  Node1 -> Node6 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="MATFWars/src/wargame.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$wargame_8h.html",tooltip=" "];
+  Node6 -> Node7 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node7 [label="build-MATFWars-Desktop\l_Qt_6_6_0_GCC_64bit-Debug\l/MATFWars_autogen/UVLADIE3JM\l/moc_wargame.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$UVLADIE3JM_2moc__wargame_8cpp.html",tooltip=" "];
+  Node7 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 [label="build-MATFWars-Desktop\l_Qt_6_6_0_GCC_64bit-Debug\l/MATFWars_autogen/mocs_compilation.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$build-MATFWars-Desktop__Qt__6__6__0__GCC__64bit-Debug_2MATFWars__autogen_2mocs__compilation_8cpp.html",tooltip=" "];
+  Node6 -> Node9 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node9 [label="MATFWars/src/create.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$create_8h.html",tooltip=" "];
+  Node9 -> Node10 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node10 [label="build-MATFWars-Desktop\l_Qt_6_6_0_GCC_64bit-Debug\l/MATFWars_autogen/UVLADIE3JM\l/moc_create.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$UVLADIE3JM_2moc__create_8cpp.html",tooltip=" "];
+  Node10 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node9 -> Node11 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node11 [label="MATFWars/src/create.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$create_8cpp.html",tooltip=" "];
+  Node9 -> Node12 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node12 [label="MATFWars/src/warchoose.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$warchoose_8h.html",tooltip=" "];
+  Node12 -> Node13 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node13 [label="build-MATFWars-Desktop\l_Qt_6_6_0_GCC_64bit-Debug\l/MATFWars_autogen/UVLADIE3JM\l/moc_warchoose.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$UVLADIE3JM_2moc__warchoose_8cpp.html",tooltip=" "];
+  Node13 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node12 -> Node14 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node14 [label="MATFWars/src/mainwindow.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$src_2mainwindow_8h.html",tooltip=" "];
+  Node14 -> Node15 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node15 [label="build-MATFWars-Desktop\l_Qt_6_6_0_GCC_64bit-Debug\l/MATFWars_autogen/UVLADIE3JM\l/moc_mainwindow.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$build-MATFWars-Desktop__Qt__6__6__0__GCC__64bit-Debug_2MATFWars__autogen_2UVLADIE3JM_2moc__mainwindow_8cpp.html",tooltip=" "];
+  Node15 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node14 -> Node16 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node16 [label="MATFWars/src/main.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$src_2main_8cpp.html",tooltip=" "];
+  Node14 -> Node17 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node17 [label="MATFWars/src/mainwindow.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$src_2mainwindow_8cpp.html",tooltip=" "];
+  Node12 -> Node18 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node18 [label="MATFWars/src/warchoose.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$warchoose_8cpp.html",tooltip=" "];
+  Node6 -> Node19 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node19 [label="MATFWars/src/join.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$join_8h.html",tooltip=" "];
+  Node19 -> Node20 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node20 [label="build-MATFWars-Desktop\l_Qt_6_6_0_GCC_64bit-Debug\l/MATFWars_autogen/UVLADIE3JM\l/moc_join.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$UVLADIE3JM_2moc__join_8cpp.html",tooltip=" "];
+  Node20 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node19 -> Node21 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node21 [label="MATFWars/src/join.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$join_8cpp.html",tooltip=" "];
+  Node19 -> Node12 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 -> Node22 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node22 [label="MATFWars/src/wargame.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$wargame_8cpp.html",tooltip=" "];
+  Node1 -> Node23 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node23 [label="MATFWars/tests/player\l_tests.cpp",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$player__tests_8cpp.html",tooltip=" "];
+}

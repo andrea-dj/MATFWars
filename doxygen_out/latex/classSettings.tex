@@ -1,0 +1,153 @@
+\hypertarget{classSettings}{}\doxysection{Settings Class Reference}
+\label{classSettings}\index{Settings@{Settings}}
+
+
+{\ttfamily \#include $<$settings.\+h$>$}
+
+
+
+Inheritance diagram for Settings\+:
+% FIG 0
+
+
+Collaboration diagram for Settings\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSettings_a2bd0d0e3e33db6d16425288185bd0f47}{Settings}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classSettings_a4a65be5921dfc9fddc476e5320541d89}{$\sim$\+Settings}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static QColor \mbox{\hyperlink{classSettings_a595244c44a768aac02660a7f4b847148}{func\+Color}} = QColor(0,0,255)
+\item 
+static QColor \mbox{\hyperlink{classSettings_a4e64b5d1203ff46c6850a8312a8a44f3}{obst\+Color}} = QColor(Qt\+::dark\+Cyan)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classSettings_a07631f3299f404bb29caef4cf6baeac5}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 15 of file settings.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSettings_a2bd0d0e3e33db6d16425288185bd0f47}\label{classSettings_a2bd0d0e3e33db6d16425288185bd0f47}} 
+\index{Settings@{Settings}!Settings@{Settings}}
+\index{Settings@{Settings}!Settings@{Settings}}
+\doxysubsubsection{\texorpdfstring{Settings()}{Settings()}}
+{\footnotesize\ttfamily Settings\+::\+Settings (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 7 of file settings.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{7                                   :}
+\DoxyCodeLine{8     QDialog(parent),}
+\DoxyCodeLine{9     ui(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1Settings}{Ui::Settings}})}
+\DoxyCodeLine{10 \{}
+\DoxyCodeLine{11     ui-\/>\mbox{\hyperlink{classUi__Settings_a90104a808baaa0a2edc93b900865f9c1}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{13     ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{14     funcStyle=ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}}-\/>styleSheet();}
+\DoxyCodeLine{15 }
+\DoxyCodeLine{16     ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{17     obstStyle=ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}}-\/>styleSheet();}
+\DoxyCodeLine{18 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classSettings_a4a65be5921dfc9fddc476e5320541d89}\label{classSettings_a4a65be5921dfc9fddc476e5320541d89}} 
+\index{Settings@{Settings}!````~Settings@{$\sim$Settings}}
+\index{````~Settings@{$\sim$Settings}!Settings@{Settings}}
+\doxysubsubsection{\texorpdfstring{$\sim$Settings()}{~Settings()}}
+{\footnotesize\ttfamily Settings\+::$\sim$\+Settings (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 20 of file settings.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{21 \{}
+\DoxyCodeLine{22     \textcolor{keyword}{delete} ui;}
+\DoxyCodeLine{23 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classSettings_a07631f3299f404bb29caef4cf6baeac5}\label{classSettings_a07631f3299f404bb29caef4cf6baeac5}} 
+\index{Settings@{Settings}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!Settings@{Settings}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool Settings\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 41 of file settings.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{41                                                      \{}
+\DoxyCodeLine{42     \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{43         ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{44         ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}}-\/>setStyleSheet(funcStyle+\textcolor{stringliteral}{"{}border:4px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{45     \}}
+\DoxyCodeLine{46     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{47         ui-\/>\mbox{\hyperlink{classUi__Settings_ae79ad5ce8b27404b1b5d46432ca0bed0}{func\_color\_button}}-\/>setStyleSheet(funcStyle);}
+\DoxyCodeLine{48     \}}
+\DoxyCodeLine{49     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{50         ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{51         ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}}-\/>setStyleSheet(obstStyle+\textcolor{stringliteral}{"{}border:4px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{52     \}}
+\DoxyCodeLine{53     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{54         ui-\/>\mbox{\hyperlink{classUi__Settings_aa7b4caa5b9dea28d58bfee9839f25d9e}{obst\_color\_button}}-\/>setStyleSheet(obstStyle);}
+\DoxyCodeLine{55     \}}
+\DoxyCodeLine{56 }
+\DoxyCodeLine{57 }
+\DoxyCodeLine{58     \textcolor{keywordflow}{return} QDialog::eventFilter(obj,event);}
+\DoxyCodeLine{59 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classSettings_a595244c44a768aac02660a7f4b847148}\label{classSettings_a595244c44a768aac02660a7f4b847148}} 
+\index{Settings@{Settings}!funcColor@{funcColor}}
+\index{funcColor@{funcColor}!Settings@{Settings}}
+\doxysubsubsection{\texorpdfstring{funcColor}{funcColor}}
+{\footnotesize\ttfamily QColor Settings\+::func\+Color = QColor(0,0,255)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line 24 of file settings.\+h.
+
+\mbox{\Hypertarget{classSettings_a4e64b5d1203ff46c6850a8312a8a44f3}\label{classSettings_a4e64b5d1203ff46c6850a8312a8a44f3}} 
+\index{Settings@{Settings}!obstColor@{obstColor}}
+\index{obstColor@{obstColor}!Settings@{Settings}}
+\doxysubsubsection{\texorpdfstring{obstColor}{obstColor}}
+{\footnotesize\ttfamily QColor Settings\+::obst\+Color = QColor(Qt\+::dark\+Cyan)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line 25 of file settings.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{settings_8h}{settings.\+h}}\item 
+MATFWars/src/\mbox{\hyperlink{settings_8cpp}{settings.\+cpp}}\end{DoxyCompactItemize}

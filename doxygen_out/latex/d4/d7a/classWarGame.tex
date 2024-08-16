@@ -1,0 +1,1381 @@
+\hypertarget{classWarGame}{}\doxysection{War\+Game Class Reference}
+\label{classWarGame}\index{WarGame@{WarGame}}
+
+
+{\ttfamily \#include $<$wargame.\+h$>$}
+
+
+
+Inheritance diagram for War\+Game\+:
+% FIG 0
+
+
+Collaboration diagram for War\+Game\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classWarGame_aacc65b506bda12507b0d835735c9a963}{help\+War\+Clicked}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_aba5d6a177178b4495ac644cdf52b7a51}{new\+Player\+Is\+Set}} (\mbox{\hyperlink{classPlayerNode}{Player\+Node}} $\ast$player\+Node)
+\item 
+void \mbox{\hyperlink{classWarGame_a07f179f3e9b057b8c3f1747af9ffd65c}{new\+Obstacle\+Is\+Set}} (\mbox{\hyperlink{classObstacleNode}{Obstacle\+Node}} $\ast$obstacle\+Node)
+\item 
+void \mbox{\hyperlink{classWarGame_a0d13e99e33f73448cf9af61b904f2f2c}{new\+Function\+Is\+Set}} (\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$function\+Node)
+\item 
+void \mbox{\hyperlink{classWarGame_a4bd8e5686497069c43339a18b1831668}{set\+Coordinate\+System}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{clean\+Up\+Canvas}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_ab0198196a6e01455d42ad8297c0eea7c}{set\+Up\+Game}} (QString set\+Up\+Data\+String)
+\item 
+void \mbox{\hyperlink{classWarGame_a7408f837478634cdad5dacb82bbb9a79}{game\+Ended}} (QString winner\+Name)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classWarGame_ad7d4ae78587443d2328a5b0a1983b203}{War\+Game}} (\mbox{\hyperlink{classClient}{Client}} $\ast$client, QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classWarGame_acb5876224646ea915207ee415f634199}{$\sim$\+War\+Game}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a028036cdcb27e5735e6e0aeff746458c}{send\+Message}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a20343abff5956954b06f0366bde64a37}{set\+Client}} (\mbox{\hyperlink{classClient}{Client}} $\ast$new\+Client)
+\item 
+void \mbox{\hyperlink{classWarGame_ad2d5b2fc0cdf6ade916f95a1afb3695e}{start\+War\+Game}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a42f600335daaa8be4513a1da25f2bb32}{create\+Obstacle\+Json\+Array}} (QJson\+Array $\ast$obstacles\+Json)
+\item 
+void \mbox{\hyperlink{classWarGame_a598e03fb2046d16362c9190084ba47a3}{extract\+Player\+Json}} (QJson\+Object json\+Obj)
+\item 
+void \mbox{\hyperlink{classWarGame_ab104d0afe20ea737a3284dc399f12970}{set\+From\+Create}} (bool new\+From\+Create)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classWarGame_a010648f5e069cc121fdfa2af106fc79a}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classWarGame_a55941a4662ac215c5f01c1611e4a2554}{on\+\_\+help\+\_\+war\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a4e386fc2a050a08d049f9237fe7603c2}{on\+\_\+quit\+\_\+war\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_aba4011e8172149614fd379a6d5920660}{input\+Taken}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_ac5077fa293b57150db01121d3fb73328}{fire\+Function}} (std\+::string f\+String)
+\item 
+void \mbox{\hyperlink{classWarGame_ad271ad1f7b8810d5e1f71ed5a9e999a1}{client\+Received\+Message}} (QString msg)
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPlayer}{Player}} $\ast$ \mbox{\hyperlink{classWarGame_a0b1842113fb9404b7a85c4598962dce6}{generate\+Player}} (QString name, int width, int height)
+\item 
+void \mbox{\hyperlink{classWarGame_aff65a9ad7c6db6a0aeb5e03ca590c89f}{generate\+Obstacles}} (int width, int height)
+\item 
+QPointF \mbox{\hyperlink{classWarGame_a60ea8450b3a8fa2fe47684398dbe195f}{random\+Point}} (int width, int height, double player\+Or\+Obstacle)
+\item 
+bool \mbox{\hyperlink{classWarGame_aad55937bd3bdfab0f4c3c5cb61fb1666}{allowed\+Obstacle}} (\mbox{\hyperlink{classObstacle}{Obstacle}} $\ast$o)
+\item 
+bool \mbox{\hyperlink{classWarGame_a87d65edb1611e898c96c89dc4614442e}{allowed\+Player}} (\mbox{\hyperlink{classPlayer}{Player}} $\ast$p)
+\item 
+void \mbox{\hyperlink{classWarGame_a22e42e5aa98c5a071715aef355d078f3}{clean\+Up}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a89d73d0a0f03cfcd6ab34ece4ce25d77}{flip\+Canvas}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a9fea668280700e9e9ac29d1d541bc7ca}{draw\+Canvas}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a6416022e4d8f521879e0589f92416d6c}{collision\+Detection}} (\mbox{\hyperlink{classFunction}{Function}} $\ast$f)
+\item 
+bool \mbox{\hyperlink{classWarGame_a0c17b47cb1930209c0d38f6a28862546}{is\+Point\+In\+Circle}} (QPointF p, QPointF center, double radius)
+\item 
+QPointF \mbox{\hyperlink{classWarGame_ac0ea392d4ba8eada610693fc78039d58}{get\+Fire\+Position}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_aa5014c39c95c7a4f37b909e7909fa148}{switch\+Player}} ()
+\item 
+void \mbox{\hyperlink{classWarGame_a3aa9b7977d5af5f69edc02d97a1c5336}{set\+Canvas}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPlayer}{Player}} $\ast$ \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}} = nullptr
+\item 
+\mbox{\hyperlink{classPlayer}{Player}} $\ast$ \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}} = nullptr
+\item 
+\mbox{\hyperlink{classPlayer}{Player}} $\ast$ \mbox{\hyperlink{classWarGame_a2663eae2da578b7dc400add5173ec4c2}{player\+Winner}} = nullptr
+\item 
+int \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{current\+Player}} = 0
+\item 
+QSet$<$ \mbox{\hyperlink{classObstacle}{Obstacle}} $\ast$ $>$ \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}
+\item 
+QGraphics\+Scene $\ast$ \mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\+\_\+canvas}} = nullptr
+\item 
+int \mbox{\hyperlink{classWarGame_adfa53da2b10db93716210e72d8a0e5bf}{grid\+Width}} = 30
+\item 
+int \mbox{\hyperlink{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}{grid\+Height}} = 18
+\item 
+bool \mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\+\_\+from\+Create}} = false
+\item 
+\mbox{\hyperlink{classUi_1_1WarGame}{Ui\+::\+War\+Game}} $\ast$ \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}
+\item 
+\mbox{\hyperlink{classCheck}{Check}} $\ast$ \mbox{\hyperlink{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}{ptr\+Check}} = nullptr
+\item 
+\mbox{\hyperlink{classWinner}{Winner}} $\ast$ \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptr\+Winner}} = nullptr
+\item 
+\mbox{\hyperlink{classHelp}{Help}} $\ast$ \mbox{\hyperlink{classWarGame_a409412381147848f9209dc8aaeead546}{ptr\+Help}} = nullptr
+\item 
+\mbox{\hyperlink{classClient}{Client}} $\ast$ \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\+\_\+client}}
+\item 
+QString \mbox{\hyperlink{classWarGame_a6e14ce10632589d6a286c32b601e13db}{back\+Style}}
+\item 
+QString \mbox{\hyperlink{classWarGame_aae91519c50c8352f8837f4def19b763e}{fire\+Style}}
+\item 
+QString \mbox{\hyperlink{classWarGame_a7bcae9c729c0b3ca2c95f18f01b9665b}{quit\+Style}}
+\item 
+QString \mbox{\hyperlink{classWarGame_ae3bf03aaec635d3f6d8555e959538aea}{chat\+Style}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 31 of file wargame.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classWarGame_ad7d4ae78587443d2328a5b0a1983b203}\label{classWarGame_ad7d4ae78587443d2328a5b0a1983b203}} 
+\index{WarGame@{WarGame}!WarGame@{WarGame}}
+\index{WarGame@{WarGame}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{WarGame()}{WarGame()}}
+{\footnotesize\ttfamily War\+Game\+::\+War\+Game (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classClient}{Client}} $\ast$}]{client,  }\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 10 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{10                                                 :}
+\DoxyCodeLine{11     QDialog(parent),}
+\DoxyCodeLine{12     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1WarGame}{Ui::WarGame}}),}
+\DoxyCodeLine{13     \mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}(\textcolor{keyword}{new} \mbox{\hyperlink{classCanvas}{Canvas}}(\textcolor{keyword}{this})),}
+\DoxyCodeLine{14     \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}(client)}
+\DoxyCodeLine{15 \{}
+\DoxyCodeLine{16     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a99abed2e1e32365d6cb1ccac42371c4c}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{17     \mbox{\hyperlink{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}{ptrCheck}} = \textcolor{keyword}{new} \mbox{\hyperlink{classCheck}{Check}}();}
+\DoxyCodeLine{18     \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}} = \textcolor{keyword}{new} \mbox{\hyperlink{classWinner}{Winner}}();}
+\DoxyCodeLine{19     \mbox{\hyperlink{classWarGame_a409412381147848f9209dc8aaeead546}{ptrHelp}} = \textcolor{keyword}{new} \mbox{\hyperlink{classHelp}{Help}}();}
+\DoxyCodeLine{20 }
+\DoxyCodeLine{21 }
+\DoxyCodeLine{22     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_acfad1c38c9de5fcf0c90ab01ee0b7385}{chat\_textEdit}}-\/>setReadOnly(\textcolor{keyword}{true});}
+\DoxyCodeLine{23     connect(\mbox{\hyperlink{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}{ptrCheck}},\&\mbox{\hyperlink{classCheck_ac5a109e02edd3d239b07c7519f93206c}{Check::noButtonClicked}},\textcolor{keyword}{this},\&WarGame::show);}
+\DoxyCodeLine{24     connect(\mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}, \&\mbox{\hyperlink{classClient_aee21f7d1ab6ac5d04725ebd039e01387}{Client::someMessage}}, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_ad271ad1f7b8810d5e1f71ed5a9e999a1}{WarGame::clientReceivedMessage}});}
+\DoxyCodeLine{25     connect(\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}, \&QPushButton::clicked, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_a028036cdcb27e5735e6e0aeff746458c}{WarGame::sendMessage}});}
+\DoxyCodeLine{26     connect(\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a9d5df3fb650e4281e9d73d1742de307b}{chat\_lineEdit}}, \&QLineEdit::returnPressed, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_a028036cdcb27e5735e6e0aeff746458c}{WarGame::sendMessage}});}
+\DoxyCodeLine{27 }
+\DoxyCodeLine{28     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{29     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{30     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{31     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{32 }
+\DoxyCodeLine{33     connect(\mbox{\hyperlink{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}{ptrCheck}},\&\mbox{\hyperlink{classCheck_ac5a109e02edd3d239b07c7519f93206c}{Check::noButtonClicked}},\textcolor{keyword}{this},\&WarGame::show);}
+\DoxyCodeLine{34     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_aba5d6a177178b4495ac644cdf52b7a51}{WarGame::newPlayerIsSet}}, \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}), \&\mbox{\hyperlink{classCanvas_a7e1deea465b83101305894244f5f81a3}{Canvas::addPlayer}});}
+\DoxyCodeLine{35     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_a07f179f3e9b057b8c3f1747af9ffd65c}{WarGame::newObstacleIsSet}}, \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}), \&\mbox{\hyperlink{classCanvas_ab9b10c0f762d77ee5fda35642afe02c6}{Canvas::addObstacle}});}
+\DoxyCodeLine{36     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_a4bd8e5686497069c43339a18b1831668}{WarGame::setCoordinateSystem}}, \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}), \&\mbox{\hyperlink{classCanvas_a36bb7dca930754399967d9dc59257d6f}{Canvas::addCoordinateSystem}});}
+\DoxyCodeLine{37     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{WarGame::cleanUpCanvas}}, \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}), \&\mbox{\hyperlink{classCanvas_a563c8f438e63ffb89ce9dfdf6960e9a1}{Canvas::cleanUp}});}
+\DoxyCodeLine{38 }
+\DoxyCodeLine{39     connect(\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}, \&QPushButton::clicked, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_aba4011e8172149614fd379a6d5920660}{WarGame::inputTaken}});}
+\DoxyCodeLine{40     connect(\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}, \&QLineEdit::returnPressed, \textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_aba4011e8172149614fd379a6d5920660}{WarGame::inputTaken}});}
+\DoxyCodeLine{41     connect(\textcolor{keyword}{this}, \&\mbox{\hyperlink{classWarGame_a0d13e99e33f73448cf9af61b904f2f2c}{WarGame::newFunctionIsSet}}, \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}), \&\mbox{\hyperlink{classCanvas_adef0aad7391201fb8a05e3ea4def0a3f}{Canvas::setFunction}});}
+\DoxyCodeLine{42 }
+\DoxyCodeLine{43     \mbox{\hyperlink{classWarGame_a6e14ce10632589d6a286c32b601e13db}{backStyle}}=\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>styleSheet();}
+\DoxyCodeLine{44     \mbox{\hyperlink{classWarGame_a7bcae9c729c0b3ca2c95f18f01b9665b}{quitStyle}}=\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>styleSheet();}
+\DoxyCodeLine{45     \mbox{\hyperlink{classWarGame_aae91519c50c8352f8837f4def19b763e}{fireStyle}}=\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>styleSheet();}
+\DoxyCodeLine{46     \mbox{\hyperlink{classWarGame_ae3bf03aaec635d3f6d8555e959538aea}{chatStyle}}=\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>styleSheet();}
+\DoxyCodeLine{47 }
+\DoxyCodeLine{48     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>setRenderHints(QPainter::Antialiasing);}
+\DoxyCodeLine{49     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>setAlignment(Qt::AlignTop | Qt::AlignLeft);}
+\DoxyCodeLine{50 }
+\DoxyCodeLine{51     \mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>setSceneRect(\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>rect());}
+\DoxyCodeLine{52     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>setBackgroundBrush(QBrush(Qt::white));}
+\DoxyCodeLine{53     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>setScene(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}});}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{55 }
+\DoxyCodeLine{56     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{57     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{58     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{59     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{60     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{61     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{62     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{63     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{64     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setFocusPolicy(Qt::StrongFocus);}
+\DoxyCodeLine{65 }
+\DoxyCodeLine{66 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classWarGame_acb5876224646ea915207ee415f634199}\label{classWarGame_acb5876224646ea915207ee415f634199}} 
+\index{WarGame@{WarGame}!````~WarGame@{$\sim$WarGame}}
+\index{````~WarGame@{$\sim$WarGame}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{$\sim$WarGame()}{~WarGame()}}
+{\footnotesize\ttfamily War\+Game\+::$\sim$\+War\+Game (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 68 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{69 \{}
+\DoxyCodeLine{70     \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}};}
+\DoxyCodeLine{71     \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}{ptrCheck}};}
+\DoxyCodeLine{72     \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_a409412381147848f9209dc8aaeead546}{ptrHelp}};}
+\DoxyCodeLine{73     \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}};}
+\DoxyCodeLine{74     \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}};}
+\DoxyCodeLine{75 }
+\DoxyCodeLine{76     \mbox{\hyperlink{classWarGame_a22e42e5aa98c5a071715aef355d078f3}{cleanUp}}();}
+\DoxyCodeLine{77 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 3
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classWarGame_aad55937bd3bdfab0f4c3c5cb61fb1666}\label{classWarGame_aad55937bd3bdfab0f4c3c5cb61fb1666}} 
+\index{WarGame@{WarGame}!allowedObstacle@{allowedObstacle}}
+\index{allowedObstacle@{allowedObstacle}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{allowedObstacle()}{allowedObstacle()}}
+{\footnotesize\ttfamily bool War\+Game\+::allowed\+Obstacle (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classObstacle}{Obstacle}} $\ast$}]{o }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 247 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{248 \{}
+\DoxyCodeLine{249     \textcolor{keywordtype}{double} distFrom0 = std::hypot(o-\/>\mbox{\hyperlink{classObstacle_a15608df27c277b8c116a39f908d7dfc4}{center}}().x() -\/ \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().x(), o-\/>\mbox{\hyperlink{classObstacle_a15608df27c277b8c116a39f908d7dfc4}{center}}().y() -\/ \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().y());}
+\DoxyCodeLine{250     \textcolor{keywordtype}{double} distFrom1 = std::hypot(o-\/>\mbox{\hyperlink{classObstacle_a15608df27c277b8c116a39f908d7dfc4}{center}}().x() -\/ \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().x(), o-\/>\mbox{\hyperlink{classObstacle_a15608df27c277b8c116a39f908d7dfc4}{center}}().y() -\/ \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().y());}
+\DoxyCodeLine{251 }
+\DoxyCodeLine{252     \textcolor{keywordflow}{return} distFrom0 > (o-\/>\mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}}() + \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}()) / 2}
+\DoxyCodeLine{253            \&\& distFrom1 >  (o-\/>\mbox{\hyperlink{classObstacle_a7144274f0630e1c21e590dfaeccbf87c}{diameter}}() + \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}()) / 2;}
+\DoxyCodeLine{254 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 4
+Here is the caller graph for this function\+:
+% FIG 5
+\mbox{\Hypertarget{classWarGame_a87d65edb1611e898c96c89dc4614442e}\label{classWarGame_a87d65edb1611e898c96c89dc4614442e}} 
+\index{WarGame@{WarGame}!allowedPlayer@{allowedPlayer}}
+\index{allowedPlayer@{allowedPlayer}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{allowedPlayer()}{allowedPlayer()}}
+{\footnotesize\ttfamily bool War\+Game\+::allowed\+Player (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classPlayer}{Player}} $\ast$}]{p }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classWarGame_a22e42e5aa98c5a071715aef355d078f3}\label{classWarGame_a22e42e5aa98c5a071715aef355d078f3}} 
+\index{WarGame@{WarGame}!cleanUp@{cleanUp}}
+\index{cleanUp@{cleanUp}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{cleanUp()}{cleanUp()}}
+{\footnotesize\ttfamily void War\+Game\+::clean\+Up (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 283 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{284 \{}
+\DoxyCodeLine{285     emit \mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{cleanUpCanvas}}();}
+\DoxyCodeLine{286 }
+\DoxyCodeLine{287     \textcolor{keywordflow}{for} (\mbox{\hyperlink{classObstacle}{Obstacle}}* o : \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}) \{}
+\DoxyCodeLine{288         \textcolor{keyword}{delete} o;}
+\DoxyCodeLine{289     \}}
+\DoxyCodeLine{290     \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}.clear();}
+\DoxyCodeLine{291 }
+\DoxyCodeLine{292     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}} != \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{293         \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}};}
+\DoxyCodeLine{294     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}} != \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{295         \textcolor{keyword}{delete} \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}};}
+\DoxyCodeLine{296 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 6
+\mbox{\Hypertarget{classWarGame_a87baed781eb9b06dda1cc7141b568812}\label{classWarGame_a87baed781eb9b06dda1cc7141b568812}} 
+\index{WarGame@{WarGame}!cleanUpCanvas@{cleanUpCanvas}}
+\index{cleanUpCanvas@{cleanUpCanvas}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{cleanUpCanvas}{cleanUpCanvas}}
+{\footnotesize\ttfamily void War\+Game\+::clean\+Up\+Canvas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 403 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{404 \{}
+\DoxyCodeLine{405     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 5, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{406 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 7
+\mbox{\Hypertarget{classWarGame_ad271ad1f7b8810d5e1f71ed5a9e999a1}\label{classWarGame_ad271ad1f7b8810d5e1f71ed5a9e999a1}} 
+\index{WarGame@{WarGame}!clientReceivedMessage@{clientReceivedMessage}}
+\index{clientReceivedMessage@{clientReceivedMessage}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{clientReceivedMessage}{clientReceivedMessage}}
+{\footnotesize\ttfamily void War\+Game\+::client\+Received\+Message (\begin{DoxyParamCaption}\item[{QString}]{msg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 336 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{337 \{}
+\DoxyCodeLine{338     QByteArray jsonData = msg.toUtf8();}
+\DoxyCodeLine{339     QJsonDocument doc = QJsonDocument::fromJson(jsonData);}
+\DoxyCodeLine{340     QJsonObject jsonObj = doc.object();}
+\DoxyCodeLine{341 }
+\DoxyCodeLine{342     \textcolor{keywordflow}{if} (msg == \textcolor{stringliteral}{"{}Player 2 has connected!"{}} \&\& \mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}})\{}
+\DoxyCodeLine{343         \mbox{\hyperlink{classWarGame_ad2d5b2fc0cdf6ade916f95a1afb3695e}{startWarGame}}();}
+\DoxyCodeLine{344     \}}
+\DoxyCodeLine{345     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if} (msg == \textcolor{stringliteral}{"{}Somebody has disconnected!"{}})\{}
+\DoxyCodeLine{346         \textcolor{keywordflow}{if}(\mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}}-\/>\mbox{\hyperlink{classWinner_a211475f94da8f019ff00650e5a2b4b6b}{getWinnerName}}() == \textcolor{stringliteral}{"{}"{}})\{}
+\DoxyCodeLine{347             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_acfad1c38c9de5fcf0c90ab01ee0b7385}{chat\_textEdit}}-\/>append(\textcolor{stringliteral}{"{}The other player has disconnected."{}});}
+\DoxyCodeLine{348             \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}}-\/>\mbox{\hyperlink{classWinner_a086d7c49bc1e62f4342991cf0308f5fc}{setWinnerName}}(\mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}}());}
+\DoxyCodeLine{349             \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}}-\/>show();}
+\DoxyCodeLine{350             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{351             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{352             emit \mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{cleanUpCanvas}}();}
+\DoxyCodeLine{353         \}}
+\DoxyCodeLine{354     \}}
+\DoxyCodeLine{355     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if} (jsonObj[\textcolor{stringliteral}{"{}type"{}}] == \textcolor{stringliteral}{"{}setUpData"{}} \&\& !\mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}}) \{}
+\DoxyCodeLine{356 }
+\DoxyCodeLine{357         \mbox{\hyperlink{classWarGame_a3aa9b7977d5af5f69edc02d97a1c5336}{setCanvas}}();}
+\DoxyCodeLine{358         QJsonObject player0Json = jsonObj.value(\textcolor{stringliteral}{"{}player0"{}}).toObject();}
+\DoxyCodeLine{359         \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}} = \textcolor{keyword}{new} \mbox{\hyperlink{classPlayer}{Player}}(player0Json[\textcolor{stringliteral}{"{}m\_name"{}}].toString());}
+\DoxyCodeLine{360         QJsonObject coordinates0 = player0Json.value(\textcolor{stringliteral}{"{}m\_coordinate"{}}).toObject();}
+\DoxyCodeLine{361         \textcolor{keywordtype}{double} x0 = coordinates0.value(\textcolor{stringliteral}{"{}x"{}}).toDouble();}
+\DoxyCodeLine{362         \textcolor{keywordtype}{double} y0 = coordinates0.value(\textcolor{stringliteral}{"{}y"{}}).toDouble();}
+\DoxyCodeLine{363         \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_a0fc9cdbf042c075b93a817f0c366fc2f}{setCoordinates}}(QPointF(x0, y0));}
+\DoxyCodeLine{364 }
+\DoxyCodeLine{365         QJsonObject player1Json = jsonObj.value(\textcolor{stringliteral}{"{}player1"{}}).toObject();}
+\DoxyCodeLine{366         \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}} = \textcolor{keyword}{new} \mbox{\hyperlink{classPlayer}{Player}}(\mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}}());}
+\DoxyCodeLine{367         QJsonObject coordinates1 = player1Json.value(\textcolor{stringliteral}{"{}m\_coordinate"{}}).toObject();}
+\DoxyCodeLine{368         \textcolor{keywordtype}{double} x1 = coordinates1.value(\textcolor{stringliteral}{"{}x"{}}).toDouble();}
+\DoxyCodeLine{369         \textcolor{keywordtype}{double} y1 = coordinates1.value(\textcolor{stringliteral}{"{}y"{}}).toDouble();}
+\DoxyCodeLine{370         \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_a0fc9cdbf042c075b93a817f0c366fc2f}{setCoordinates}}(QPointF(x1, y1));}
+\DoxyCodeLine{371 }
+\DoxyCodeLine{372         QJsonArray obstaclesArray = jsonObj.value(\textcolor{stringliteral}{"{}obstacles"{}}).toArray();}
+\DoxyCodeLine{373 }
+\DoxyCodeLine{374         \textcolor{keywordflow}{for}(\mbox{\hyperlink{classObstacle}{Obstacle}} *o : \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}})\{}
+\DoxyCodeLine{375             \textcolor{keyword}{delete} o;}
+\DoxyCodeLine{376         \}}
+\DoxyCodeLine{377 }
+\DoxyCodeLine{378         \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}.clear();}
+\DoxyCodeLine{379 }
+\DoxyCodeLine{380         \textcolor{comment}{// Iterating through each obstacle}}
+\DoxyCodeLine{381         \textcolor{keywordflow}{for} (\textcolor{keyword}{const} QJsonValue \&\mbox{\hyperlink{namespaceCatch_1_1Generators_a3c4989dd0dca44455f55484cedaa18da}{value}} : obstaclesArray) \{}
+\DoxyCodeLine{382             QJsonObject obstacle = \mbox{\hyperlink{namespaceCatch_1_1Generators_a3c4989dd0dca44455f55484cedaa18da}{value}}.toObject();}
+\DoxyCodeLine{383 }
+\DoxyCodeLine{384             \textcolor{comment}{// Extracting obstacle data}}
+\DoxyCodeLine{385             \mbox{\hyperlink{classObstacle}{Obstacle}} *tmp = \textcolor{keyword}{new} \mbox{\hyperlink{classObstacle}{Obstacle}}();}
+\DoxyCodeLine{386             QJsonObject center = obstacle.value(\textcolor{stringliteral}{"{}m\_center"{}}).toObject();}
+\DoxyCodeLine{387             \textcolor{keywordtype}{double} centerX = center.value(\textcolor{stringliteral}{"{}x"{}}).toDouble();}
+\DoxyCodeLine{388             \textcolor{keywordtype}{double} centerY = center.value(\textcolor{stringliteral}{"{}y"{}}).toDouble();}
+\DoxyCodeLine{389             \textcolor{keywordtype}{double} diameter = obstacle.value(\textcolor{stringliteral}{"{}m\_diameter"{}}).toDouble();}
+\DoxyCodeLine{390             \textcolor{keywordtype}{double} health = obstacle.value(\textcolor{stringliteral}{"{}m\_health"{}}).toDouble();}
+\DoxyCodeLine{391             \textcolor{keywordtype}{double} maxHealth = obstacle.value(\textcolor{stringliteral}{"{}m\_maxHealth"{}}).toDouble();}
+\DoxyCodeLine{392             tmp-\/>\mbox{\hyperlink{classObstacle_acc1ee50161fe1a176c734e17ba2babba}{setCenter}}(QPointF(centerX, centerY));}
+\DoxyCodeLine{393             tmp-\/>\mbox{\hyperlink{classObstacle_a10f7a83b3e075901aaac1dd372c3cf2c}{setDiameter}}(diameter);}
+\DoxyCodeLine{394             tmp-\/>\mbox{\hyperlink{classObstacle_afcf3f5ad4784b8ab407f4758d5b2b49d}{setHealth}}(health);}
+\DoxyCodeLine{395             tmp-\/>\mbox{\hyperlink{classObstacle_a4e5fefa0a66d90a605b8e0036b07eb3d}{setMaxHealth}}(maxHealth);}
+\DoxyCodeLine{396 }
+\DoxyCodeLine{397             \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}.insert(tmp);}
+\DoxyCodeLine{398         \}}
+\DoxyCodeLine{399 }
+\DoxyCodeLine{400 }
+\DoxyCodeLine{401         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{402         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{403 }
+\DoxyCodeLine{404 }
+\DoxyCodeLine{405         QJsonObject msgData;}
+\DoxyCodeLine{406         msgData[\textcolor{stringliteral}{"{}type"{}}] = \textcolor{stringliteral}{"{}name"{}};}
+\DoxyCodeLine{407         msgData[\textcolor{stringliteral}{"{}data"{}}] = \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}}();}
+\DoxyCodeLine{408         QJsonDocument jsonDocument(msgData);}
+\DoxyCodeLine{409         QString msgString = jsonDocument.toJson();}
+\DoxyCodeLine{410         \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afb437a9341f10d6f8199f0c413ef7508}{sendData}}(msgString);}
+\DoxyCodeLine{411 }
+\DoxyCodeLine{412 }
+\DoxyCodeLine{413 }
+\DoxyCodeLine{414         \mbox{\hyperlink{classWarGame_a9fea668280700e9e9ac29d1d541bc7ca}{drawCanvas}}();}
+\DoxyCodeLine{415     \}}
+\DoxyCodeLine{416     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(jsonObj[\textcolor{stringliteral}{"{}type"{}}] == \textcolor{stringliteral}{"{}name"{}} \&\& \mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}})\{}
+\DoxyCodeLine{417         \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_a034bd926ef00c0ac46b792defa9ab604}{setName}}(jsonObj[\textcolor{stringliteral}{"{}data"{}}].toString());}
+\DoxyCodeLine{418 }
+\DoxyCodeLine{419 }
+\DoxyCodeLine{420         \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}})-\/>update();}
+\DoxyCodeLine{421         emit \mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{cleanUpCanvas}}();}
+\DoxyCodeLine{422         \mbox{\hyperlink{classWarGame_a9fea668280700e9e9ac29d1d541bc7ca}{drawCanvas}}();}
+\DoxyCodeLine{423     \}}
+\DoxyCodeLine{424     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(jsonObj[\textcolor{stringliteral}{"{}type"{}}] == \textcolor{stringliteral}{"{}func"{}})\{}
+\DoxyCodeLine{425         \textcolor{keywordflow}{if}((\mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}} \&\& \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}} == 1) || (!\mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}} \&\& \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}} == 0))\{}
+\DoxyCodeLine{426             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{427             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{428         \}}
+\DoxyCodeLine{429 }
+\DoxyCodeLine{430         \mbox{\hyperlink{classWarGame_ac5077fa293b57150db01121d3fb73328}{fireFunction}}(jsonObj[\textcolor{stringliteral}{"{}data"{}}].toString().toStdString());}
+\DoxyCodeLine{431         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_acfad1c38c9de5fcf0c90ab01ee0b7385}{chat\_textEdit}}-\/>append(tr(\textcolor{stringliteral}{"{}<font color=\(\backslash\)"{}blue\(\backslash\)"{}><i>"{}}) + jsonObj[\textcolor{stringliteral}{"{}player"{}}].toString() + \textcolor{stringliteral}{"{} played y = "{}} + jsonObj[\textcolor{stringliteral}{"{}data"{}}].toString() + tr(\textcolor{stringliteral}{"{}</i></font>"{}}));}
+\DoxyCodeLine{432     \}}
+\DoxyCodeLine{433     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(jsonObj[\textcolor{stringliteral}{"{}type"{}}] == \textcolor{stringliteral}{"{}msg"{}})\{}
+\DoxyCodeLine{434         \textcolor{keywordflow}{if}(jsonObj[\textcolor{stringliteral}{"{}message"{}}].toString() != \textcolor{stringliteral}{"{}"{}})}
+\DoxyCodeLine{435             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_acfad1c38c9de5fcf0c90ab01ee0b7385}{chat\_textEdit}}-\/>append(tr(\textcolor{stringliteral}{"{}<font><b>"{}}) + jsonObj[\textcolor{stringliteral}{"{}name"{}}].toString() + tr(\textcolor{stringliteral}{"{}: </b></font>"{}}) + jsonObj[\textcolor{stringliteral}{"{}message"{}}].toString());}
+\DoxyCodeLine{436     \}}
+\DoxyCodeLine{437 }
+\DoxyCodeLine{438 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 8
+Here is the caller graph for this function\+:
+% FIG 9
+\mbox{\Hypertarget{classWarGame_a6416022e4d8f521879e0589f92416d6c}\label{classWarGame_a6416022e4d8f521879e0589f92416d6c}} 
+\index{WarGame@{WarGame}!collisionDetection@{collisionDetection}}
+\index{collisionDetection@{collisionDetection}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{collisionDetection()}{collisionDetection()}}
+{\footnotesize\ttfamily void War\+Game\+::collision\+Detection (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFunction}{Function}} $\ast$}]{f }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 179 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{179                                                    \{}
+\DoxyCodeLine{180     \textcolor{keywordtype}{int} cutoff = 0;}
+\DoxyCodeLine{181 }
+\DoxyCodeLine{182     \textcolor{keywordflow}{for} (QPointF p : function-\/>points()) \{}
+\DoxyCodeLine{183         \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_a0c17b47cb1930209c0d38f6a28862546}{isPointInCircle}}(p, \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}(), \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}() / 2)) \{}
+\DoxyCodeLine{184             \textcolor{keyword}{function}-\/>removePointsAfterCutoff(cutoff);}
+\DoxyCodeLine{185             \mbox{\hyperlink{classWarGame_a2663eae2da578b7dc400add5173ec4c2}{playerWinner}} = \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}};}
+\DoxyCodeLine{186         \}}
+\DoxyCodeLine{187 }
+\DoxyCodeLine{188         \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_a0c17b47cb1930209c0d38f6a28862546}{isPointInCircle}}(p, \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}(), \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}() / 2)) \{}
+\DoxyCodeLine{189             \textcolor{keyword}{function}-\/>removePointsAfterCutoff(cutoff);}
+\DoxyCodeLine{190             \mbox{\hyperlink{classWarGame_a2663eae2da578b7dc400add5173ec4c2}{playerWinner}} = \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}};}
+\DoxyCodeLine{191         \}}
+\DoxyCodeLine{192 }
+\DoxyCodeLine{193         \textcolor{keywordflow}{for} (\mbox{\hyperlink{classObstacle}{Obstacle}}* obstacle : \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}) \{}
+\DoxyCodeLine{194             \textcolor{keywordflow}{if}(\mbox{\hyperlink{classWarGame_a0c17b47cb1930209c0d38f6a28862546}{isPointInCircle}}(p, obstacle-\/>center(), obstacle-\/>diameter()/2)) \{}
+\DoxyCodeLine{195 }
+\DoxyCodeLine{196                 \textcolor{keyword}{function}-\/>removePointsAfterCutoff(cutoff);}
+\DoxyCodeLine{197                 obstacle-\/>gotHit();}
+\DoxyCodeLine{198 }
+\DoxyCodeLine{199                 \textcolor{keywordflow}{if} (!obstacle-\/>isAlive()) \{}
+\DoxyCodeLine{200                     \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}.remove(obstacle);}
+\DoxyCodeLine{201                     \textcolor{keyword}{delete} obstacle;}
+\DoxyCodeLine{202                 \}}
+\DoxyCodeLine{203                 \textcolor{keywordflow}{return};}
+\DoxyCodeLine{204             \}}
+\DoxyCodeLine{205         \}}
+\DoxyCodeLine{206 }
+\DoxyCodeLine{207         \textcolor{keywordflow}{if} (p.y() < -\/\mbox{\hyperlink{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}{gridHeight}}/2) \{}
+\DoxyCodeLine{208             \textcolor{keyword}{function}-\/>removePointsAfterCutoff(cutoff);}
+\DoxyCodeLine{209             \textcolor{keywordflow}{return};}
+\DoxyCodeLine{210         \}}
+\DoxyCodeLine{211 }
+\DoxyCodeLine{212         \textcolor{keywordflow}{if} (p.y() > \mbox{\hyperlink{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}{gridHeight}}/2) \{}
+\DoxyCodeLine{213             \textcolor{keyword}{function}-\/>removePointsAfterCutoff(cutoff);}
+\DoxyCodeLine{214             \textcolor{keywordflow}{return};}
+\DoxyCodeLine{215         \}}
+\DoxyCodeLine{216 }
+\DoxyCodeLine{217         cutoff++;}
+\DoxyCodeLine{218     \}}
+\DoxyCodeLine{219 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 10
+Here is the caller graph for this function\+:
+% FIG 11
+\mbox{\Hypertarget{classWarGame_a42f600335daaa8be4513a1da25f2bb32}\label{classWarGame_a42f600335daaa8be4513a1da25f2bb32}} 
+\index{WarGame@{WarGame}!createObstacleJsonArray@{createObstacleJsonArray}}
+\index{createObstacleJsonArray@{createObstacleJsonArray}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{createObstacleJsonArray()}{createObstacleJsonArray()}}
+{\footnotesize\ttfamily void War\+Game\+::create\+Obstacle\+Json\+Array (\begin{DoxyParamCaption}\item[{QJson\+Array $\ast$}]{obstacles\+Json }\end{DoxyParamCaption})}
+
+
+
+Definition at line 79 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{80 \{}
+\DoxyCodeLine{81     \textcolor{keywordflow}{for} (\mbox{\hyperlink{classObstacle}{Obstacle}} *o : \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}})\{}
+\DoxyCodeLine{82         QJsonObject obstacleObject = o-\/>createJson();}
+\DoxyCodeLine{83         obstaclesJson-\/>append(obstacleObject);}
+\DoxyCodeLine{84     \}}
+\DoxyCodeLine{85 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 12
+\mbox{\Hypertarget{classWarGame_a9fea668280700e9e9ac29d1d541bc7ca}\label{classWarGame_a9fea668280700e9e9ac29d1d541bc7ca}} 
+\index{WarGame@{WarGame}!drawCanvas@{drawCanvas}}
+\index{drawCanvas@{drawCanvas}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{drawCanvas()}{drawCanvas()}}
+{\footnotesize\ttfamily void War\+Game\+::draw\+Canvas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 316 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{316                          \{}
+\DoxyCodeLine{317 }
+\DoxyCodeLine{318     \mbox{\hyperlink{classPlayerNode}{PlayerNode}} *pn0 = \textcolor{keyword}{new} \mbox{\hyperlink{classPlayerNode}{PlayerNode}}(\mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}});}
+\DoxyCodeLine{319     emit \mbox{\hyperlink{classWarGame_aba5d6a177178b4495ac644cdf52b7a51}{newPlayerIsSet}}(pn0);}
+\DoxyCodeLine{320 }
+\DoxyCodeLine{321     \mbox{\hyperlink{classPlayerNode}{PlayerNode}} *pn1 = \textcolor{keyword}{new} \mbox{\hyperlink{classPlayerNode}{PlayerNode}}(\mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}});}
+\DoxyCodeLine{322     emit \mbox{\hyperlink{classWarGame_aba5d6a177178b4495ac644cdf52b7a51}{newPlayerIsSet}}(pn1);}
+\DoxyCodeLine{323 }
+\DoxyCodeLine{324     \textcolor{keywordflow}{for}(\mbox{\hyperlink{classObstacle}{Obstacle}}* o : \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}) \{}
+\DoxyCodeLine{325         \mbox{\hyperlink{classObstacleNode}{ObstacleNode}} *on = \textcolor{keyword}{new} \mbox{\hyperlink{classObstacleNode}{ObstacleNode}}(o);}
+\DoxyCodeLine{326         emit \mbox{\hyperlink{classWarGame_a07f179f3e9b057b8c3f1747af9ffd65c}{newObstacleIsSet}}(on);}
+\DoxyCodeLine{327     \}}
+\DoxyCodeLine{328 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 13
+\mbox{\Hypertarget{classWarGame_a010648f5e069cc121fdfa2af106fc79a}\label{classWarGame_a010648f5e069cc121fdfa2af106fc79a}} 
+\index{WarGame@{WarGame}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool War\+Game\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 487 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{487                                                     \{}
+\DoxyCodeLine{488     \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{489         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{490         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_aae91519c50c8352f8837f4def19b763e}{fireStyle}}+\textcolor{stringliteral}{"{}border: 7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{491     \}}
+\DoxyCodeLine{492     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{493         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{494         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_a7bcae9c729c0b3ca2c95f18f01b9665b}{quitStyle}}+\textcolor{stringliteral}{"{}border: 7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{495     \}}
+\DoxyCodeLine{496     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{497         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{498         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_ae3bf03aaec635d3f6d8555e959538aea}{chatStyle}}+\textcolor{stringliteral}{"{}border: 3px solid;"{}});}
+\DoxyCodeLine{499     \}}
+\DoxyCodeLine{500     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{501         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{502         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_a6e14ce10632589d6a286c32b601e13db}{backStyle}}+\textcolor{stringliteral}{"{}border: 7px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{503     \}}
+\DoxyCodeLine{504     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{505         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_aae91519c50c8352f8837f4def19b763e}{fireStyle}});}
+\DoxyCodeLine{506     \}}
+\DoxyCodeLine{507     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{508         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a96fd210a3fb2a99604fc490ff2629c21}{quit\_war\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_a7bcae9c729c0b3ca2c95f18f01b9665b}{quitStyle}});}
+\DoxyCodeLine{509     \}}
+\DoxyCodeLine{510     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{511         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a2bba8278e2296ce1f14df9169d100297}{chat\_send\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_ae3bf03aaec635d3f6d8555e959538aea}{chatStyle}});}
+\DoxyCodeLine{512     \}}
+\DoxyCodeLine{513     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{514         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aea71f855a665da2d9de58daaf96d0099}{help\_war\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarGame_a6e14ce10632589d6a286c32b601e13db}{backStyle}});}
+\DoxyCodeLine{515 }
+\DoxyCodeLine{516     \}}
+\DoxyCodeLine{517 }
+\DoxyCodeLine{518     \textcolor{keywordflow}{return} QDialog::eventFilter(obj,event);}
+\DoxyCodeLine{519 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_a598e03fb2046d16362c9190084ba47a3}\label{classWarGame_a598e03fb2046d16362c9190084ba47a3}} 
+\index{WarGame@{WarGame}!extractPlayerJson@{extractPlayerJson}}
+\index{extractPlayerJson@{extractPlayerJson}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{extractPlayerJson()}{extractPlayerJson()}}
+{\footnotesize\ttfamily void War\+Game\+::extract\+Player\+Json (\begin{DoxyParamCaption}\item[{QJson\+Object}]{json\+Obj }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classWarGame_ac5077fa293b57150db01121d3fb73328}\label{classWarGame_ac5077fa293b57150db01121d3fb73328}} 
+\index{WarGame@{WarGame}!fireFunction@{fireFunction}}
+\index{fireFunction@{fireFunction}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{fireFunction}{fireFunction}}
+{\footnotesize\ttfamily void War\+Game\+::fire\+Function (\begin{DoxyParamCaption}\item[{std\+::string}]{f\+String }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 128 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{129 \{}
+\DoxyCodeLine{130 }
+\DoxyCodeLine{131     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setText(\textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{132     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{133     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{134 }
+\DoxyCodeLine{135     QPointF firePosition = \mbox{\hyperlink{classWarGame_ac0ea392d4ba8eada610693fc78039d58}{getFirePosition}}();}
+\DoxyCodeLine{136     \mbox{\hyperlink{classFunction}{Function}}* \textcolor{keyword}{function} = \textcolor{keyword}{new} \mbox{\hyperlink{classFunction}{Function}}(fString, firePosition.x());}
+\DoxyCodeLine{137 }
+\DoxyCodeLine{138     \textcolor{keyword}{function}-\/>translatePointsPlayerView(0, firePosition.y());}
+\DoxyCodeLine{139 }
+\DoxyCodeLine{140     \mbox{\hyperlink{classWarGame_a6416022e4d8f521879e0589f92416d6c}{collisionDetection}}(\textcolor{keyword}{function});}
+\DoxyCodeLine{141 }
+\DoxyCodeLine{142     \textcolor{keyword}{function}-\/>scaleToCanvas(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>width(), \mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>height(), \textcolor{keyword}{dynamic\_cast<}\mbox{\hyperlink{classCanvas}{Canvas}} *\textcolor{keyword}{>}(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}})-\/>\mbox{\hyperlink{classCanvas_a3b20fb06937bd760985f56d96af00765}{gridWidth}}());}
+\DoxyCodeLine{143     \textcolor{keyword}{function}-\/>translatePointsObserverView(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>width()/2, \mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>height()/2);}
+\DoxyCodeLine{144 }
+\DoxyCodeLine{145     QRectF sceneRect = QRectF(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>sceneRect());}
+\DoxyCodeLine{146     \mbox{\hyperlink{classFunctionNode}{FunctionNode}}* node = \textcolor{keyword}{new} \mbox{\hyperlink{classFunctionNode}{FunctionNode}}(\textcolor{keyword}{function}, sceneRect.width(), sceneRect.height());}
+\DoxyCodeLine{147 }
+\DoxyCodeLine{148     emit \mbox{\hyperlink{classWarGame_a0d13e99e33f73448cf9af61b904f2f2c}{newFunctionIsSet}}(node);}
+\DoxyCodeLine{149 }
+\DoxyCodeLine{150 }
+\DoxyCodeLine{151     QTimer::singleShot(2000, [\textcolor{keyword}{this}, \textcolor{keyword}{function}]() \{}
+\DoxyCodeLine{152         \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_a2663eae2da578b7dc400add5173ec4c2}{playerWinner}} != \textcolor{keyword}{nullptr}) \{}
+\DoxyCodeLine{153             \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}}-\/>\mbox{\hyperlink{classWinner_a086d7c49bc1e62f4342991cf0308f5fc}{setWinnerName}}(\mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_abd45f38fd06d7062843b8ddee97c0770}{name}}());}
+\DoxyCodeLine{154             \mbox{\hyperlink{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}{ptrWinner}}-\/>show();}
+\DoxyCodeLine{155             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{156             \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDisabled(\textcolor{keyword}{true});}
+\DoxyCodeLine{157             emit \mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{cleanUpCanvas}}();}
+\DoxyCodeLine{158         \}}
+\DoxyCodeLine{159         \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{160             \mbox{\hyperlink{classWarGame_aa5014c39c95c7a4f37b909e7909fa148}{switchPlayer}}();}
+\DoxyCodeLine{161             \textcolor{keywordflow}{if}((\mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}} \&\& \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}} == 0) || (!\mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}} \&\& \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}} == 1)) \{}
+\DoxyCodeLine{162                 \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>setDisabled(\textcolor{keyword}{false});}
+\DoxyCodeLine{163                 \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_aba1dfc3ee6b427c4e0eba73bd63b7290}{fire\_war\_button}}-\/>setDisabled(\textcolor{keyword}{false});}
+\DoxyCodeLine{164             \}}
+\DoxyCodeLine{165         \}}
+\DoxyCodeLine{166 }
+\DoxyCodeLine{167         \textcolor{keyword}{delete} \textcolor{keyword}{function};}
+\DoxyCodeLine{168     \});}
+\DoxyCodeLine{169 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 14
+Here is the caller graph for this function\+:
+% FIG 15
+\mbox{\Hypertarget{classWarGame_a89d73d0a0f03cfcd6ab34ece4ce25d77}\label{classWarGame_a89d73d0a0f03cfcd6ab34ece4ce25d77}} 
+\index{WarGame@{WarGame}!flipCanvas@{flipCanvas}}
+\index{flipCanvas@{flipCanvas}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{flipCanvas()}{flipCanvas()}}
+{\footnotesize\ttfamily void War\+Game\+::flip\+Canvas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 305 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{305                          \{}
+\DoxyCodeLine{306     \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_a0a923e56d80fb307e50149532490dcf0}{flipX}}();}
+\DoxyCodeLine{307     \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_a0a923e56d80fb307e50149532490dcf0}{flipX}}();}
+\DoxyCodeLine{308 }
+\DoxyCodeLine{309     \textcolor{keywordflow}{for}(\mbox{\hyperlink{classObstacle}{Obstacle}}* o : \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}) \{}
+\DoxyCodeLine{310         o-\/>flipX();}
+\DoxyCodeLine{311     \}}
+\DoxyCodeLine{312 }
+\DoxyCodeLine{313     emit \mbox{\hyperlink{classWarGame_a87baed781eb9b06dda1cc7141b568812}{cleanUpCanvas}}();}
+\DoxyCodeLine{314 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 16
+Here is the caller graph for this function\+:
+% FIG 17
+\mbox{\Hypertarget{classWarGame_a7408f837478634cdad5dacb82bbb9a79}\label{classWarGame_a7408f837478634cdad5dacb82bbb9a79}} 
+\index{WarGame@{WarGame}!gameEnded@{gameEnded}}
+\index{gameEnded@{gameEnded}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{gameEnded}{gameEnded}}
+{\footnotesize\ttfamily void War\+Game\+::game\+Ended (\begin{DoxyParamCaption}\item[{QString}]{winner\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 416 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{417 \{}
+\DoxyCodeLine{418     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{419     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 7, \_a);}
+\DoxyCodeLine{420 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_aff65a9ad7c6db6a0aeb5e03ca590c89f}\label{classWarGame_aff65a9ad7c6db6a0aeb5e03ca590c89f}} 
+\index{WarGame@{WarGame}!generateObstacles@{generateObstacles}}
+\index{generateObstacles@{generateObstacles}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{generateObstacles()}{generateObstacles()}}
+{\footnotesize\ttfamily void War\+Game\+::generate\+Obstacles (\begin{DoxyParamCaption}\item[{int}]{width,  }\item[{int}]{height }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 227 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{228 \{}
+\DoxyCodeLine{229     \textcolor{keywordtype}{int} numOfObstacles = 1 + QRandomGenerator::global()-\/>bounded(10);}
+\DoxyCodeLine{230     \textcolor{keywordtype}{int} generatedObstacles = 0;}
+\DoxyCodeLine{231     \textcolor{keywordflow}{while}(generatedObstacles < numOfObstacles) \{}
+\DoxyCodeLine{232         \mbox{\hyperlink{classObstacle}{Obstacle}}* obstacle = \textcolor{keyword}{new} \mbox{\hyperlink{classObstacle}{Obstacle}}();}
+\DoxyCodeLine{233 }
+\DoxyCodeLine{234         obstacle-\/>\mbox{\hyperlink{classObstacle_acc1ee50161fe1a176c734e17ba2babba}{setCenter}}(\mbox{\hyperlink{classWarGame_a60ea8450b3a8fa2fe47684398dbe195f}{randomPoint}}(width, height, 1.0));}
+\DoxyCodeLine{235         \textcolor{keywordtype}{double} newDiameter = obstacle-\/>\mbox{\hyperlink{classObstacle_a454528bc863259eaf54d2cea2993485d}{generateDiameter}}();}
+\DoxyCodeLine{236         obstacle-\/>\mbox{\hyperlink{classObstacle_a10f7a83b3e075901aaac1dd372c3cf2c}{setDiameter}}(newDiameter);}
+\DoxyCodeLine{237 }
+\DoxyCodeLine{238         \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_aad55937bd3bdfab0f4c3c5cb61fb1666}{allowedObstacle}}(obstacle)) \{}
+\DoxyCodeLine{239             \mbox{\hyperlink{classWarGame_ad134aac7f621a83ff21be922c7f03db0}{obstacles}}.insert(obstacle);}
+\DoxyCodeLine{240             generatedObstacles++;}
+\DoxyCodeLine{241         \} \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{242             \textcolor{keyword}{delete} obstacle;}
+\DoxyCodeLine{243         \}}
+\DoxyCodeLine{244     \}}
+\DoxyCodeLine{245 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 18
+Here is the caller graph for this function\+:
+% FIG 19
+\mbox{\Hypertarget{classWarGame_a0b1842113fb9404b7a85c4598962dce6}\label{classWarGame_a0b1842113fb9404b7a85c4598962dce6}} 
+\index{WarGame@{WarGame}!generatePlayer@{generatePlayer}}
+\index{generatePlayer@{generatePlayer}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{generatePlayer()}{generatePlayer()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classPlayer}{Player}} $\ast$ War\+Game\+::generate\+Player (\begin{DoxyParamCaption}\item[{QString}]{name,  }\item[{int}]{width,  }\item[{int}]{height }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 256 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{257 \{}
+\DoxyCodeLine{258     \mbox{\hyperlink{classPlayer}{Player}} *player = \textcolor{keyword}{new} \mbox{\hyperlink{classPlayer}{Player}}(name);}
+\DoxyCodeLine{259 }
+\DoxyCodeLine{260     \textcolor{comment}{// generise playera tkd se ne sece sa borderima}}
+\DoxyCodeLine{261     QPointF playerPos = \mbox{\hyperlink{classWarGame_a60ea8450b3a8fa2fe47684398dbe195f}{randomPoint}}(width -\/ player-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}(), height -\/ 2*player-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}(), 0.2);}
+\DoxyCodeLine{262     player-\/>\mbox{\hyperlink{classPlayer_a0fc9cdbf042c075b93a817f0c366fc2f}{setCoordinates}}(playerPos);}
+\DoxyCodeLine{263 }
+\DoxyCodeLine{264     \textcolor{keywordflow}{return} player;}
+\DoxyCodeLine{265 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 20
+Here is the caller graph for this function\+:
+% FIG 21
+\mbox{\Hypertarget{classWarGame_ac0ea392d4ba8eada610693fc78039d58}\label{classWarGame_ac0ea392d4ba8eada610693fc78039d58}} 
+\index{WarGame@{WarGame}!getFirePosition@{getFirePosition}}
+\index{getFirePosition@{getFirePosition}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{getFirePosition()}{getFirePosition()}}
+{\footnotesize\ttfamily QPointF War\+Game\+::get\+Fire\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 171 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{171                                  \{}
+\DoxyCodeLine{172     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}} == 0)}
+\DoxyCodeLine{173         \textcolor{keywordflow}{return} QPointF(\mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().x() + \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}()/2, \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().y());}
+\DoxyCodeLine{174     \textcolor{keywordflow}{else}}
+\DoxyCodeLine{175         \textcolor{keywordflow}{return} QPointF(\mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().x() + \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_af77077e3956f161c889868e4fb522102}{diameter}}()/2, \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_ae78ca4f98f4a24aa2d6ec0561b72d29f}{coordinate}}().y());}
+\DoxyCodeLine{176 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 22
+Here is the caller graph for this function\+:
+% FIG 23
+\mbox{\Hypertarget{classWarGame_aacc65b506bda12507b0d835735c9a963}\label{classWarGame_aacc65b506bda12507b0d835735c9a963}} 
+\index{WarGame@{WarGame}!helpWarClicked@{helpWarClicked}}
+\index{helpWarClicked@{helpWarClicked}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{helpWarClicked}{helpWarClicked}}
+{\footnotesize\ttfamily void War\+Game\+::help\+War\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 370 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{371 \{}
+\DoxyCodeLine{372     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{373 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_aba4011e8172149614fd379a6d5920660}\label{classWarGame_aba4011e8172149614fd379a6d5920660}} 
+\index{WarGame@{WarGame}!inputTaken@{inputTaken}}
+\index{inputTaken@{inputTaken}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{inputTaken}{inputTaken}}
+{\footnotesize\ttfamily void War\+Game\+::input\+Taken (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 471 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{472 \{}
+\DoxyCodeLine{473     QJsonObject msgData;}
+\DoxyCodeLine{474     msgData[\textcolor{stringliteral}{"{}type"{}}] = \textcolor{stringliteral}{"{}func"{}};}
+\DoxyCodeLine{475     msgData[\textcolor{stringliteral}{"{}player"{}}] = \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}}();}
+\DoxyCodeLine{476     msgData[\textcolor{stringliteral}{"{}data"{}}] = \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a33c4b705507cf570a339fad5fc098810}{leFunctionInput}}-\/>text();}
+\DoxyCodeLine{477     QJsonDocument jsonDocument(msgData);}
+\DoxyCodeLine{478     QString msgString = jsonDocument.toJson();}
+\DoxyCodeLine{479     \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afb437a9341f10d6f8199f0c413ef7508}{sendData}}(msgString);}
+\DoxyCodeLine{480 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 24
+Here is the caller graph for this function\+:
+% FIG 25
+\mbox{\Hypertarget{classWarGame_a0c17b47cb1930209c0d38f6a28862546}\label{classWarGame_a0c17b47cb1930209c0d38f6a28862546}} 
+\index{WarGame@{WarGame}!isPointInCircle@{isPointInCircle}}
+\index{isPointInCircle@{isPointInCircle}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{isPointInCircle()}{isPointInCircle()}}
+{\footnotesize\ttfamily bool War\+Game\+::is\+Point\+In\+Circle (\begin{DoxyParamCaption}\item[{QPointF}]{p,  }\item[{QPointF}]{center,  }\item[{double}]{radius }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 221 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{221                                                                       \{}
+\DoxyCodeLine{222     \textcolor{keywordtype}{double} distance = std::sqrt(std::pow(p.x() -\/ center.x(), 2) + std::pow(p.y() -\/ center.y(), 2));}
+\DoxyCodeLine{223     \textcolor{keywordflow}{return} distance < radius;}
+\DoxyCodeLine{224 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 26
+\mbox{\Hypertarget{classWarGame_a0d13e99e33f73448cf9af61b904f2f2c}\label{classWarGame_a0d13e99e33f73448cf9af61b904f2f2c}} 
+\index{WarGame@{WarGame}!newFunctionIsSet@{newFunctionIsSet}}
+\index{newFunctionIsSet@{newFunctionIsSet}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{newFunctionIsSet}{newFunctionIsSet}}
+{\footnotesize\ttfamily void War\+Game\+::new\+Function\+Is\+Set (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFunctionNode}{Function\+Node}} $\ast$}]{function\+Node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 390 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{391 \{}
+\DoxyCodeLine{392     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{393     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 3, \_a);}
+\DoxyCodeLine{394 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 27
+\mbox{\Hypertarget{classWarGame_a07f179f3e9b057b8c3f1747af9ffd65c}\label{classWarGame_a07f179f3e9b057b8c3f1747af9ffd65c}} 
+\index{WarGame@{WarGame}!newObstacleIsSet@{newObstacleIsSet}}
+\index{newObstacleIsSet@{newObstacleIsSet}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{newObstacleIsSet}{newObstacleIsSet}}
+{\footnotesize\ttfamily void War\+Game\+::new\+Obstacle\+Is\+Set (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classObstacleNode}{Obstacle\+Node}} $\ast$}]{obstacle\+Node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 383 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{384 \{}
+\DoxyCodeLine{385     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{386     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 2, \_a);}
+\DoxyCodeLine{387 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 28
+\mbox{\Hypertarget{classWarGame_aba5d6a177178b4495ac644cdf52b7a51}\label{classWarGame_aba5d6a177178b4495ac644cdf52b7a51}} 
+\index{WarGame@{WarGame}!newPlayerIsSet@{newPlayerIsSet}}
+\index{newPlayerIsSet@{newPlayerIsSet}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{newPlayerIsSet}{newPlayerIsSet}}
+{\footnotesize\ttfamily void War\+Game\+::new\+Player\+Is\+Set (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classPlayerNode}{Player\+Node}} $\ast$}]{player\+Node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 376 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{377 \{}
+\DoxyCodeLine{378     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{379     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 1, \_a);}
+\DoxyCodeLine{380 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 29
+\mbox{\Hypertarget{classWarGame_a55941a4662ac215c5f01c1611e4a2554}\label{classWarGame_a55941a4662ac215c5f01c1611e4a2554}} 
+\index{WarGame@{WarGame}!on\_help\_war\_button\_clicked@{on\_help\_war\_button\_clicked}}
+\index{on\_help\_war\_button\_clicked@{on\_help\_war\_button\_clicked}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{on\_help\_war\_button\_clicked}{on\_help\_war\_button\_clicked}}
+{\footnotesize\ttfamily void War\+Game\+::on\+\_\+help\+\_\+war\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 330 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{331 \{}
+\DoxyCodeLine{332     \mbox{\hyperlink{classWarGame_a409412381147848f9209dc8aaeead546}{ptrHelp}}-\/>show();}
+\DoxyCodeLine{333     \mbox{\hyperlink{classWarGame_a409412381147848f9209dc8aaeead546}{ptrHelp}}-\/>setWindowState(Qt::WindowState::WindowActive);}
+\DoxyCodeLine{334 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_a4e386fc2a050a08d049f9237fe7603c2}\label{classWarGame_a4e386fc2a050a08d049f9237fe7603c2}} 
+\index{WarGame@{WarGame}!on\_quit\_war\_button\_clicked@{on\_quit\_war\_button\_clicked}}
+\index{on\_quit\_war\_button\_clicked@{on\_quit\_war\_button\_clicked}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{on\_quit\_war\_button\_clicked}{on\_quit\_war\_button\_clicked}}
+{\footnotesize\ttfamily void War\+Game\+::on\+\_\+quit\+\_\+war\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 466 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{467 \{}
+\DoxyCodeLine{468     \mbox{\hyperlink{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}{ptrCheck}}-\/>show();}
+\DoxyCodeLine{469 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_a60ea8450b3a8fa2fe47684398dbe195f}\label{classWarGame_a60ea8450b3a8fa2fe47684398dbe195f}} 
+\index{WarGame@{WarGame}!randomPoint@{randomPoint}}
+\index{randomPoint@{randomPoint}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{randomPoint()}{randomPoint()}}
+{\footnotesize\ttfamily QPointF War\+Game\+::random\+Point (\begin{DoxyParamCaption}\item[{int}]{width,  }\item[{int}]{height,  }\item[{double}]{player\+Or\+Obstacle }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 268 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{269 \{}
+\DoxyCodeLine{270 }
+\DoxyCodeLine{271     \textcolor{keywordtype}{float} xCoord = QRandomGenerator::global()-\/>generateDouble();}
+\DoxyCodeLine{272     xCoord = -\/width / 2 + xCoord * areaPercent * width;}
+\DoxyCodeLine{273 }
+\DoxyCodeLine{274     \textcolor{keywordtype}{float} yCoord = QRandomGenerator::global()-\/>generateDouble();}
+\DoxyCodeLine{275     yCoord = -\/height / 2 + yCoord * height;}
+\DoxyCodeLine{276 }
+\DoxyCodeLine{277     QPointF pointF(xCoord, yCoord);}
+\DoxyCodeLine{278 }
+\DoxyCodeLine{279     \textcolor{keywordflow}{return} pointF;}
+\DoxyCodeLine{280 }
+\DoxyCodeLine{281 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 30
+\mbox{\Hypertarget{classWarGame_a028036cdcb27e5735e6e0aeff746458c}\label{classWarGame_a028036cdcb27e5735e6e0aeff746458c}} 
+\index{WarGame@{WarGame}!sendMessage@{sendMessage}}
+\index{sendMessage@{sendMessage}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{sendMessage()}{sendMessage()}}
+{\footnotesize\ttfamily void War\+Game\+::send\+Message (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 445 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{446 \{}
+\DoxyCodeLine{447     \textcolor{keywordflow}{if} (\mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_aea448e755f8b70b7ae799c77cdc89f4a}{getStatus}}()) \{}
+\DoxyCodeLine{448         \textcolor{comment}{// The socket is connected, proceed with sending the message}}
+\DoxyCodeLine{449         QString message = \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a9d5df3fb650e4281e9d73d1742de307b}{chat\_lineEdit}}-\/>text();}
+\DoxyCodeLine{450         QJsonObject msgData;}
+\DoxyCodeLine{451         msgData[\textcolor{stringliteral}{"{}type"{}}] = \textcolor{stringliteral}{"{}msg"{}};}
+\DoxyCodeLine{452         msgData[\textcolor{stringliteral}{"{}message"{}}] = message;}
+\DoxyCodeLine{453         msgData[\textcolor{stringliteral}{"{}name"{}}] = \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}}();}
+\DoxyCodeLine{454         QJsonDocument jsonDocument(msgData);}
+\DoxyCodeLine{455         QString msgString = jsonDocument.toJson();}
+\DoxyCodeLine{456         \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afb437a9341f10d6f8199f0c413ef7508}{sendData}}(msgString);}
+\DoxyCodeLine{457         \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a9d5df3fb650e4281e9d73d1742de307b}{chat\_lineEdit}}-\/>clear();}
+\DoxyCodeLine{458 }
+\DoxyCodeLine{459     \} \textcolor{keywordflow}{else} \{}
+\DoxyCodeLine{460         \textcolor{comment}{// Handle the case when the socket is not connected}}
+\DoxyCodeLine{461         qDebug() << \textcolor{stringliteral}{"{}Socket is not connected!"{}};}
+\DoxyCodeLine{462     \}}
+\DoxyCodeLine{463 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 31
+Here is the caller graph for this function\+:
+% FIG 32
+\mbox{\Hypertarget{classWarGame_a3aa9b7977d5af5f69edc02d97a1c5336}\label{classWarGame_a3aa9b7977d5af5f69edc02d97a1c5336}} 
+\index{WarGame@{WarGame}!setCanvas@{setCanvas}}
+\index{setCanvas@{setCanvas}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{setCanvas()}{setCanvas()}}
+{\footnotesize\ttfamily void War\+Game\+::set\+Canvas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 87 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{88 \{}
+\DoxyCodeLine{89     \mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}}-\/>setSceneRect(\mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>rect());}
+\DoxyCodeLine{90 }
+\DoxyCodeLine{91     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>setBackgroundBrush(QBrush(Qt::white));}
+\DoxyCodeLine{92     \mbox{\hyperlink{classWarGame_a4f55589528e60a5dd84e005e5b06e317}{ui}}-\/>\mbox{\hyperlink{classUi__WarGame_a89c45467b7ecfba83a3b66e746d86dcf}{gvCanvas}}-\/>setScene(\mbox{\hyperlink{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}{m\_canvas}});}
+\DoxyCodeLine{93 }
+\DoxyCodeLine{94     emit \mbox{\hyperlink{classWarGame_a4bd8e5686497069c43339a18b1831668}{setCoordinateSystem}}();}
+\DoxyCodeLine{95 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 33
+\mbox{\Hypertarget{classWarGame_a20343abff5956954b06f0366bde64a37}\label{classWarGame_a20343abff5956954b06f0366bde64a37}} 
+\index{WarGame@{WarGame}!setClient@{setClient}}
+\index{setClient@{setClient}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{setClient()}{setClient()}}
+{\footnotesize\ttfamily void War\+Game\+::set\+Client (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classClient}{Client}} $\ast$}]{new\+Client }\end{DoxyParamCaption})}
+
+
+
+Definition at line 440 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{441 \{}
+\DoxyCodeLine{442     \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}} = newClient;}
+\DoxyCodeLine{443 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_a4bd8e5686497069c43339a18b1831668}\label{classWarGame_a4bd8e5686497069c43339a18b1831668}} 
+\index{WarGame@{WarGame}!setCoordinateSystem@{setCoordinateSystem}}
+\index{setCoordinateSystem@{setCoordinateSystem}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{setCoordinateSystem}{setCoordinateSystem}}
+{\footnotesize\ttfamily void War\+Game\+::set\+Coordinate\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 397 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{398 \{}
+\DoxyCodeLine{399     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 4, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{400 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 34
+\mbox{\Hypertarget{classWarGame_ab104d0afe20ea737a3284dc399f12970}\label{classWarGame_ab104d0afe20ea737a3284dc399f12970}} 
+\index{WarGame@{WarGame}!setFromCreate@{setFromCreate}}
+\index{setFromCreate@{setFromCreate}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{setFromCreate()}{setFromCreate()}}
+{\footnotesize\ttfamily void War\+Game\+::set\+From\+Create (\begin{DoxyParamCaption}\item[{bool}]{new\+From\+Create }\end{DoxyParamCaption})}
+
+
+
+Definition at line 482 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{483 \{}
+\DoxyCodeLine{484     \mbox{\hyperlink{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}{m\_fromCreate}} = newFromCreate;}
+\DoxyCodeLine{485 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_ab0198196a6e01455d42ad8297c0eea7c}\label{classWarGame_ab0198196a6e01455d42ad8297c0eea7c}} 
+\index{WarGame@{WarGame}!setUpGame@{setUpGame}}
+\index{setUpGame@{setUpGame}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{setUpGame}{setUpGame}}
+{\footnotesize\ttfamily void War\+Game\+::set\+Up\+Game (\begin{DoxyParamCaption}\item[{QString}]{set\+Up\+Data\+String }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 409 of file moc\+\_\+wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{410 \{}
+\DoxyCodeLine{411     \textcolor{keywordtype}{void} *\_a[] = \{ \textcolor{keyword}{nullptr}, \textcolor{keyword}{const\_cast<}\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const }\textcolor{keywordtype}{void}*\textcolor{keyword}{>}(std::addressof(\_t1))) \};}
+\DoxyCodeLine{412     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 6, \_a);}
+\DoxyCodeLine{413 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarGame_ad2d5b2fc0cdf6ade916f95a1afb3695e}\label{classWarGame_ad2d5b2fc0cdf6ade916f95a1afb3695e}} 
+\index{WarGame@{WarGame}!startWarGame@{startWarGame}}
+\index{startWarGame@{startWarGame}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{startWarGame()}{startWarGame()}}
+{\footnotesize\ttfamily void War\+Game\+::start\+War\+Game (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 97 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{98 \{}
+\DoxyCodeLine{99     \mbox{\hyperlink{classWarGame_a3aa9b7977d5af5f69edc02d97a1c5336}{setCanvas}}();}
+\DoxyCodeLine{100 }
+\DoxyCodeLine{101     \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}} = \mbox{\hyperlink{classWarGame_a0b1842113fb9404b7a85c4598962dce6}{generatePlayer}}(\mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afc0a297740f0901c455354d24f186dcb}{name}}(), \mbox{\hyperlink{classWarGame_adfa53da2b10db93716210e72d8a0e5bf}{gridWidth}}, \mbox{\hyperlink{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}{gridHeight}});}
+\DoxyCodeLine{102 }
+\DoxyCodeLine{103     \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}} = \mbox{\hyperlink{classWarGame_a0b1842113fb9404b7a85c4598962dce6}{generatePlayer}}(\textcolor{stringliteral}{"{}Player 2"{}}, \mbox{\hyperlink{classWarGame_adfa53da2b10db93716210e72d8a0e5bf}{gridWidth}}, \mbox{\hyperlink{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}{gridHeight}});}
+\DoxyCodeLine{104     \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_a0a923e56d80fb307e50149532490dcf0}{flipX}}();}
+\DoxyCodeLine{105 }
+\DoxyCodeLine{106     \mbox{\hyperlink{classWarGame_aff65a9ad7c6db6a0aeb5e03ca590c89f}{generateObstacles}}(\mbox{\hyperlink{classWarGame_adfa53da2b10db93716210e72d8a0e5bf}{gridWidth}}, \mbox{\hyperlink{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}{gridHeight}});}
+\DoxyCodeLine{107 }
+\DoxyCodeLine{108     QJsonObject player0Json = \mbox{\hyperlink{classWarGame_ab24ca21529145e9d87bffff99cd51f15}{player0}}-\/>\mbox{\hyperlink{classPlayer_a6c026781f7e37f51a115cfb97b0f9200}{createJson}}();}
+\DoxyCodeLine{109     QJsonObject player1Json = \mbox{\hyperlink{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}{player1}}-\/>\mbox{\hyperlink{classPlayer_a6c026781f7e37f51a115cfb97b0f9200}{createJson}}();}
+\DoxyCodeLine{110 }
+\DoxyCodeLine{111     QJsonArray obstaclesArray;}
+\DoxyCodeLine{112 }
+\DoxyCodeLine{113     \mbox{\hyperlink{classWarGame_a42f600335daaa8be4513a1da25f2bb32}{createObstacleJsonArray}}(\&obstaclesArray);}
+\DoxyCodeLine{114 }
+\DoxyCodeLine{115     QJsonObject setUpData;}
+\DoxyCodeLine{116     setUpData[\textcolor{stringliteral}{"{}type"{}}] = \textcolor{stringliteral}{"{}setUpData"{}};}
+\DoxyCodeLine{117     setUpData[\textcolor{stringliteral}{"{}player0"{}}] = player0Json;}
+\DoxyCodeLine{118     setUpData[\textcolor{stringliteral}{"{}player1"{}}] = player1Json;}
+\DoxyCodeLine{119     setUpData[\textcolor{stringliteral}{"{}obstacles"{}}] = obstaclesArray;}
+\DoxyCodeLine{120     QJsonDocument jsonDocument(setUpData);}
+\DoxyCodeLine{121     QString setUpDataString = jsonDocument.toJson();}
+\DoxyCodeLine{122 }
+\DoxyCodeLine{123     \mbox{\hyperlink{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}{m\_client}}-\/>\mbox{\hyperlink{classClient_afb437a9341f10d6f8199f0c413ef7508}{sendData}}(setUpDataString);}
+\DoxyCodeLine{124 }
+\DoxyCodeLine{125 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 35
+Here is the caller graph for this function\+:
+% FIG 36
+\mbox{\Hypertarget{classWarGame_aa5014c39c95c7a4f37b909e7909fa148}\label{classWarGame_aa5014c39c95c7a4f37b909e7909fa148}} 
+\index{WarGame@{WarGame}!switchPlayer@{switchPlayer}}
+\index{switchPlayer@{switchPlayer}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{switchPlayer()}{switchPlayer()}}
+{\footnotesize\ttfamily void War\+Game\+::switch\+Player (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 298 of file wargame.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{299 \{}
+\DoxyCodeLine{300     \mbox{\hyperlink{classWarGame_a89d73d0a0f03cfcd6ab34ece4ce25d77}{flipCanvas}}();}
+\DoxyCodeLine{301     \mbox{\hyperlink{classWarGame_a9fea668280700e9e9ac29d1d541bc7ca}{drawCanvas}}();}
+\DoxyCodeLine{302     \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}} = 1 -\/ \mbox{\hyperlink{classWarGame_a547da145781e040295dc87ee03f80bf2}{currentPlayer}};}
+\DoxyCodeLine{303 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 37
+Here is the caller graph for this function\+:
+% FIG 38
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classWarGame_a6e14ce10632589d6a286c32b601e13db}\label{classWarGame_a6e14ce10632589d6a286c32b601e13db}} 
+\index{WarGame@{WarGame}!backStyle@{backStyle}}
+\index{backStyle@{backStyle}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{backStyle}{backStyle}}
+{\footnotesize\ttfamily QString War\+Game\+::back\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 100 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_ae3bf03aaec635d3f6d8555e959538aea}\label{classWarGame_ae3bf03aaec635d3f6d8555e959538aea}} 
+\index{WarGame@{WarGame}!chatStyle@{chatStyle}}
+\index{chatStyle@{chatStyle}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{chatStyle}{chatStyle}}
+{\footnotesize\ttfamily QString War\+Game\+::chat\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 103 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a547da145781e040295dc87ee03f80bf2}\label{classWarGame_a547da145781e040295dc87ee03f80bf2}} 
+\index{WarGame@{WarGame}!currentPlayer@{currentPlayer}}
+\index{currentPlayer@{currentPlayer}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{currentPlayer}{currentPlayer}}
+{\footnotesize\ttfamily int War\+Game\+::current\+Player = 0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 66 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_aae91519c50c8352f8837f4def19b763e}\label{classWarGame_aae91519c50c8352f8837f4def19b763e}} 
+\index{WarGame@{WarGame}!fireStyle@{fireStyle}}
+\index{fireStyle@{fireStyle}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{fireStyle}{fireStyle}}
+{\footnotesize\ttfamily QString War\+Game\+::fire\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 101 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}\label{classWarGame_a1c154564323ebac82cf660d1bf8e5a9e}} 
+\index{WarGame@{WarGame}!gridHeight@{gridHeight}}
+\index{gridHeight@{gridHeight}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{gridHeight}{gridHeight}}
+{\footnotesize\ttfamily int War\+Game\+::grid\+Height = 18\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 70 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_adfa53da2b10db93716210e72d8a0e5bf}\label{classWarGame_adfa53da2b10db93716210e72d8a0e5bf}} 
+\index{WarGame@{WarGame}!gridWidth@{gridWidth}}
+\index{gridWidth@{gridWidth}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{gridWidth}{gridWidth}}
+{\footnotesize\ttfamily int War\+Game\+::grid\+Width = 30\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 69 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}\label{classWarGame_aaf1ca69ffa687d1787769d1ea01d8940}} 
+\index{WarGame@{WarGame}!m\_canvas@{m\_canvas}}
+\index{m\_canvas@{m\_canvas}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{m\_canvas}{m\_canvas}}
+{\footnotesize\ttfamily QGraphics\+Scene$\ast$ War\+Game\+::m\+\_\+canvas = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 68 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}\label{classWarGame_af77fedc635794ca24b5a0c0cc75f5e6b}} 
+\index{WarGame@{WarGame}!m\_client@{m\_client}}
+\index{m\_client@{m\_client}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{m\_client}{m\_client}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classClient}{Client}}$\ast$ War\+Game\+::m\+\_\+client\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 98 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}\label{classWarGame_a6493e56516eaeff7639a16c8e1afd39d}} 
+\index{WarGame@{WarGame}!m\_fromCreate@{m\_fromCreate}}
+\index{m\_fromCreate@{m\_fromCreate}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{m\_fromCreate}{m\_fromCreate}}
+{\footnotesize\ttfamily bool War\+Game\+::m\+\_\+from\+Create = false\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 72 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_ad134aac7f621a83ff21be922c7f03db0}\label{classWarGame_ad134aac7f621a83ff21be922c7f03db0}} 
+\index{WarGame@{WarGame}!obstacles@{obstacles}}
+\index{obstacles@{obstacles}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{obstacles}{obstacles}}
+{\footnotesize\ttfamily QSet$<$\mbox{\hyperlink{classObstacle}{Obstacle}}$\ast$$>$ War\+Game\+::obstacles\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 67 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_ab24ca21529145e9d87bffff99cd51f15}\label{classWarGame_ab24ca21529145e9d87bffff99cd51f15}} 
+\index{WarGame@{WarGame}!player0@{player0}}
+\index{player0@{player0}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{player0}{player0}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classPlayer}{Player}}$\ast$ War\+Game\+::player0 = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 63 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}\label{classWarGame_afa558fa1060e1fa3525eeaf9c22c58c8}} 
+\index{WarGame@{WarGame}!player1@{player1}}
+\index{player1@{player1}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{player1}{player1}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classPlayer}{Player}}$\ast$ War\+Game\+::player1 = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 64 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a2663eae2da578b7dc400add5173ec4c2}\label{classWarGame_a2663eae2da578b7dc400add5173ec4c2}} 
+\index{WarGame@{WarGame}!playerWinner@{playerWinner}}
+\index{playerWinner@{playerWinner}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{playerWinner}{playerWinner}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classPlayer}{Player}}$\ast$ War\+Game\+::player\+Winner = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 65 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}\label{classWarGame_afece9919e9361de0ffdd8cfa26e36d58}} 
+\index{WarGame@{WarGame}!ptrCheck@{ptrCheck}}
+\index{ptrCheck@{ptrCheck}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{ptrCheck}{ptrCheck}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCheck}{Check}}$\ast$ War\+Game\+::ptr\+Check = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 94 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a409412381147848f9209dc8aaeead546}\label{classWarGame_a409412381147848f9209dc8aaeead546}} 
+\index{WarGame@{WarGame}!ptrHelp@{ptrHelp}}
+\index{ptrHelp@{ptrHelp}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{ptrHelp}{ptrHelp}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classHelp}{Help}}$\ast$ War\+Game\+::ptr\+Help = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 96 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}\label{classWarGame_a0e18d358249acaba4808a7bdb32fb5bd}} 
+\index{WarGame@{WarGame}!ptrWinner@{ptrWinner}}
+\index{ptrWinner@{ptrWinner}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{ptrWinner}{ptrWinner}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classWinner}{Winner}}$\ast$ War\+Game\+::ptr\+Winner = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 95 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a7bcae9c729c0b3ca2c95f18f01b9665b}\label{classWarGame_a7bcae9c729c0b3ca2c95f18f01b9665b}} 
+\index{WarGame@{WarGame}!quitStyle@{quitStyle}}
+\index{quitStyle@{quitStyle}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{quitStyle}{quitStyle}}
+{\footnotesize\ttfamily QString War\+Game\+::quit\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 102 of file wargame.\+h.
+
+\mbox{\Hypertarget{classWarGame_a4f55589528e60a5dd84e005e5b06e317}\label{classWarGame_a4f55589528e60a5dd84e005e5b06e317}} 
+\index{WarGame@{WarGame}!ui@{ui}}
+\index{ui@{ui}!WarGame@{WarGame}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUi_1_1WarGame}{Ui\+::\+War\+Game}}$\ast$ War\+Game\+::ui\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 93 of file wargame.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{wargame_8h}{wargame.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__wargame_8cpp}{moc\+\_\+wargame.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{wargame_8cpp}{wargame.\+cpp}}\end{DoxyCompactItemize}

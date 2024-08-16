@@ -1,0 +1,16 @@
+digraph "Canvas::addObstacle"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="Canvas::addObstacle",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="Obstacle::center",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classObstacle.html#a15608df27c277b8c116a39f908d7dfc4",tooltip=" "];
+  Node1 -> Node3 [color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="Obstacle::diameter",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classObstacle.html#a7144274f0630e1c21e590dfaeccbf87c",tooltip=" "];
+  Node1 -> Node4 [color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="ObstacleNode::getObstacle",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classObstacleNode.html#a325edd8a6ad76b73ad2ef296c6c0b47b",tooltip=" "];
+  Node1 -> Node5 [color="midnightblue",fontsize="10",style="solid"];
+  Node5 [label="ObstacleNode::setCanvasDiameter",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classObstacleNode.html#ad93c58327c350e0a2e13956ce85a5f7b",tooltip=" "];
+}

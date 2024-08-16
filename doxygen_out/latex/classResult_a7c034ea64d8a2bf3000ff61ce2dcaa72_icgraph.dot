@@ -1,0 +1,14 @@
+digraph "Result::loadLeaderboardMembers"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Result::loadLeaderboardMembers",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="Result::evaluateForLeaderboard",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classResult.html#a23319b26714e7324829ae356664accd9",tooltip=" "];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="GuessGame::resultWindow",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#a8eb8bd358b900105e5e42ddab0116512",tooltip=" "];
+  Node3 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="GuessGame::GuessGame",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classGuessGame.html#a0f66230bc4f76543465b6f89940adf2e",tooltip=" "];
+}

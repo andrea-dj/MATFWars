@@ -1,0 +1,17 @@
+digraph "Function::Function"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="Function::Function",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="mu::ParserBase::DefineVar",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a8350970819c77352af8d79ce3110393e",tooltip="Add a user defined variable."];
+  Node2 -> Node3 [color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="mu::ParserBase::Error",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a487e5c7e13afe212746cc9b475aa0708",tooltip="Create an error containing the parse error position."];
+  Node2 -> Node4 [color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="mu::ParserBase::ValidName\lChars",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a7957dbea987631d17df83c5f27b77771",tooltip="Virtual function that defines the characters allowed in name identifiers."];
+  Node1 -> Node5 [color="midnightblue",fontsize="10",style="solid"];
+  Node5 [label="mu::ParserBase::SetExpr",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#aed9d02dd04f8e163102f9a8e082c4b26",tooltip="Set the formula."];
+  Node5 -> Node3 [color="midnightblue",fontsize="10",style="solid"];
+}

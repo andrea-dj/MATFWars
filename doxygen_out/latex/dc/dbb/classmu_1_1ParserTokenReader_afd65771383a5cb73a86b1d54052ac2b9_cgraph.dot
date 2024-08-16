@@ -1,0 +1,20 @@
+digraph "mu::ParserTokenReader::IsUndefVarTok"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="mu::ParserTokenReader\l::IsUndefVarTok",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Check wheter a token at a given position is an undefined variable."];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="mu::ParserTokenReader\l::Error",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$dc/dbb/classmu_1_1ParserTokenReader.html#a619b988a00572242b5791d0d38e7c0fe",tooltip="Create an error containing the parse error position."];
+  Node2 -> Node3 [color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="mu::ParserBase::Error",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$dc/ddc/classmu_1_1ParserBase.html#a487e5c7e13afe212746cc9b475aa0708",tooltip="Create an error containing the parse error position."];
+  Node1 -> Node4 [color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="mu::ParserTokenReader\l::ExtractToken",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$dc/dbb/classmu_1_1ParserTokenReader.html#ae82f9cade50b0f0d228e7bd00c831d11",tooltip="Extract all characters that belong to a certain charset."];
+  Node1 -> Node5 [color="midnightblue",fontsize="10",style="solid"];
+  Node5 [label="mu::ParserToken::GetAsString",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d8/db0/classmu_1_1ParserToken.html#a6f303a8ea27ca8a38e84589d46d074e7",tooltip="Return the token identifier."];
+  Node1 -> Node6 [color="midnightblue",fontsize="10",style="solid"];
+  Node6 [label="mu::ParserToken::SetVar",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d8/db0/classmu_1_1ParserToken.html#a86de84eb76900ca677c3ab93681ec7c5",tooltip="make this token a variable token."];
+  Node1 -> Node7 [color="midnightblue",fontsize="10",style="solid"];
+  Node7 [label="mu::ParserBase::ValidName\lChars",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$dc/ddc/classmu_1_1ParserBase.html#a7957dbea987631d17df83c5f27b77771",tooltip="Virtual function that defines the characters allowed in name identifiers."];
+}

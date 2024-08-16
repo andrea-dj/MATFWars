@@ -1,0 +1,20 @@
+digraph "build-MATFWars-Desktop_Qt_6_6_0_GCC_64bit-Debug/MATFWars_autogen" {
+  compound=true
+  node [ fontsize="10", fontname="Helvetica"];
+  edge [ labelfontsize="10", labelfontname="Helvetica"];
+  subgraph clusterdir_c05d722dd41a41dde21694ba505b74f6 {
+    graph [ bgcolor="#ddddee", pencolor="black", label="build-MATFWars-Desktop_Qt_6_6_0_GCC_64bit-Debug" fontname="Helvetica", fontsize="10", URL="dir_c05d722dd41a41dde21694ba505b74f6.html"]
+  subgraph clusterdir_d328be58af5d3ecb158d20fba6c743f4 {
+    graph [ bgcolor="#eeeeff", pencolor="black", label="" URL="dir_d328be58af5d3ecb158d20fba6c743f4.html"];
+    dir_d328be58af5d3ecb158d20fba6c743f4 [shape=plaintext label="MATFWars_autogen"];
+  dir_a91b3d159b82570634de3d21a95d4991 [shape=box label="3YJK5W5UP7" fillcolor="white" style="filled" URL="dir_a91b3d159b82570634de3d21a95d4991.html"];
+  dir_3b9d41c189acb6a464ed9c75d402b22f [shape=box label="EWIEGA46WW" fillcolor="white" style="filled" URL="dir_3b9d41c189acb6a464ed9c75d402b22f.html"];
+  dir_3f502655c44c28f86b327239e42ed7e5 [shape=box label="include" fillcolor="white" style="filled" URL="dir_3f502655c44c28f86b327239e42ed7e5.html"];
+  dir_40cb5f8e407063d3f0299d269e0c345c [shape=box label="UVLADIE3JM" fillcolor="white" style="filled" URL="dir_40cb5f8e407063d3f0299d269e0c345c.html"];
+  }
+  }
+  dir_1b6eedef28896f78e5232ca69e9e15e3 [shape=box label="MATFWars" fillcolor="white" style="filled" color="red" URL="dir_1b6eedef28896f78e5232ca69e9e15e3.html"];
+  dir_1b6eedef28896f78e5232ca69e9e15e3->dir_3f502655c44c28f86b327239e42ed7e5 [headlabel="13", labeldistance=1.5 headhref="dir_000004_000021.html"];
+  dir_d328be58af5d3ecb158d20fba6c743f4->dir_40cb5f8e407063d3f0299d269e0c345c [headlabel="15", labeldistance=1.5 headhref="dir_000014_000017.html"];
+  dir_40cb5f8e407063d3f0299d269e0c345c->dir_1b6eedef28896f78e5232ca69e9e15e3 [headlabel="15", labeldistance=1.5 headhref="dir_000017_000004.html"];
+}

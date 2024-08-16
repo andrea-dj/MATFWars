@@ -1,0 +1,12 @@
+digraph "Ui_Help::retranslateUi"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Ui_Help::retranslateUi",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="Ui_Help::setupUi",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d0/dad/classUi__Help.html#acd2c60ca2345d1ab4c5c9c770071a024",tooltip=" "];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="Help::Help",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$de/d81/classHelp.html#ae8c1a817c69f8f6290f4ac4a774d3751",tooltip=" "];
+}

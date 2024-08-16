@@ -1,0 +1,16 @@
+digraph "Client::readyRead"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Client::readyRead",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="Client::connect2host",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classClient.html#acf26113c633bc1c15bd4f3448fb266d9",tooltip=" "];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="Client::connectClicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classClient.html#ac413c89418e4c17ebe1fc0beecd336ca",tooltip=" "];
+  Node2 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node4 [label="Create::on_create_pop1\l_button_clicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classCreate.html#a5c05d9109ec1d30d52721dabd86dd834",tooltip=" "];
+  Node2 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node5 [label="Join::on_join_pop2\l_button_clicked",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classJoin.html#aad20522f495bfd90e77fe544776e461e",tooltip=" "];
+}

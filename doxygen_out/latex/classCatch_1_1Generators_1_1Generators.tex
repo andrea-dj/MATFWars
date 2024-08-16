@@ -1,0 +1,116 @@
+\hypertarget{classCatch_1_1Generators_1_1Generators}{}\doxysection{Catch\+::Generators\+::Generators$<$ T $>$ Class Template Reference}
+\label{classCatch_1_1Generators_1_1Generators}\index{Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}}
+
+
+{\ttfamily \#include $<$catch.\+hpp$>$}
+
+
+
+Inheritance diagram for Catch\+::Generators\+::Generators$<$ T $>$\+:
+% FIG 0
+
+
+Collaboration diagram for Catch\+::Generators\+::Generators$<$ T $>$\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$typename... Gs$>$ }\\\mbox{\hyperlink{classCatch_1_1Generators_1_1Generators_a2bcb50c42a8729cbac079b3b61699a61}{Generators}} (Gs \&\&... more\+Generators)
+\item 
+T const  \& \mbox{\hyperlink{classCatch_1_1Generators_1_1Generators_a66705482b7efa88cae6e6b7062d5de6a}{get}} () const override
+\item 
+bool \mbox{\hyperlink{classCatch_1_1Generators_1_1Generators_ad127fd2a07347b527f79ab3b78bd40fb}{next}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class Catch\+::\+Generators\+::\+Generators$<$ T $>$}
+
+
+
+Definition at line 4008 of file catch.\+hpp.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1Generators_a2bcb50c42a8729cbac079b3b61699a61}\label{classCatch_1_1Generators_1_1Generators_a2bcb50c42a8729cbac079b3b61699a61}} 
+\index{Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}!Generators@{Generators}}
+\index{Generators@{Generators}!Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Generators()}{Generators()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+template$<$typename... Gs$>$ \\
+\mbox{\hyperlink{classCatch_1_1Generators_1_1Generators}{Catch\+::\+Generators\+::\+Generators}}$<$ T $>$\+::\mbox{\hyperlink{classCatch_1_1Generators_1_1Generators}{Generators}} (\begin{DoxyParamCaption}\item[{Gs \&\&...}]{more\+Generators }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line 4030 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4030                                             \{}
+\DoxyCodeLine{4031             m\_generators.reserve(\textcolor{keyword}{sizeof}...(Gs));}
+\DoxyCodeLine{4032             populate(std::forward<Gs>(moreGenerators)...);}
+\DoxyCodeLine{4033         \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1Generators_a66705482b7efa88cae6e6b7062d5de6a}\label{classCatch_1_1Generators_1_1Generators_a66705482b7efa88cae6e6b7062d5de6a}} 
+\index{Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}!get@{get}}
+\index{get@{get}!Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+T const\& \mbox{\hyperlink{classCatch_1_1Generators_1_1Generators}{Catch\+::\+Generators\+::\+Generators}}$<$ T $>$\+::get (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCatch_1_1Generators_1_1IGenerator_a525d381fc9249a885b075a0632a8579a}{Catch\+::\+Generators\+::\+IGenerator$<$ T $>$}}.
+
+
+
+Definition at line 4035 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4035                                       \{}
+\DoxyCodeLine{4036             \textcolor{keywordflow}{return} m\_generators[m\_current].get();}
+\DoxyCodeLine{4037         \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classCatch_1_1Generators_1_1Generators_ad127fd2a07347b527f79ab3b78bd40fb}\label{classCatch_1_1Generators_1_1Generators_ad127fd2a07347b527f79ab3b78bd40fb}} 
+\index{Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}!next@{next}}
+\index{next@{next}!Catch::Generators::Generators$<$ T $>$@{Catch::Generators::Generators$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{next()}{next()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+bool \mbox{\hyperlink{classCatch_1_1Generators_1_1Generators}{Catch\+::\+Generators\+::\+Generators}}$<$ T $>$\+::next (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classCatch_1_1Generators_1_1GeneratorUntypedBase_aeed3c0cd6233c5f553549e453b8d6638}{Catch\+::\+Generators\+::\+Generator\+Untyped\+Base}}.
+
+
+
+Definition at line 4039 of file catch.\+hpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4039                              \{}
+\DoxyCodeLine{4040             \textcolor{keywordflow}{if} (m\_current >= m\_generators.size()) \{}
+\DoxyCodeLine{4041                 \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{4042             \}}
+\DoxyCodeLine{4043             \textcolor{keyword}{const} \textcolor{keywordtype}{bool} current\_status = m\_generators[m\_current].next();}
+\DoxyCodeLine{4044             \textcolor{keywordflow}{if} (!current\_status) \{}
+\DoxyCodeLine{4045                 ++m\_current;}
+\DoxyCodeLine{4046             \}}
+\DoxyCodeLine{4047             \textcolor{keywordflow}{return} m\_current < m\_generators.size();}
+\DoxyCodeLine{4048         \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/tests/\mbox{\hyperlink{catch_8hpp}{catch.\+hpp}}\end{DoxyCompactItemize}

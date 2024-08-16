@@ -1,0 +1,12 @@
+digraph "mu::ParserByteCode::AddOp"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="mu::ParserByteCode\l::AddOp",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Add an operator identifier to bytecode."];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="mu::ParserBase::ApplyBinOprt",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a27a7ce668a27705e68663876a439b713",tooltip="Performs the necessary steps to write code for the execution of binary operators into the bytecode."];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="mu::ParserBase::ApplyRemainingOprt",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classmu_1_1ParserBase.html#a7cb20cfcfd3c7c51d5c6b713014ec20c",tooltip="Apply a binary operator."];
+}

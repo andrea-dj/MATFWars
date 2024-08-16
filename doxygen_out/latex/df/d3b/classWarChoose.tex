@@ -1,0 +1,320 @@
+\hypertarget{classWarChoose}{}\doxysection{War\+Choose Class Reference}
+\label{classWarChoose}\index{WarChoose@{WarChoose}}
+
+
+{\ttfamily \#include $<$warchoose.\+h$>$}
+
+
+
+Inheritance diagram for War\+Choose\+:
+% FIG 0
+
+
+Collaboration diagram for War\+Choose\+:
+% FIG 1
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classWarChoose_aad9313420436a9334708f38024c0fecd}{back\+Choose\+Clicked}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classWarChoose_a34d37463330bdc7e55e2b1dfb66a4f6f}{War\+Choose}} (QWidget $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classWarChoose_a80074b7a660429694cbc947e7c986ec9}{$\sim$\+War\+Choose}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classWarChoose_ae4b96ec9390b71b768f80b0899e47650}{event\+Filter}} (QObject $\ast$watched, QEvent $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classWarChoose_a0d13a22278b7059ddb6076eb46d621c7}{on\+\_\+create\+\_\+choose\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classWarChoose_a37b85acac8aabe4d2eb0a12a292a4919}{on\+\_\+join\+\_\+choose\+\_\+button\+\_\+clicked}} ()
+\item 
+void \mbox{\hyperlink{classWarChoose_a867b83bf35c4cb44284628b5cbdba22e}{on\+\_\+back\+\_\+choose\+\_\+button\+\_\+clicked}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUi_1_1WarChoose}{Ui\+::\+War\+Choose}} $\ast$ \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}
+\item 
+\mbox{\hyperlink{classCreate}{Create}} $\ast$ \mbox{\hyperlink{classWarChoose_a255420b2656ab415870a568bfb92ad33}{ptr\+Create}} = nullptr
+\item 
+\mbox{\hyperlink{classJoin}{Join}} $\ast$ \mbox{\hyperlink{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}{ptr\+Join}} = nullptr
+\item 
+QString \mbox{\hyperlink{classWarChoose_a9c695e979acdac11e09f42b954aa3592}{create\+Style}}
+\item 
+QString \mbox{\hyperlink{classWarChoose_a2cd782b9883ef5b341d3bd0343699cfd}{join\+Style}}
+\item 
+QString \mbox{\hyperlink{classWarChoose_a17a485550a62ff67e4bf56ffbfe540b9}{back\+Style}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line 13 of file warchoose.\+h.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classWarChoose_a34d37463330bdc7e55e2b1dfb66a4f6f}\label{classWarChoose_a34d37463330bdc7e55e2b1dfb66a4f6f}} 
+\index{WarChoose@{WarChoose}!WarChoose@{WarChoose}}
+\index{WarChoose@{WarChoose}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{WarChoose()}{WarChoose()}}
+{\footnotesize\ttfamily War\+Choose\+::\+War\+Choose (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Definition at line 4 of file warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{4                                     :}
+\DoxyCodeLine{5     QDialog(parent),}
+\DoxyCodeLine{6     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}(\textcolor{keyword}{new} \mbox{\hyperlink{classUi_1_1WarChoose}{Ui::WarChoose}})}
+\DoxyCodeLine{7 \{}
+\DoxyCodeLine{8     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a031d78dbbe8629b3639c23aaf25adbca}{setupUi}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{9     \mbox{\hyperlink{classWarChoose_a255420b2656ab415870a568bfb92ad33}{ptrCreate}}=\textcolor{keyword}{new} \mbox{\hyperlink{classCreate}{Create}}();}
+\DoxyCodeLine{10     \mbox{\hyperlink{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}{ptrJoin}}=\textcolor{keyword}{new} \mbox{\hyperlink{classJoin}{Join}}();}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12     \textcolor{comment}{//menjam}}
+\DoxyCodeLine{13     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{14     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{15     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>installEventFilter(\textcolor{keyword}{this});}
+\DoxyCodeLine{16 }
+\DoxyCodeLine{17     \textcolor{comment}{//menjam}}
+\DoxyCodeLine{18     connect(\mbox{\hyperlink{classWarChoose_a255420b2656ab415870a568bfb92ad33}{ptrCreate}},\&\mbox{\hyperlink{classCreate_a4c5d6f96b7449edff777c65315313114}{Create::backCreatePop1Clicked}},\textcolor{keyword}{this},\&WarChoose::show);}
+\DoxyCodeLine{19     connect(\mbox{\hyperlink{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}{ptrJoin}},\&\mbox{\hyperlink{classJoin_a5b8d5e2f71bb463a9efaab02cad03e74}{Join::backJoinPop2Clicked}},\textcolor{keyword}{this},\&WarChoose::show);}
+\DoxyCodeLine{20 }
+\DoxyCodeLine{21     \mbox{\hyperlink{classWarChoose_a9c695e979acdac11e09f42b954aa3592}{createStyle}}=\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>styleSheet();}
+\DoxyCodeLine{22     \mbox{\hyperlink{classWarChoose_a2cd782b9883ef5b341d3bd0343699cfd}{joinStyle}}=\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>styleSheet();}
+\DoxyCodeLine{23     \mbox{\hyperlink{classWarChoose_a17a485550a62ff67e4bf56ffbfe540b9}{backStyle}}=\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>styleSheet();}
+\DoxyCodeLine{24 }
+\DoxyCodeLine{25     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>setDefault(\textcolor{keyword}{true});}
+\DoxyCodeLine{26     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>setAutoDefault(\textcolor{keyword}{true});}
+\DoxyCodeLine{27     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{28     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{29     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>setDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{30     \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>setAutoDefault(\textcolor{keyword}{false});}
+\DoxyCodeLine{31 \}}
+
+\end{DoxyCode}
+Here is the call graph for this function\+:
+% FIG 2
+\mbox{\Hypertarget{classWarChoose_a80074b7a660429694cbc947e7c986ec9}\label{classWarChoose_a80074b7a660429694cbc947e7c986ec9}} 
+\index{WarChoose@{WarChoose}!````~WarChoose@{$\sim$WarChoose}}
+\index{````~WarChoose@{$\sim$WarChoose}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{$\sim$WarChoose()}{~WarChoose()}}
+{\footnotesize\ttfamily War\+Choose\+::$\sim$\+War\+Choose (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line 33 of file warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{34 \{}
+\DoxyCodeLine{35     \textcolor{keyword}{delete} \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}};}
+\DoxyCodeLine{36     \textcolor{keywordflow}{if}(\mbox{\hyperlink{classWarChoose_a255420b2656ab415870a568bfb92ad33}{ptrCreate}} != \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{37         \textcolor{keyword}{delete} \mbox{\hyperlink{classWarChoose_a255420b2656ab415870a568bfb92ad33}{ptrCreate}};}
+\DoxyCodeLine{38     \textcolor{keywordflow}{if}(\mbox{\hyperlink{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}{ptrJoin}} != \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{39         \textcolor{keyword}{delete} \mbox{\hyperlink{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}{ptrJoin}};}
+\DoxyCodeLine{40 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classWarChoose_aad9313420436a9334708f38024c0fecd}\label{classWarChoose_aad9313420436a9334708f38024c0fecd}} 
+\index{WarChoose@{WarChoose}!backChooseClicked@{backChooseClicked}}
+\index{backChooseClicked@{backChooseClicked}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{backChooseClicked}{backChooseClicked}}
+{\footnotesize\ttfamily void War\+Choose\+::back\+Choose\+Clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definition at line 190 of file moc\+\_\+warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{191 \{}
+\DoxyCodeLine{192     QMetaObject::activate(\textcolor{keyword}{this}, \&staticMetaObject, 0, \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{193 \}}
+
+\end{DoxyCode}
+Here is the caller graph for this function\+:
+% FIG 3
+\mbox{\Hypertarget{classWarChoose_ae4b96ec9390b71b768f80b0899e47650}\label{classWarChoose_ae4b96ec9390b71b768f80b0899e47650}} 
+\index{WarChoose@{WarChoose}!eventFilter@{eventFilter}}
+\index{eventFilter@{eventFilter}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{eventFilter()}{eventFilter()}}
+{\footnotesize\ttfamily bool War\+Choose\+::event\+Filter (\begin{DoxyParamCaption}\item[{QObject $\ast$}]{watched,  }\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Definition at line 65 of file warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{65                                                       \{}
+\DoxyCodeLine{66     \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{67         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{68         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarChoose_a9c695e979acdac11e09f42b954aa3592}{createStyle}}+\textcolor{stringliteral}{"{}border:5px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{69     \}}
+\DoxyCodeLine{70     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{71         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{72         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarChoose_a2cd782b9883ef5b341d3bd0343699cfd}{joinStyle}}+\textcolor{stringliteral}{"{}border:5px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{73 }
+\DoxyCodeLine{74     \}}
+\DoxyCodeLine{75     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}} \&\& event-\/>type()==QEvent::Enter)\{}
+\DoxyCodeLine{76         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>setCursor(Qt::PointingHandCursor);}
+\DoxyCodeLine{77         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarChoose_a17a485550a62ff67e4bf56ffbfe540b9}{backStyle}}+\textcolor{stringliteral}{"{}border:5px solid rgb(180, 72, 72);"{}});}
+\DoxyCodeLine{78 }
+\DoxyCodeLine{79     \}}
+\DoxyCodeLine{80     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{81         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_afd63534af17b994bfe73ac8ee7a93be1}{create\_choose\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarChoose_a9c695e979acdac11e09f42b954aa3592}{createStyle}});}
+\DoxyCodeLine{82     \}}
+\DoxyCodeLine{83     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{84         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_a32a3084598f64c14600ba74a4ccc7e6b}{join\_choose\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarChoose_a2cd782b9883ef5b341d3bd0343699cfd}{joinStyle}});}
+\DoxyCodeLine{85     \}}
+\DoxyCodeLine{86     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if}(obj==\mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}} \&\& event-\/>type()==QEvent::Leave)\{}
+\DoxyCodeLine{87         \mbox{\hyperlink{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}{ui}}-\/>\mbox{\hyperlink{classUi__WarChoose_ad3cb99b1fe31188f194994e7b404e196}{back\_choose\_button}}-\/>setStyleSheet(\mbox{\hyperlink{classWarChoose_a17a485550a62ff67e4bf56ffbfe540b9}{backStyle}});}
+\DoxyCodeLine{88 }
+\DoxyCodeLine{89     \}}
+\DoxyCodeLine{90 }
+\DoxyCodeLine{91     \textcolor{keywordflow}{return} QDialog::eventFilter(obj,event);}
+\DoxyCodeLine{92 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarChoose_a867b83bf35c4cb44284628b5cbdba22e}\label{classWarChoose_a867b83bf35c4cb44284628b5cbdba22e}} 
+\index{WarChoose@{WarChoose}!on\_back\_choose\_button\_clicked@{on\_back\_choose\_button\_clicked}}
+\index{on\_back\_choose\_button\_clicked@{on\_back\_choose\_button\_clicked}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{on\_back\_choose\_button\_clicked}{on\_back\_choose\_button\_clicked}}
+{\footnotesize\ttfamily void War\+Choose\+::on\+\_\+back\+\_\+choose\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 58 of file warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{59 \{}
+\DoxyCodeLine{60     emit \mbox{\hyperlink{classWarChoose_aad9313420436a9334708f38024c0fecd}{backChooseClicked}}();}
+\DoxyCodeLine{61     this-\/>hide();}
+\DoxyCodeLine{62 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarChoose_a0d13a22278b7059ddb6076eb46d621c7}\label{classWarChoose_a0d13a22278b7059ddb6076eb46d621c7}} 
+\index{WarChoose@{WarChoose}!on\_create\_choose\_button\_clicked@{on\_create\_choose\_button\_clicked}}
+\index{on\_create\_choose\_button\_clicked@{on\_create\_choose\_button\_clicked}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{on\_create\_choose\_button\_clicked}{on\_create\_choose\_button\_clicked}}
+{\footnotesize\ttfamily void War\+Choose\+::on\+\_\+create\+\_\+choose\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 42 of file warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{43 \{}
+\DoxyCodeLine{44     \textcolor{comment}{//menjam}}
+\DoxyCodeLine{45     this-\/>hide();}
+\DoxyCodeLine{46     \mbox{\hyperlink{classWarChoose_a255420b2656ab415870a568bfb92ad33}{ptrCreate}}-\/>show();}
+\DoxyCodeLine{47 \}}
+
+\end{DoxyCode}
+\mbox{\Hypertarget{classWarChoose_a37b85acac8aabe4d2eb0a12a292a4919}\label{classWarChoose_a37b85acac8aabe4d2eb0a12a292a4919}} 
+\index{WarChoose@{WarChoose}!on\_join\_choose\_button\_clicked@{on\_join\_choose\_button\_clicked}}
+\index{on\_join\_choose\_button\_clicked@{on\_join\_choose\_button\_clicked}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{on\_join\_choose\_button\_clicked}{on\_join\_choose\_button\_clicked}}
+{\footnotesize\ttfamily void War\+Choose\+::on\+\_\+join\+\_\+choose\+\_\+button\+\_\+clicked (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definition at line 50 of file warchoose.\+cpp.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{51 \{}
+\DoxyCodeLine{52     this-\/>hide();}
+\DoxyCodeLine{53     \mbox{\hyperlink{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}{ptrJoin}}-\/>show();}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{55 \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classWarChoose_a17a485550a62ff67e4bf56ffbfe540b9}\label{classWarChoose_a17a485550a62ff67e4bf56ffbfe540b9}} 
+\index{WarChoose@{WarChoose}!backStyle@{backStyle}}
+\index{backStyle@{backStyle}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{backStyle}{backStyle}}
+{\footnotesize\ttfamily QString War\+Choose\+::back\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 38 of file warchoose.\+h.
+
+\mbox{\Hypertarget{classWarChoose_a9c695e979acdac11e09f42b954aa3592}\label{classWarChoose_a9c695e979acdac11e09f42b954aa3592}} 
+\index{WarChoose@{WarChoose}!createStyle@{createStyle}}
+\index{createStyle@{createStyle}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{createStyle}{createStyle}}
+{\footnotesize\ttfamily QString War\+Choose\+::create\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 36 of file warchoose.\+h.
+
+\mbox{\Hypertarget{classWarChoose_a2cd782b9883ef5b341d3bd0343699cfd}\label{classWarChoose_a2cd782b9883ef5b341d3bd0343699cfd}} 
+\index{WarChoose@{WarChoose}!joinStyle@{joinStyle}}
+\index{joinStyle@{joinStyle}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{joinStyle}{joinStyle}}
+{\footnotesize\ttfamily QString War\+Choose\+::join\+Style\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 37 of file warchoose.\+h.
+
+\mbox{\Hypertarget{classWarChoose_a255420b2656ab415870a568bfb92ad33}\label{classWarChoose_a255420b2656ab415870a568bfb92ad33}} 
+\index{WarChoose@{WarChoose}!ptrCreate@{ptrCreate}}
+\index{ptrCreate@{ptrCreate}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{ptrCreate}{ptrCreate}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCreate}{Create}}$\ast$ War\+Choose\+::ptr\+Create = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 34 of file warchoose.\+h.
+
+\mbox{\Hypertarget{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}\label{classWarChoose_a472b73bc72ec1dd316606ce53566d39f}} 
+\index{WarChoose@{WarChoose}!ptrJoin@{ptrJoin}}
+\index{ptrJoin@{ptrJoin}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{ptrJoin}{ptrJoin}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classJoin}{Join}}$\ast$ War\+Choose\+::ptr\+Join = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 35 of file warchoose.\+h.
+
+\mbox{\Hypertarget{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}\label{classWarChoose_a0f4dab6e26e10d4ff25efc59801cfe4e}} 
+\index{WarChoose@{WarChoose}!ui@{ui}}
+\index{ui@{ui}!WarChoose@{WarChoose}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUi_1_1WarChoose}{Ui\+::\+War\+Choose}}$\ast$ War\+Choose\+::ui\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line 33 of file warchoose.\+h.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+MATFWars/src/\mbox{\hyperlink{warchoose_8h}{warchoose.\+h}}\item 
+build-\/\+MATFWars-\/\+Desktop\+\_\+\+Qt\+\_\+6\+\_\+6\+\_\+0\+\_\+\+GCC\+\_\+64bit-\/\+Debug/\+MATFWars\+\_\+autogen/\+EWIEGA46\+WW/\mbox{\hyperlink{EWIEGA46WW_2moc__warchoose_8cpp}{moc\+\_\+warchoose.\+cpp}}\item 
+MATFWars/src/\mbox{\hyperlink{warchoose_8cpp}{warchoose.\+cpp}}\end{DoxyCompactItemize}

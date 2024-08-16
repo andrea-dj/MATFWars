@@ -1,0 +1,12 @@
+digraph "Ui_WarChoose::retranslateUi"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Ui_WarChoose::retranslateUi",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="Ui_WarChoose::setupUi",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$d2/d2b/classUi__WarChoose.html#a031d78dbbe8629b3639c23aaf25adbca",tooltip=" "];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="WarChoose::WarChoose",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$df/d3b/classWarChoose.html#a34d37463330bdc7e55e2b1dfb66a4f6f",tooltip=" "];
+}
