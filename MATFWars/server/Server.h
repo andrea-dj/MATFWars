@@ -9,40 +9,36 @@
 
 class Server : public QTcpServer
 {
-    Q_OBJECT
+  Q_OBJECT
 
 public:
+  explicit Server (QObject *parent = nullptr);
+  ~Server ();
 
-    explicit Server(QObject *parent = nullptr);
-    ~Server();
+  QList<QTcpSocket *> getClients ();
 
-    QList<QTcpSocket *> getClients();
-
-    QTcpServer *m_server = nullptr;
-    bool gameInSession = false;
+  QTcpServer *m_server = nullptr;
+  bool gameInSession = false;
 
 signals:
 
-    void smbConnected();
-    void newMessage(QString msg);
-    void smbDisconnected();
-    void allPlayersConnected();
+  void smbConnected ();
+  void newMessage (QString msg);
+  void smbDisconnected ();
+  void allPlayersConnected ();
 
 public slots:
 
-    virtual void newConnection();
-    void readClient();
-    void gotDisconnection();
-    qint64 sendToClient(QTcpSocket *socket, const QString &str);
+  virtual void newConnection ();
+  void readClient ();
+  void gotDisconnection ();
+  qint64 sendToClient (QTcpSocket *socket, const QString &str);
 
-    void smbConnectedToServer();
+  void smbConnectedToServer ();
 
 private:
-
-    quint16 m_nNextBlockSize;
-    QList<QTcpSocket*> m_clients;
-
+  quint16 m_nNextBlockSize;
+  QList<QTcpSocket *> m_clients;
 };
-
 
 #endif // SERVER_H

@@ -1,219 +1,233 @@
 #include "Client.h"
 
-
-Client::Client(QObject *parent, const QString hostAddress, quint16 portNumber) : m_NextBlockSize(0){
-
-    //m_status = false;
-    m_socket = new QTcpSocket();
-
-    m_host = hostAddress;
-    m_port = portNumber;
-
-    m_timeoutTimer = new QTimer();
-    m_timeoutTimer->setSingleShot(true);
-
-    connect(this, &Client::hasReadSome, this, &Client::receivedSomething);
-
-    connect(m_socket, &QTcpSocket::errorOccurred, this, &Client::gotError);
-
-    connect(m_timeoutTimer, &QTimer::timeout, this, &Client::connectionTimeout);
-
-    connect(m_socket, &QTcpSocket::disconnected, this, &Client::closeConnection);
-
-
-}
-
-Client::~Client()
-{
-    delete m_socket;
-    delete m_timeoutTimer;
-}
-
-
-bool Client::getStatus()
+Client::Client (QObject *parent, const QString hostAddress, quint16 portNumber)
+    : m_NextBlockSize (0)
 {
 
-    return m_status;
+  // m_status = false;
+  m_socket = new QTcpSocket ();
 
+  m_host = hostAddress;
+  m_port = portNumber;
+
+  m_timeoutTimer = new QTimer ();
+  m_timeoutTimer->setSingleShot (true);
+
+  connect (this, &Client::hasReadSome, this, &Client::receivedSomething);
+
+  connect (m_socket, &QTcpSocket::errorOccurred, this, &Client::gotError);
+
+  connect (m_timeoutTimer, &QTimer::timeout, this, &Client::connectionTimeout);
+
+  connect (m_socket, &QTcpSocket::disconnected, this,
+	     &Client::closeConnection);
 }
 
-void Client::closeConnection()
+Client::~Client ()
+{
+  delete m_socket;
+  delete m_timeoutTimer;
+}
+
+bool
+Client::getStatus ()
 {
 
-    m_timeoutTimer->stop();
+  return m_status;
+}
 
-    //qDebug() << tcpSocket->state();
-    disconnect(m_socket, &QTcpSocket::connected, 0, 0);
-    disconnect(m_socket, &QTcpSocket::readyRead, 0, 0);
+void
+Client::closeConnection ()
+{
 
-    bool shouldEmit = false;
-    switch (m_socket->state())
+  m_timeoutTimer->stop ();
+
+  // qDebug() << tcpSocket->state();
+  disconnect (m_socket, &QTcpSocket::connected, 0, 0);
+  disconnect (m_socket, &QTcpSocket::readyRead, 0, 0);
+
+  bool shouldEmit = false;
+  switch (m_socket->state ())
     {
     case 0:
-        m_socket->disconnectFromHost();
-        shouldEmit = true;
-        break;
+	m_socket->disconnectFromHost ();
+	shouldEmit = true;
+	break;
     case 2:
-        m_socket->abort();
-        shouldEmit = true;
-        break;
+	m_socket->abort ();
+	shouldEmit = true;
+	break;
     default:
-        m_socket->abort();
+	m_socket->abort ();
     }
 
-    if (shouldEmit)
+  if (shouldEmit)
     {
-        m_status = false;
-
+	m_status = false;
     }
 }
 
-void Client::connect2host()
+void
+Client::connect2host ()
 {
 
-    m_timeoutTimer->start(3000);
+  m_timeoutTimer->start (3000);
 
-    m_socket->connectToHost(m_host, m_port);
-    connect(m_socket, &QTcpSocket::connected, this, &Client::connected);
-    connect(m_socket, &QTcpSocket::readyRead, this, &Client::readyRead);
+  m_socket->connectToHost (m_host, m_port);
+  connect (m_socket, &QTcpSocket::connected, this, &Client::connected);
+  connect (m_socket, &QTcpSocket::readyRead, this, &Client::readyRead);
 }
 
-
-void Client::receivedSomething(QString msg)
+void
+Client::receivedSomething (QString msg)
 {
-    emit someMessage(msg);
-
+  emit someMessage (msg);
 }
 
-void Client::gotError(QAbstractSocket::SocketError err)
+void
+Client::gotError (QAbstractSocket::SocketError err)
 {
 
-    //qDebug() << "got error";
-    QString strError = "unknown";
-    switch (err)
+  // qDebug() << "got error";
+  QString strError = "unknown";
+  switch (err)
     {
     case 0:
-        strError = "Connection was refused";
-        break;
+	strError = "Connection was refused";
+	break;
     case 1:
-        strError = "Remote host closed the connection";
-        break;
+	strError = "Remote host closed the connection";
+	break;
     case 2:
-        strError = "Host address was not found";
-        break;
+	strError = "Host address was not found";
+	break;
     case 5:
-        strError = "Connection timed out";
-        break;
+	strError = "Connection timed out";
+	break;
     default:
-        strError = "Unknown error";
+	strError = "Unknown error";
     }
 
-    inGame = false;
-    emit someError(strError);
+  inGame = false;
+  emit someError (strError);
 }
 
-void Client::sendData(QString msg)
+void
+Client::sendData (QString msg)
 {
 
-    QByteArray arrBlock;
-    QDataStream out(&arrBlock, QIODevice::WriteOnly);
-    //out.setVersion(QDataStream::Qt_5_10);
-    out << quint16(0) << msg;
+  QByteArray arrBlock;
+  QDataStream out (&arrBlock, QIODevice::WriteOnly);
+  // out.setVersion(QDataStream::Qt_5_10);
+  out << quint16 (0) << msg;
 
-    out.device()->seek(0);
-    out << quint16(arrBlock.size() - sizeof(quint16));
+  out.device ()->seek (0);
+  out << quint16 (arrBlock.size () - sizeof (quint16));
 
-    this->m_socket->write(arrBlock);
+  this->m_socket->write (arrBlock);
 }
 
-
-void Client::connectClicked()
+void
+Client::connectClicked ()
 {
 
-
-    this->connect2host();
-
+  this->connect2host ();
 }
 
-void Client::disconnectClicked()
+void
+Client::disconnectClicked ()
 {
 
-    this->closeConnection();
-
+  this->closeConnection ();
 }
 
-void Client::readyRead()
+void
+Client::readyRead ()
 {
 
-    QDataStream in(m_socket);
-    //in.setVersion(QDataStream::Qt_5_10);
-    for (;;)
+  QDataStream in (m_socket);
+  // in.setVersion(QDataStream::Qt_5_10);
+  for (;;)
     {
-        if (!m_NextBlockSize)
-        {
-            if (m_socket->bytesAvailable() < sizeof(quint16)) { break; }
-            in >> m_NextBlockSize;
-        }
+	if (!m_NextBlockSize)
+	  {
+	    if (m_socket->bytesAvailable () < sizeof (quint16))
+		{
+		  break;
+		}
+	    in >> m_NextBlockSize;
+	  }
 
-        if (m_socket->bytesAvailable() < m_NextBlockSize) { break; }
+	if (m_socket->bytesAvailable () < m_NextBlockSize)
+	  {
+	    break;
+	  }
 
-        QString str; in >> str;
+	QString str;
+	in >> str;
 
-        if (str == "0")
-        {
-            str = "Connection closed";
-            closeConnection();
-        }
+	if (str == "0")
+	  {
+	    str = "Connection closed";
+	    closeConnection ();
+	  }
 
-        emit hasReadSome(str);
-        m_NextBlockSize = 0;
+	emit hasReadSome (str);
+	m_NextBlockSize = 0;
     }
 }
 
-void Client::connected()
+void
+Client::connected ()
 {
-    m_status = true;
+  m_status = true;
 }
 
-void Client::connectionTimeout()
+void
+Client::connectionTimeout ()
 {
 
-    //qDebug() << m_socket->state();
-    if(m_socket->state() == QAbstractSocket::ConnectingState)
+  // qDebug() << m_socket->state();
+  if (m_socket->state () == QAbstractSocket::ConnectingState)
     {
-        m_socket->abort();
-        emit someError("timeout");
-        delete m_timeoutTimer;
+	m_socket->abort ();
+	emit someError ("timeout");
+	delete m_timeoutTimer;
     }
 }
 
-QString Client::name() const
+QString
+Client::name () const
 {
-    return m_name;
+  return m_name;
 }
 
-void Client::setName(const QString &newName)
+void
+Client::setName (const QString &newName)
 {
-    m_name = newName;
+  m_name = newName;
 }
 
-QString Client::host() const
+QString
+Client::host () const
 {
-    return m_host;
+  return m_host;
 }
 
-void Client::setHost(const QString &newHost)
+void
+Client::setHost (const QString &newHost)
 {
-    m_host = newHost;
+  m_host = newHost;
 }
 
-quint16 Client::port() const
+quint16
+Client::port () const
 {
-    return m_port;
+  return m_port;
 }
 
-void Client::setPort(quint16 newPort)
+void
+Client::setPort (quint16 newPort)
 {
-    m_port = newPort;
+  m_port = newPort;
 }
-

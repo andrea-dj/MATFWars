@@ -32,6 +32,7 @@ Makefile*
 *.qm
 *.prl
 doxygen_out
+run-clang-format.py
 
 # Qt unit tests
 target_wrapper.*

@@ -1,46 +1,45 @@
 #ifndef WARCHOOSE_H
 #define WARCHOOSE_H
 
-#include <QDialog>
 #include "create.h"
 #include "join.h"
+#include <QDialog>
 
-
-namespace Ui {
+namespace Ui
+{
 class WarChoose;
 }
 
 class WarChoose : public QDialog
 {
-    Q_OBJECT
+  Q_OBJECT
 
 public:
-    explicit WarChoose(QWidget *parent = nullptr);
-    ~WarChoose();
+  explicit WarChoose (QWidget *parent = nullptr);
+  ~WarChoose ();
 
-// menjano
+  // menjano
 signals:
-    void backChooseClicked();
+  void backChooseClicked ();
 
 private slots:
-    void on_create_choose_button_clicked();
+  void on_create_choose_button_clicked ();
 
-    void on_join_choose_button_clicked();
+  void on_join_choose_button_clicked ();
 
-    void on_back_choose_button_clicked();
+  void on_back_choose_button_clicked ();
 
 private:
-    Ui::WarChoose *ui;
-    Create *ptrCreate = nullptr;
-    Join *ptrJoin = nullptr;
-    QString createStyle;
-    QString joinStyle;
-    QString backStyle;
+  Ui::WarChoose *ui;
+  Create *ptrCreate = nullptr;
+  Join *ptrJoin = nullptr;
+  QString createStyle;
+  QString joinStyle;
+  QString backStyle;
 
-//menjam
+  // menjam
 protected:
-    bool eventFilter(QObject *watched, QEvent *event) override;
-
+  bool eventFilter (QObject *watched, QEvent *event) override;
 };
 
 #endif // WARCHOOSE_H
