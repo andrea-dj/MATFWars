@@ -13,13 +13,13 @@ public:
   Obstacle ();
 
   QPointF center () const;
-  void setCenter (QPointF newCoordinates);
+  void setCenter (QPointF newCenter);
   float diameter () const;
   void setDiameter (double newDiameter);
-  double generateDiameter ();
+  double generateDiameter () const;
   void flipX ();
   void gotHit ();
-  bool isAlive ();
+  bool isAlive () const;
 
   double health () const;
 

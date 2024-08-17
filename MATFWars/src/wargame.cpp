@@ -133,7 +133,7 @@ WarGame::startWarGame ()
 }
 
 void
-WarGame::fireFunction (std::string fString)
+WarGame::fireFunction (std::string const fString)
 {
 
   ui->leFunctionInput->setText ("");

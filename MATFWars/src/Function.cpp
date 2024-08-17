@@ -1,6 +1,6 @@
 #include "Function.h"
 
-Function::Function (std::string functionString, double startX, double endX,
+Function::Function (std::string const functionString, double startX, double endX,
 			  int numX)
 {
   m_parser.DefineVar ("x", &m_varX);
@@ -80,7 +80,7 @@ Function::setPoints (double start, double end, int num)
   // TODO: mozda ovde da bude i translatePoints
 }
 
-QVector<QPointF>
+const QVector<QPointF>
 Function::points ()
 {
   return m_points;

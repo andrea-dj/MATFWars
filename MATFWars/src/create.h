@@ -40,7 +40,7 @@ private:
   QString createStyle;
 
 protected:
-  bool eventFilter (QObject *watched, QEvent *event) override;
+  bool eventFilter (QObject *obj, QEvent *event) override;
 
   Client *m_client;
   QString m_lastUserName;

@@ -21,7 +21,7 @@ public:
   double gridWidth () const;
 
 public slots:
-  void setFunction (FunctionNode *function);
+  void setFunction (FunctionNode *node);
   void addObstacle (ObstacleNode *obstacleNode);
   void addPlayer (PlayerNode *playerNode);
   void addCoordinateSystem ();

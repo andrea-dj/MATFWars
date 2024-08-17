@@ -49,13 +49,13 @@ public:
 private:
   Player *generatePlayer (QString name, int width, int height);
   void generateObstacles (int width, int height);
-  QPointF randomPoint (int width, int height, double playerOrObstacle);
+  QPointF randomPoint (int width, int height, double areaPercent);
   bool allowedObstacle (Obstacle *o);
   bool allowedPlayer (Player *p);
   void cleanUp ();
   void flipCanvas ();
   void drawCanvas ();
-  void collisionDetection (Function *f);
+  void collisionDetection (Function *function);
   bool isPointInCircle (QPointF p, QPointF center, double radius);
   QPointF getFirePosition ();
 
@@ -85,7 +85,7 @@ private slots:
   void on_help_war_button_clicked ();
   void on_quit_war_button_clicked ();
   void inputTaken ();
-  void fireFunction (std::string fString);
+  void fireFunction (std::string const fString);
   void clientReceivedMessage (QString msg);
 
 private:
@@ -106,7 +106,7 @@ private:
   void setCanvas ();
 
 protected:
-  bool eventFilter (QObject *watched, QEvent *event) override;
+  bool eventFilter (QObject *obj, QEvent *event) override;
 };
 
 #endif // WARGAME_H

@@ -32,13 +32,13 @@ public:
   // Constructs a function based on input string function, with coordinate
   // origin in (coorX, coorY) starting from x = 0, until x = endX, with numX
   // linspaced coordinates
-  Function (std::string function, double startX = -15, double endX = 15,
+  Function (std::string const functionString, double startX = -15, double endX = 15,
 		int numX = 1000);
 
   // Destructor (if needed, uncomment)
   // ~Function();
 
-  QVector<QPointF> points ();
+  const QVector<QPointF> points ();
 
   // Translates coordinates of function so that coordinate origin is in (currX,
   // currY) point
@@ -49,7 +49,7 @@ public:
   void scaleToCanvas (double width, double height, double gridWidth);
 
   // Compares two functions based on points
-  bool equals (Function *otherFunction);
+  bool equals (Function *other);
 
   void removePointsAfterCutoff (int cutoff);
 

@@ -36,7 +36,7 @@ private:
   QString obstStyle;
 
 protected:
-  bool eventFilter (QObject *watched, QEvent *event) override;
+  bool eventFilter (QObject *obj, QEvent *event) override;
 };
 
 #endif // SETTINGS_H

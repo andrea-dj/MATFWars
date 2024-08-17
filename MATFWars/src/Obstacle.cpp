@@ -43,7 +43,7 @@ Obstacle::gotHit ()
 }
 
 bool
-Obstacle::isAlive ()
+Obstacle::isAlive () const
 {
   return m_health > 0;
 }
@@ -87,7 +87,7 @@ Obstacle::setMaxHealth (double newMaxHealth)
 }
 
 double
-Obstacle::generateDiameter ()
+Obstacle::generateDiameter () const
 {
 
   double diameter = QRandomGenerator::global ()->generateDouble ();

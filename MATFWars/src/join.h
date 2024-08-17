@@ -43,7 +43,7 @@ private:
 
   // menjam
 protected:
-  bool eventFilter (QObject *watched, QEvent *event) override;
+  bool eventFilter (QObject *obj, QEvent *event) override;
 };
 
 #endif // JOIN_H
