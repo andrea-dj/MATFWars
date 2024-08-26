@@ -70,7 +70,7 @@ Result::loadLeaderboardMembers ()
 		  std::string stringValue = matches[2].str ();
 
 		  int numericValue = std::stoi (number);
-		  m_leaderboardMembers.push_back (
+		  m_leaderboardMembers.emplace_back (
 			std::make_pair (numericValue, stringValue));
 		}
 	  }
@@ -94,7 +94,7 @@ Result::on_enter_result_button_clicked ()
     playerName = "player";
   m_leaderboardMembers.erase (std::min_element (m_leaderboardMembers.begin (),
 								m_leaderboardMembers.end ()));
-  m_leaderboardMembers.push_back (std::make_pair (
+  m_leaderboardMembers.emplace_back (std::make_pair (
 	(ui->score_label->text ()).toInt (), playerName.toStdString ()));
   auto comparePairs
 	= [] (const auto &a, const auto &b) { return a.first > b.first; };

@@ -141,7 +141,7 @@ WarGame::fireFunction (std::string const fString)
   ui->fire_war_button->setDisabled (true);
 
   QPointF firePosition = getFirePosition ();
-  Function *function = new Function (fString, firePosition.x ());
+  auto *function = new Function (fString, firePosition.x ());
 
   function->translatePointsPlayerView (0, firePosition.y ());
 
@@ -152,13 +152,13 @@ WarGame::fireFunction (std::string const fString)
   function->translatePointsObserverView (m_canvas->width () / 2,
 						     m_canvas->height () / 2);
 
-  QRectF sceneRect = QRectF (m_canvas->sceneRect ());
-  FunctionNode *node
+  auto sceneRect = QRectF (m_canvas->sceneRect ());
+  auto *node
 	= new FunctionNode (function, sceneRect.width (), sceneRect.height ());
 
   emit newFunctionIsSet (node);
 
-  QTimer::singleShot (2000, [this, function] () {
+  QTimer::singleShot (2000, this, [this, function] () {
     if (playerWinner != nullptr)
 	{
 	  ptrWinner->setWinnerName (player0->name ());
@@ -186,11 +186,11 @@ QPointF
 WarGame::getFirePosition ()
 {
   if (currentPlayer == 0)
-    return QPointF (player0->coordinate ().x () + player0->diameter () / 2,
-			  player0->coordinate ().y ());
+    return {player0->coordinate ().x () + player0->diameter () / 2,
+		 player0->coordinate ().y ()};
   else
-    return QPointF (player1->coordinate ().x () + player1->diameter () / 2,
-			  player1->coordinate ().y ());
+    return {player1->coordinate ().x () + player1->diameter () / 2,
+		 player1->coordinate ().y ()};
 }
 
 void
@@ -263,7 +263,7 @@ WarGame::generateObstacles (int width, int height)
   int generatedObstacles = 0;
   while (generatedObstacles < numOfObstacles)
     {
-	Obstacle *obstacle = new Obstacle ();
+	auto *obstacle = new Obstacle ();
 
 	obstacle->setCenter (randomPoint (width, height, 1.0));
 	double newDiameter = obstacle->generateDiameter ();
@@ -298,7 +298,7 @@ WarGame::allowedObstacle (Obstacle *o)
 Player *
 WarGame::generatePlayer (QString name, int width, int height)
 {
-  Player *player = new Player (name);
+  auto *player = new Player (name);
 
   // generise playera tkd se ne sece sa borderima
   QPointF playerPos = randomPoint (width - player->diameter (),
@@ -368,15 +368,15 @@ void
 WarGame::drawCanvas ()
 {
 
-  PlayerNode *pn0 = new PlayerNode (player0);
+  auto *pn0 = new PlayerNode (player0);
   emit newPlayerIsSet (pn0);
 
-  PlayerNode *pn1 = new PlayerNode (player1);
+  auto *pn1 = new PlayerNode (player1);
   emit newPlayerIsSet (pn1);
 
   for (Obstacle *o : obstacles)
     {
-	ObstacleNode *on = new ObstacleNode (o);
+	auto *on = new ObstacleNode (o);
 	emit newObstacleIsSet (on);
     }
 }
@@ -446,7 +446,7 @@ WarGame::clientReceivedMessage (QString msg)
 	    QJsonObject obstacle = value.toObject ();
 
 	    // Extracting obstacle data
-	    Obstacle *tmp = new Obstacle ();
+	    auto *tmp = new Obstacle ();
 	    QJsonObject center = obstacle.value ("m_center").toObject ();
 	    double centerX = center.value ("x").toDouble ();
 	    double centerY = center.value ("y").toDouble ();

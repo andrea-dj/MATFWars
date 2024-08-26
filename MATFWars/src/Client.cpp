@@ -43,8 +43,8 @@ Client::closeConnection ()
   m_timeoutTimer->stop ();
 
   // qDebug() << tcpSocket->state();
-  disconnect (m_socket, &QTcpSocket::connected, 0, 0);
-  disconnect (m_socket, &QTcpSocket::readyRead, 0, 0);
+  disconnect (m_socket, &QTcpSocket::connected, nullptr, nullptr);
+  disconnect (m_socket, &QTcpSocket::readyRead, nullptr, nullptr);
 
   bool shouldEmit = false;
   switch (m_socket->state ())

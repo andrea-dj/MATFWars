@@ -116,9 +116,9 @@ GuessGame::checkAnswerAndSetNewFunction ()
 {
   std::string answer = ui->leFunctionInput->text ().toStdString ();
 
-  Function *currentFunction
+  auto *currentFunction
 	= new Function (m_functions[m_currentFunctionIndex]);
-  Function *answerFunction = new Function (answer);
+  auto *answerFunction = new Function (answer);
 
   ui->leFunctionInput->setText ("");
 
@@ -138,7 +138,7 @@ GuessGame::checkAnswerAndSetNewFunction ()
 	ui->gvCanvas->setBackgroundBrush (QBrush (Qt::red));
     }
 
-  QTimer::singleShot (500, [this] () {
+  QTimer::singleShot (500, this, [this] () {
     ui->gvCanvas->setBackgroundBrush (QBrush (Qt::white));
   });
 
@@ -170,7 +170,7 @@ GuessGame::drawCurrentFunction ()
 {
   const auto functionString = m_functions[m_currentFunctionIndex];
 
-  Function *newFunction = new Function (functionString);
+  auto *newFunction = new Function (functionString);
   newFunction->cutOffNan ();
   //    qDebug() << QString::fromStdString(functionString);
   //    qDebug() << newFunction->points();
@@ -179,9 +179,9 @@ GuessGame::drawCurrentFunction ()
   newFunction->translatePointsObserverView (m_canvas->width () / 2,
 							  m_canvas->height () / 2);
 
-  QRectF sceneRect = QRectF (m_canvas->sceneRect ());
+  auto sceneRect = QRectF (m_canvas->sceneRect ());
 
-  FunctionNode *node = new FunctionNode (newFunction, sceneRect.width (),
+  auto *node = new FunctionNode (newFunction, sceneRect.width (),
 						     sceneRect.height ());
 
   emit newFunctionIsSet (node);

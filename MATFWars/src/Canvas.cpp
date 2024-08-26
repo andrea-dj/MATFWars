@@ -23,7 +23,7 @@ Canvas::getCanvasCoords (double logicalX, double logicalY)
   double sceneY = -logicalY * this->width () / gridWidth ();
   sceneY += this->height () / 2;
 
-  return QPointF (sceneX, sceneY);
+  return {sceneX, sceneY};
 }
 
 // Function to add a point to the scene
@@ -34,7 +34,7 @@ Canvas::addPoint (int logicalX, int logicalY)
   QPointF scenePoint = getCanvasCoords (logicalX, logicalY);
 
   QRectF pointRect (scenePoint.x () - r, scenePoint.y () - r, r * 2, r * 2);
-  QGraphicsEllipseItem *point = new QGraphicsEllipseItem (pointRect);
+  auto *point = new QGraphicsEllipseItem (pointRect);
 
   axisPoints.push_back (point);
 }

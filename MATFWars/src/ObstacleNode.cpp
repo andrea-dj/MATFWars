@@ -11,7 +11,7 @@ ObstacleNode::ObstacleNode (Obstacle *obstacle)
 QRectF
 ObstacleNode::boundingRect () const
 {
-  return QRectF (0, 0, m_canvasDiameter, m_canvasDiameter);
+  return {0, 0, m_canvasDiameter, m_canvasDiameter};
 }
 
 void

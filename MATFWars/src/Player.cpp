@@ -1,6 +1,6 @@
 #include "Player.h"
 
-Player::Player (QString name) : m_name (name) {}
+Player::Player (QString name) : m_name (std::move(name)) {}
 
 QString
 Player::name () const
